@@ -19,3 +19,5 @@ server/data/*.db
 # 系统杂物
 Thumbs.db
 desktop.ini
+capture.lock
+*.lock

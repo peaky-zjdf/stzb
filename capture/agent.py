@@ -180,12 +180,22 @@ class EventQueue:
             SPOOL_PATH.unlink(missing_ok=True)
 
     def run(self) -> None:
+        last_beat = time.time()
         while True:
             time.sleep(self.interval)
             self._spool_flush()
             batch = self._pack()
-            if batch and not self._send(batch):
-                self._spool_write(batch)
+            if batch:
+                if self._send(batch):
+                    last_beat = time.time()
+                else:
+                    self._spool_write(batch)
+            elif time.time() - last_beat > 60:
+                # 心跳：无数据也定期上报，面板据此显示「采集端在线」
+                if self._send({"agent_id": self.agent_id, "ts": int(time.time()),
+                               "reports": [], "members": [], "details": [],
+                               "cities": [], "diplomacy": [], "forts": [], "scouts": []}):
+                    last_beat = time.time()
 
 
 class Agent:

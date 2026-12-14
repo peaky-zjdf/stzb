@@ -4,9 +4,32 @@ title 率土之滨军功 · 采集端
 cd /d "%~dp0"
 
 echo ==============================================
-echo   率土之滨军功 · 采集端一键启动
+echo   率土之滨军功 · 采集端
 echo ==============================================
+echo   1. 启动采集（默认）
+echo   2. 安装开机自启（开机自动采集）
+echo   3. 取消开机自启
+echo ==============================================
+set /p CHOICE=请选择 [1/2/3]（直接回车=1）:
+if "%CHOICE%"=="2" goto :autostart_on
+if "%CHOICE%"=="3" goto :autostart_off
+goto :start
 
+:autostart_on
+schtasks /create /tn "StzbCapture采集端" /tr "\"%~dp0StzbCapture.exe\"" /sc onlogon /rl highest /f >nul 2>&1
+if errorlevel 1 (
+  echo [X] 创建失败 —— 请右键「以管理员身份运行」本脚本再安装自启
+) else (
+  echo [OK] 已安装开机自启（登录 Windows 后自动采集）
+)
+pause & exit /b
+
+:autostart_off
+schtasks /delete /tn "StzbCapture采集端" /f >nul 2>&1
+echo [OK] 已取消开机自启
+pause & exit /b
+
+:start
 REM ---- 1. 检测 Npcap 抓包驱动 ----
 if not exist "%SystemRoot%\System32\Npcap\Npcap.sys" (
   echo [X] 未检测到 Npcap 驱动（抓包必需，免费）
