@@ -21,6 +21,7 @@
     <button class="tab" data-tab="lib-gears">宝物库</button>
     <button class="tab" data-tab="cities">城池坐标</button>
     <button class="tab" data-tab="recon">战场情报</button>
+    <button class="tab" data-tab="analytics">深度分析</button>
   </nav>
 </header>
 
@@ -193,6 +194,53 @@
       <li><b>考勤</b>：按 (目标坐标, 时间窗) 去重的攻城事件参与数</li>
     </ul>
   </section>
+  <section id="analytics" class="panel">
+    <h2>📊 深度分析（战报/领土自动聚合）</h2>
+
+    <h3>🗺️ 领土统计（cmd 262 地块归属）</h3>
+    <div class="stats">
+      <div class="stat"><span>已探测地块</span><b id="terr-total">-</b></div>
+      <div class="stat"><span>我盟地块</span><b id="terr-mine">-</b></div>
+      <div class="stat"><span>接壤敌盟</span><b id="terr-contacts">-</b></div>
+    </div>
+    <table class="data-table">
+      <thead><tr><th>同盟</th><th>地块数</th><th>边界框 (x1,y1)-(x2,y2)</th></tr></thead>
+      <tbody id="terr-table"></tbody>
+    </table>
+    <h4>与我盟接壤（战线）</h4>
+    <table class="data-table">
+      <thead><tr><th>敌盟</th><th>接壤地块</th></tr></thead>
+      <tbody id="contact-table"></tbody>
+    </table>
+
+    <h3>🕵️ 敌方盯防名单（近 7 天活跃 TOP20）</h3>
+    <table class="data-table">
+      <thead><tr><th>玩家</th><th>盟</th><th>出战</th><th>胜</th><th>负</th><th>平</th><th>最近</th></tr></thead>
+      <tbody id="watch-table"></tbody>
+    </table>
+
+    <h3>⏰ 战斗出没时段（近 7 天）</h3>
+    <div id="hourly-chart" class="hourly-chart"></div>
+
+    <h3>🔴 红度普查（武将红度分布）</h3>
+    <table class="data-table">
+      <thead><tr><th>红度</th><th id="red-my-head">我盟</th><th>敌盟</th></tr></thead>
+      <tbody id="red-table"></tbody>
+    </table>
+
+    <h3>🏰 攻城进度预测（耐久下降速率）</h3>
+    <table class="data-table">
+      <thead><tr><th>城池</th><th>当前耐久</th><th>下降/小时</th><th>预计破城</th></tr></thead>
+      <tbody id="forecast-table"></tbody>
+    </table>
+
+    <h3>⚠️ 高势力低活跃成员（7 天零出战）</h3>
+    <table class="data-table">
+      <thead><tr><th>成员</th><th>势力值</th><th>总武勋</th><th>周贡献</th></tr></thead>
+      <tbody id="inactive-table"></tbody>
+    </table>
+  </section>
+
 </main>
 
 <div id="detail-modal" class="modal hidden">

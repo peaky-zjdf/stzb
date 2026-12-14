@@ -1,6 +1,8 @@
 /* 率土之滨军功系统 · 面板逻辑 */
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g,
+  (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 
 async function api(path, opts) {
   const r = await fetch(path, opts);
@@ -449,6 +451,42 @@ document.addEventListener("click", (e) => {
 document.getElementById("city-modal-close").addEventListener("click", () =>
   document.getElementById("city-modal").classList.add("hidden"));
 
+/* ---------------- 深度分析 ---------------- */
+async function loadAnalytics() {
+  const d = await api("/api/v1/territory");
+  document.getElementById("terr-total").textContent = d.total_tiles;
+  const mine = (d.unions || []).find((u) => u.union_name === d.my_union);
+  document.getElementById("terr-mine").textContent = mine ? mine.tiles : 0;
+  document.getElementById("terr-contacts").textContent = (d.contacts || []).length;
+  document.getElementById("terr-table").innerHTML = (d.unions || []).map((u) =>
+    `<tr><td>${esc(u.union_name) || "(无主)"}</td><td>${u.tiles}</td>
+     <td>(${u.min_x},${u.min_y})-(${u.max_x},${u.max_y})</td></tr>`).join("");
+  document.getElementById("contact-table").innerHTML = (d.contacts || []).map((c) =>
+    `<tr><td>${esc(c.union_name)}</td><td>${c.border_tiles}</td></tr>`).join("")
+    || `<tr><td colspan="2">暂无接壤（地图样本覆盖不足时无结果）</td></tr>`;
+
+  const ad = await api("/api/v1/analytics");
+  document.getElementById("watch-table").innerHTML = (ad.watchlist || []).map((w) =>
+    `<tr><td>${esc(w.name)}</td><td>${esc(w.union)}</td><td>${w.battles}</td>
+     <td>${w.wins}</td><td>${w.losses}</td><td>${w.draws}</td>
+     <td>${w.last ? new Date(w.last * 1000).toLocaleDateString() : "-"}</td></tr>`).join("")
+    || `<tr><td colspan="7">近 7 天暂无数据</td></tr>`;
+  const maxH = Math.max(1, ...(ad.hourly || []));
+  document.getElementById("hourly-chart").innerHTML = (ad.hourly || []).map((v, i) =>
+    `<div class="hbar" title="${i}:00 = ${v}场"><i style="height:${Math.round(v / maxH * 100)}%"></i><s>${i % 6 === 0 ? i : ""}</s></div>`).join("");
+  const rc = ad.red_census || {my: [], enemy: []};
+  document.getElementById("red-my-head").textContent = `我盟（${d.my_union || "?"}）`;
+  document.getElementById("red-table").innerHTML = rc.my.map((v, i) =>
+    `<tr><td>${"★".repeat(i) || "无星"}</td><td>${v}</td><td>${rc.enemy[i] || 0}</td></tr>`).join("");
+  document.getElementById("forecast-table").innerHTML = (ad.siege_forecast || []).map((f) =>
+    `<tr><td>${esc(f.name)}</td><td>${f.durability}</td><td>${f.rate_per_hour}</td>
+     <td>${f.eta_hours < 48 ? f.eta_hours + " 小时" : (f.eta_hours / 24).toFixed(1) + " 天"}</td></tr>`).join("")
+    || `<tr><td colspan="4">暂无足够耐久样本（点击城池自动积累）</td></tr>`;
+  document.getElementById("inactive-table").innerHTML = (ad.inactive_members || []).map((m) =>
+    `<tr><td>${esc(m.name)}</td><td>${m.power}</td><td>${m.wu}</td><td>${m.contribute_week}</td></tr>`).join("")
+    || `<tr><td colspan="4">暂无（成员均在出战或样本不足）</td></tr>`;
+}
+
 /* ---------------- 战场情报 ---------------- */
 async function loadEnemyIntel() {
   const q = document.getElementById("enemy-q").value.trim();
@@ -502,6 +540,7 @@ async function loadRecon() {
 }
 loadRecon().catch(console.error);
 loadEnemyIntel().catch(console.error);
+loadAnalytics().catch(console.error);
 
 loadOverview().catch(console.error);
 loadBoard().catch(console.error);

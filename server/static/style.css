@@ -133,3 +133,18 @@ input, select {
 }
 .skill-card .link { color: var(--accent2); cursor: pointer; font-size: 12px; }
 .link { color: var(--accent2); cursor: pointer; }
+
+/* 深度分析：时段柱状图 */
+.hourly-chart { display: flex; align-items: flex-end; gap: 3px; height: 110px; margin: 10px 0 20px; }
+.hbar { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; }
+.hbar i { width: 100%; background: var(--accent); border-radius: 3px 3px 0 0; min-height: 2px; }
+.hbar s { text-decoration: none; font-size: 10px; color: var(--muted-foreground); }
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .tabs { flex-wrap: wrap; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .data-table { font-size: 12px; }
+  .data-table th, .data-table td { padding: 5px 6px; }
+  .toolbar { flex-wrap: wrap; }
+}
