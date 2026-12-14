@@ -45,6 +45,7 @@ CMD_SYNC = 99991     # 登录数据同步（含同盟外交表 relationship: 0�
 CMD_FORT = 5026      # 玩家要塞表（分块推送：归属玩家/同盟）
 CMD_SCOUT = 698      # 地块建筑/部队侦察（点击时推送兵力）
 CMD_ARMY_SCOUT = 5028  # 点击部队/驻军详情（武将搭配+红度+兵种等级+坐标）
+CMD_LAND = 262         # 地块归属分块（wid -> [同盟id, 同盟名, ...]）
 
 _REPORT_CMDS = {CMD_REPORT, CMD_REPORT_V2}
 
@@ -490,6 +491,25 @@ def parse_army_scouts(data: Any) -> list[dict]:
     return out
 
 
+def parse_land_claims(data: Any) -> list[dict]:
+    """cmd 262 地块归属：[{wid: [同盟id, 同盟名, 0, 0, 0, ""]}] → 行列表。"""
+    rows = []
+    chunks = data if isinstance(data, list) else [data]
+    for chunk in chunks:
+        if not isinstance(chunk, dict):
+            continue
+        for wid, v in chunk.items():
+            try:
+                w = int(wid)
+            except (TypeError, ValueError):
+                continue
+            if isinstance(v, (list, tuple)) and len(v) >= 2:
+                rows.append({"wid": w,
+                             "union_id": _as_int(v[0]),
+                             "union_name": v[1] or ""})
+    return rows
+
+
 def parse_forts(data: Any) -> list[dict]:
     """cmd 5026 玩家要塞表：{要塞id: [玩家名, 玩家id, 盟id, ...12字段, [盟id,0,盟名], ...]}。"""
     out: list[dict] = []
@@ -553,6 +573,7 @@ def handle_frame(buf: bytes) -> Optional[ParsedEvent]:
         return None
     if frame.cmd_id not in (CMD_BOOK, CMD_TEAM_USER, CMD_CITY,
                             CMD_SYNC, CMD_FORT, CMD_SCOUT, CMD_ARMY_SCOUT,
+                            CMD_LAND,
                             *CMD_REPORT_DETAIL, *_REPORT_CMDS):
         return None
     if frame.cmd_id == CMD_ARMY_SCOUT:
@@ -631,6 +652,10 @@ def handle_frame(buf: bytes) -> Optional[ParsedEvent]:
     if frame.cmd_id == CMD_FORT:
         forts = parse_forts(data)
         return ParsedEvent(CMD_FORT, "forts", forts, raw_json) if forts else None
+
+    if frame.cmd_id == CMD_LAND:
+        lands = parse_land_claims(data)
+        return ParsedEvent(CMD_LAND, "lands", lands, raw_json) if lands else None
 
     if frame.cmd_id == CMD_SCOUT:
         sc = parse_scout(data)

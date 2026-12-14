@@ -124,13 +124,15 @@ def upload():
 
     n_forts = db.upsert_forts(payload.get("forts") or [])
     n_scouts = db.upsert_scouts(payload.get("scouts") or [])
+    n_lands = db.upsert_land_claims(payload.get("lands") or [])
 
     db.touch_agent(agent_id, role_name, n_reports, n_members)
     return jsonify({"code": 200, "msg": "ok",
                     "data": {"reports": n_reports, "members": n_members,
                              "book": bool(role_name), "battle_details": n_details,
                              "cities": n_cities, "diplomacy": n_dip,
-                             "forts": n_forts, "scouts": n_scouts}})
+                             "forts": n_forts, "scouts": n_scouts,
+                             "lands": n_lands}})
 
 
 # ---------------------------------------------------------------- 查询
@@ -334,6 +336,155 @@ def enemy_intel_api():
     out.sort(key=lambda p: -sum(l["count"] for l in p["lineups"]))
     return jsonify({"code": 200, "data": {"players": out[:80], "total": len(out),
                                           "my_alliance": mine}})
+
+
+@app.get("/api/v1/territory")
+def territory_api():
+    """领土统计：各盟地块数/边界框/与我盟接壤统计（cmd 262 数据）。"""
+    rows = db.query("SELECT wid, union_id, union_name FROM land_claims")
+    my = db.query("SELECT alliance_name FROM books LIMIT 1")
+    my_name = (my[0]["alliance_name"] if my else "") or ""
+    unions: dict = {}
+    my_tiles = set()
+    for r in rows:
+        uid = r["union_id"]
+        u = unions.setdefault(uid, {"union_id": uid, "union_name": r["union_name"],
+                                    "tiles": 0, "min_x": 10 ** 9, "min_y": 10 ** 9,
+                                    "max_x": -1, "max_y": -1})
+        u["tiles"] += 1
+        x, y = r["wid"] // 10000, r["wid"] % 10000
+        u["min_x"], u["max_x"] = min(u["min_x"], x), max(u["max_x"], x)
+        u["min_y"], u["max_y"] = min(u["min_y"], y), max(u["max_y"], y)
+        if my_name and r["union_name"] == my_name:
+            my_tiles.add(r["wid"])
+    # 与我盟接壤的敌盟（4 邻接）
+    contacts: dict = {}
+    for r in rows:
+        if r["wid"] in my_tiles or r["union_id"] == 0:
+            continue
+        x, y = r["wid"] // 10000, r["wid"] % 10000
+        for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
+            if nx * 10000 + ny in my_tiles:
+                key = r["union_name"] or str(r["union_id"])
+                contacts[key] = contacts.get(key, 0) + 1
+                break
+    out = sorted(unions.values(), key=lambda u: -u["tiles"])
+    return jsonify({"code": 200, "data": {
+        "total_tiles": len(rows), "my_union": my_name,
+        "unions": out,
+        "contacts": sorted([{"union_name": k, "border_tiles": v}
+                            for k, v in contacts.items()],
+                           key=lambda c: -c["border_tiles"])}})
+
+
+@app.get("/api/v1/analytics")
+def analytics_api():
+    """深度分析：敌方活跃规律/盯防名单/红度普查/敌将胜负/攻城预测/成员活跃度。"""
+    now = int(time.time())
+    week_ago = now - 7 * 86400
+    my = db.query("SELECT alliance_name FROM books LIMIT 1")
+    my_name = (my[0]["alliance_name"] if my else "") or ""
+
+    rows = db.query(
+        "SELECT battle_id, attack_name, defend_name, attack_union_name, "
+        "defend_union_name, result, time, raw_json FROM reports WHERE time > ?",
+        (week_ago,))
+
+    def is_enemy(union_name: str) -> bool:
+        return bool(union_name) and union_name != my_name
+
+    # 敌方盯防名单 + 出没时段
+    watch: dict = {}
+    hours = [0] * 24
+    for r in rows:
+        try:
+            hours[datetime.fromtimestamp(r["time"] or 0).hour] += 1
+        except Exception:
+            pass
+        for side in ("attack", "defend"):
+            name = r[f"{side}_name"]
+            union = r[f"{side}_union_name"] or ""
+            if name and is_enemy(union):
+                w = watch.setdefault(name, {"name": name, "union": union,
+                                            "battles": 0, "wins": 0, "losses": 0,
+                                            "draws": 0, "last": 0})
+                w["battles"] += 1
+                w["last"] = max(w["last"], r["time"] or 0)
+                # result: 1=进攻方胜 2=平 3=进攻方负（以进攻方视角）
+                enemy_attacker = (side == "attack")
+                if r["result"] == 2:
+                    w["draws"] += 1
+                elif (r["result"] == 1 and enemy_attacker) or (r["result"] == 3 and not enemy_attacker):
+                    w["wins"] += 1
+                elif r["result"] in (1, 3):
+                    w["losses"] += 1
+    watchlist = sorted(watch.values(), key=lambda w: -w["battles"])[:20]
+
+    # 红度普查：从回放统计我盟 vs 敌盟武将红度分布
+    from protocol import parse_side
+    red = {"my": [0] * 6, "enemy": [0] * 6, "my_total": 0, "enemy_total": 0}
+    for r in rows:
+        raw = r["raw_json"]
+        if not raw:
+            continue
+        try:
+            obj = json.loads(raw)
+        except Exception:
+            continue
+        for side_key, side in (("attack", "attack"), ("defend", "defend")):
+            try:
+                info = parse_side(obj, side)
+            except Exception:
+                continue
+            union = r[f"{side_key}_union_name"] or ""
+            bucket = "my" if union == my_name and my_name else "enemy"
+            for h in info.get("heroes", []):
+                if not h.get("hero_id"):
+                    continue
+                star = max(0, min(5, int(h.get("red_stars", 0) or 0)))
+                red[bucket][star] += 1
+                red[bucket + "_total"] += 1
+
+    # 攻城预测：耐久采样 → 下降速率
+    forecast = []
+    logs = db.query("SELECT wid, durability, at FROM durability_log ORDER BY wid, at")
+    by_wid: dict = {}
+    for l in logs:
+        by_wid.setdefault(l["wid"], []).append((l["at"], l["durability"]))
+    city_name = {c["wid"]: c["name"] for c in db.query("SELECT wid, name FROM city_live")}
+    for wid, samples in by_wid.items():
+        if len(samples) < 2:
+            continue
+        (t0, d0), (t1, d1) = samples[0], samples[-1]
+        if t1 <= t0:
+            continue
+        rate = (d0 - d1) / ((t1 - t0) / 3600.0)  # 耐久/小时
+        if rate > 0 and d1 > 0:
+            eta_h = d1 / rate
+            forecast.append({"wid": wid, "name": city_name.get(wid, str(wid)),
+                             "durability": d1, "rate_per_hour": round(rate, 1),
+                             "eta_hours": round(eta_h, 1)})
+    forecast.sort(key=lambda f: f["eta_hours"])
+
+    # 成员活跃度异常：近 7 天出战为 0 但势力值高
+    member_battles: dict = {}
+    for r in rows:
+        for side in ("attack", "defend"):
+            name = r[f"{side}_name"]
+            if name:
+                member_battles[name] = member_battles.get(name, 0) + 1
+    inactive = []
+    for m in db.query("SELECT name, power, wu, contribute_week FROM members"):
+        if m["power"] and m["power"] > 30000 and not member_battles.get(m["name"]):
+            inactive.append({"name": m["name"], "power": m["power"],
+                             "wu": m["wu"], "contribute_week": m["contribute_week"]})
+    inactive.sort(key=lambda m: -m["power"])
+
+    return jsonify({"code": 200, "data": {
+        "weekly_battles": len(rows), "my_union": my_name,
+        "hourly": hours, "watchlist": watchlist,
+        "red_census": red, "siege_forecast": forecast[:10],
+        "inactive_members": inactive[:15]}})
 
 
 @app.get("/api/v1/recon")

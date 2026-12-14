@@ -76,7 +76,8 @@ class EventQueue:
         self._q: queue.Queue = queue.Queue()
         self._lock = threading.Lock()
         self._buf: dict = {"reports": [], "members": {}, "book": None, "details": {},
-                           "cities": {}, "diplomacy": [], "forts": {}, "scouts": {}}
+                           "cities": {}, "diplomacy": [], "forts": {}, "scouts": {},
+                           "lands": {}}
         self.stats = {"reports": 0, "members": 0, "book": 0, "battle_detail": 0,
                       "city": 0, "sent": 0, "failed": 0}
 
@@ -108,13 +109,17 @@ class EventQueue:
                 for s in (data if isinstance(data, list) else [data]):
                     if s.get("wid"):
                         self._buf["scouts"][s["wid"]] = s
+            elif kind == "lands":
+                for row in (data if isinstance(data, list) else [data]):
+                    if row.get("wid"):
+                        self._buf["lands"][row["wid"]] = row
         self._q.put(kind)
 
     def _pack(self) -> dict | None:
         with self._lock:
             if not (self._buf["reports"] or self._buf["members"] or self._buf["book"]
                     or self._buf["details"] or self._buf["cities"] or self._buf["diplomacy"]
-                    or self._buf["forts"] or self._buf["scouts"]):
+                    or self._buf["forts"] or self._buf["scouts"] or self._buf["lands"]):
                 return None
             batch = {
                 "agent_id": self.agent_id,
@@ -127,6 +132,7 @@ class EventQueue:
                 "diplomacy": self._buf["diplomacy"],
                 "forts": list(self._buf["forts"].values()),
                 "scouts": list(self._buf["scouts"].values()),
+                "lands": list(self._buf["lands"].values()),
             }
             if len(self._buf["reports"]) > self.max_batch:
                 self._buf["reports"] = self._buf["reports"][self.max_batch:]
@@ -139,6 +145,7 @@ class EventQueue:
             self._buf["diplomacy"] = []
             self._buf["forts"] = {}
             self._buf["scouts"] = {}
+            self._buf["lands"] = {}
             return batch
 
     def _send(self, batch: dict) -> bool:

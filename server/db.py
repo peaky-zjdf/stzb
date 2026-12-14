@@ -118,6 +118,18 @@ CREATE TABLE IF NOT EXISTS scouts (
     detail TEXT DEFAULT '',
     captured_at INTEGER DEFAULT 0
 );
+CREATE TABLE IF NOT EXISTS durability_log (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    wid INTEGER,
+    durability INTEGER,
+    at INTEGER
+);
+CREATE TABLE IF NOT EXISTS land_claims (
+    wid INTEGER PRIMARY KEY,
+    union_id INTEGER DEFAULT 0,
+    union_name TEXT DEFAULT '',
+    updated_at INTEGER DEFAULT 0
+);
 CREATE TABLE IF NOT EXISTS hero_lib (
     id INTEGER PRIMARY KEY, name TEXT DEFAULT '', country TEXT DEFAULT '',
     cost REAL DEFAULT 0, group_name TEXT DEFAULT '', attack REAL DEFAULT 0,
@@ -268,6 +280,10 @@ class Database:
                      json.dumps(c.get("kill_rank", []), ensure_ascii=False),
                      json.dumps(c.get("siege_rank", []), ensure_ascii=False),
                      c.get("raw_json", ""), now))
+                # 耐久历史采样（攻城进度预测用）
+                self._conn.execute(
+                    "INSERT INTO durability_log (wid, durability, at) VALUES (?,?,?)",
+                    (c.get("wid"), c.get("durability") or 0, now))
                 n += 1
             self._conn.commit()
         return n
@@ -301,6 +317,20 @@ class Database:
                     " VALUES (?,?,?,?,?,?)",
                     (r["fort_id"], r.get("owner", ""), r.get("uid", 0),
                      r.get("union_id", 0), r.get("union_name", ""), now))
+                n += 1
+            self._conn.commit()
+        return n
+
+    def upsert_land_claims(self, rows: list[dict]) -> int:
+        now = int(time.time())
+        n = 0
+        with self._lock:
+            for r in rows:
+                self._conn.execute(
+                    """INSERT OR REPLACE INTO land_claims
+                       (wid, union_id, union_name, updated_at) VALUES (?,?,?,?)""",
+                    (r.get("wid"), r.get("union_id", 0),
+                     r.get("union_name", "") or "", now))
                 n += 1
             self._conn.commit()
         return n
