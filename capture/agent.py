@@ -279,7 +279,23 @@ def pick_iface(scapy_ifaces) -> str:
     return names[0] if names else ""
 
 
+def acquire_single_instance_lock():
+    """防双开：文件锁，已有实例运行时本实例直接退出（进程崩溃自动释放锁）。"""
+    if os.name != "nt":
+        return None
+    import msvcrt
+    lock_path = BASE_DIR / "capture.lock"
+    try:
+        fd = os.open(str(lock_path), os.O_RDWR | os.O_CREAT)
+        msvcrt.locking(fd, msvcrt.LK_NBLCK, 1)
+        return fd  # 保持打开直到进程退出（锁随之释放）
+    except OSError:
+        print("[采集端] 已有另一个采集端实例在运行，本实例退出（避免重复采集）")
+        sys.exit(1)
+
+
 def main() -> None:
+    acquire_single_instance_lock()
     ap = argparse.ArgumentParser(description="率土之滨军功采集端")
     ap.add_argument("--server", help="服务器地址 http://ip:port")
     ap.add_argument("--token", help="上报令牌")

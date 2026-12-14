@@ -558,9 +558,51 @@ def main() -> None:
             "102003": "太史慈", "100707": "卫瓘", "100035": "吕蒙",
             "100769": "典韦", "100029": "张春华", "100683": "曹彰",
         }, ensure_ascii=False))
+    # ---- 自动备份：启动时 + 每日一次，保留最近 7 份 ----
+    import glob as _glob
+    import threading as _threading
+    backup_dir = os.path.join(os.path.dirname(os.path.abspath(args.db)), "backups")
+
+    def _do_backup() -> None:
+        try:
+            stamp = time.strftime("%Y%m%d-%H%M%S")
+            db.backup(os.path.join(backup_dir, f"jungong-{stamp}.db"))
+            olds = sorted(_glob.glob(os.path.join(backup_dir, "jungong-*.db")))
+            for f in olds[:-7]:
+                try:
+                    os.remove(f)
+                except OSError:
+                    pass
+            print(f"[军功服务器] 数据库备份完成 -> data/backups/jungong-{stamp}.db")
+        except Exception as e:  # 备份失败不影响服务
+            print(f"[军功服务器] 备份失败: {e}")
+
+    def _backup_loop() -> None:
+        while True:
+            _do_backup()
+            time.sleep(24 * 3600)
+
+    _threading.Thread(target=_backup_loop, daemon=True).start()
+
+    # ---- 日志：控制台 + 文件轮转（data/server.log） ----
+    import logging as _logging
+    from logging.handlers import RotatingFileHandler as _RFH
+    _fh = _RFH(os.path.join(os.path.dirname(os.path.abspath(args.db)), "server.log"),
+               maxBytes=2 * 1024 * 1024, backupCount=3, encoding="utf-8")
+    _fh.setFormatter(_logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
+    _logging.getLogger().addHandler(_fh)
+    _logging.getLogger().setLevel(_logging.INFO)
+    _logging.getLogger("werkzeug").setLevel(_logging.INFO)
+
     print(f"[军功服务器] http://{args.host}:{args.port}  数据库: {args.db}")
     print(f"[军功服务器] 上报令牌: {TOKEN}")
-    app.run(host=args.host, port=args.port, threaded=True)
+    try:
+        from waitress import serve as _wserve
+        print("[军功服务器] 运行模式: waitress（生产级）")
+        _wserve(app, host=args.host, port=args.port, threads=8)
+    except ImportError:
+        print("[军功服务器] 运行模式: Flask dev（建议 pip install waitress）")
+        app.run(host=args.host, port=args.port, threaded=True)
 
 
 if __name__ == "__main__":
