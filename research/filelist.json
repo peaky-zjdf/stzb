@@ -1,0 +1,361 @@
+{
+	"type": "gh",
+	"name": "FlxSNX/stzbHelper",
+	"version": "main",
+	"default": null,
+	"files": [
+		{
+			"name": "/.gitattributes",
+			"hash": "5dgGKzOZlfyYtuOum7cy3kjru9NJhQvi26EdZcCFFnU=",
+			"size": 29
+		},
+		{
+			"name": "/.gitignore",
+			"hash": "zFUtPwlZkwTJdqx5dXKsyFFgoUNxdUSzeg0dQE5b+so=",
+			"size": 122
+		},
+		{
+			"name": "/app.go",
+			"hash": "2zmpcP8b1AVkYehoXsyJ/OQCRKojXXYJJpLEK6kKjcM=",
+			"size": 30840
+		},
+		{
+			"name": "/build/appicon.png",
+			"hash": "KDMqOxMNGXDSCOQLerLIT56tEBmfjAWOCOB/4h/n6kk=",
+			"size": 132625
+		},
+		{
+			"name": "/build/darwin/Info.dev.plist",
+			"hash": "Hp6ZTQS/Nr7hN+iIdv1e9kayuLg1QDDku2n+4a/1lug=",
+			"size": 2318
+		},
+		{
+			"name": "/build/darwin/Info.plist",
+			"hash": "WsLuX104rHJC3149dthq8qwAT1KmpPA3jIoco2s/w7M=",
+			"size": 2178
+		},
+		{
+			"name": "/build/README.md",
+			"hash": "ALtjhEZdZD0+NIZW9muV9vSFCbvu3Zmas1XKU2lftI8=",
+			"size": 1591
+		},
+		{
+			"name": "/build/windows/icon.ico",
+			"hash": "bGhkhC5zLBy24Jp3o4AcmlEfBhSHnOBDrXiECV5na8o=",
+			"size": 21017
+		},
+		{
+			"name": "/build/windows/info.json",
+			"hash": "TeYtrpqGqkxgSOMEuio/Ir0pidJwVhqSSJwUVmKWYc8=",
+			"size": 356
+		},
+		{
+			"name": "/build/windows/installer/project.nsi",
+			"hash": "tICm34+NDpnCDJY40JqIDGbFKKAfbfpSJzE2ZVXWtC0=",
+			"size": 4862
+		},
+		{
+			"name": "/build/windows/installer/wails_tools.nsh",
+			"hash": "2mR2qHZ+o080NsLYVHcezDAOjJHV6fSRCOBRaI1bAf0=",
+			"size": 8294
+		},
+		{
+			"name": "/build/windows/wails.exe.manifest",
+			"hash": "xjy3XOSPsTVMlSZPb8Q6doapuFqCpx76lyKuTOZWHcA=",
+			"size": 1036
+		},
+		{
+			"name": "/frontend/.gitignore",
+			"hash": "6ZXuRxtvK59G+1ioGbPTpPRJJI51k8j0L36/ab5FB3A=",
+			"size": 259
+		},
+		{
+			"name": "/frontend/index.html",
+			"hash": "QvXjCNx5hU69AHEqVhfT94z1u/mk0DOtUv7DuEM9Ryo=",
+			"size": 390
+		},
+		{
+			"name": "/frontend/package.json",
+			"hash": "JPwV25hFlk+fzOTHD7dGRqWDw0eTNhyw/BQxuDt/n34=",
+			"size": 528
+		},
+		{
+			"name": "/frontend/package.json.md5",
+			"hash": "R+jqBVGsBwNtPwCAT5aqrEPpOBO59DxFL4i0sR3V1Y4=",
+			"size": 32
+		},
+		{
+			"name": "/frontend/package-lock.json",
+			"hash": "Y5deSNNleQnss76q43xMZQQ4zJDJWVtwOfu1fVJCP+4=",
+			"size": 123639
+		},
+		{
+			"name": "/frontend/public.go",
+			"hash": "sc3PVChBfW/8VdPpuT2l5FOwbdTik8xZmpF7+6VEmEw=",
+			"size": 71
+		},
+		{
+			"name": "/frontend/public/vite.svg",
+			"hash": "SnSK/UQ5GLsWWRyDTEAdrjPoeGGrXbrQgRw6O0qSFPs=",
+			"size": 1497
+		},
+		{
+			"name": "/frontend/README.md",
+			"hash": "MJYn27E2E1+EueXRLAa0JhubH4yxafjNuAI/hnt6QWU=",
+			"size": 385
+		},
+		{
+			"name": "/frontend/src/App.vue",
+			"hash": "PoGaio2Ub3TrdJWUw+cWqRbIJMRwKrEtkB2vpK5InVo=",
+			"size": 6566
+		},
+		{
+			"name": "/frontend/src/assets/vue.svg",
+			"hash": "VTLbNPHFKEGIG6uK7KbD6NCSvSGmiaZfTY+M+AQe750=",
+			"size": 496
+		},
+		{
+			"name": "/frontend/src/cfg.js",
+			"hash": "SWwwFF7Gqy/192HHRDpiwjZvyAUO7Kxx9WlM2p7EJRw=",
+			"size": 218291
+		},
+		{
+			"name": "/frontend/src/components/TitleBar.vue",
+			"hash": "OCSUgEXZnasIVeSsjokRDP2ftcOR/jL5WEtvS/17OEQ=",
+			"size": 3476
+		},
+		{
+			"name": "/frontend/src/main.js",
+			"hash": "Bw45IX4St654t5kcOBiXRF0N571oUbbolCL7+xMeQNM=",
+			"size": 381
+		},
+		{
+			"name": "/frontend/src/pages/Book.vue",
+			"hash": "olCY4Ten1mPH/Qp/ZJoDYVGSITmMRzBI4ihPFfl6dok=",
+			"size": 10315
+		},
+		{
+			"name": "/frontend/src/pages/Debug.vue",
+			"hash": "tFNgWqYT4rp31Cw9dEBxXMAjuOAlQjkaGeH8s/rfUIs=",
+			"size": 6157
+		},
+		{
+			"name": "/frontend/src/pages/GroupWu.vue",
+			"hash": "lqIOkgPg6te4NIbRv+idGemdoL3eLQ68OTbsWTjVgHk=",
+			"size": 6666
+		},
+		{
+			"name": "/frontend/src/pages/Index.vue",
+			"hash": "34rAvm8Oi4fv93QKcCReV328+974jF5SN6AVtrm/G6w=",
+			"size": 6639
+		},
+		{
+			"name": "/frontend/src/pages/Logs.vue",
+			"hash": "YK1CMeVntp0+dWDhmkG9Z58JmfmQX0VTIca6S499D+4=",
+			"size": 2937
+		},
+		{
+			"name": "/frontend/src/pages/NpcapHelp.vue",
+			"hash": "+LscrvHRe5fIPYv0vOfLmJ8rDjRbxhDC21FNJV/dMdk=",
+			"size": 4321
+		},
+		{
+			"name": "/frontend/src/pages/SelectDb.vue",
+			"hash": "/d/BhZ0vSUF4HkL2LcZa3mb/ZgjG+8zIbtVjcldXjmM=",
+			"size": 7287
+		},
+		{
+			"name": "/frontend/src/pages/Task.vue",
+			"hash": "g3/3yhAmS+DUwKbRv09bL6gPm+ytrt9FMp1JJKfRx7E=",
+			"size": 16227
+		},
+		{
+			"name": "/frontend/src/pages/TeamQuery.vue",
+			"hash": "XKvtINxFRi5nIOMEQYu88468xFtpQLxDYCwNI4ENRNM=",
+			"size": 34148
+		},
+		{
+			"name": "/frontend/src/pages/TeamUser.vue",
+			"hash": "/N0eb9cAOjw65tujREBLR9tAdRMzSdJA7Vu3MB5Y3V4=",
+			"size": 7731
+		},
+		{
+			"name": "/frontend/src/pages/TeamWinRate.vue",
+			"hash": "dJm7CJvLzIN/jslcvmyaH6UFiIil8bIAba0mcRTNhqw=",
+			"size": 36476
+		},
+		{
+			"name": "/frontend/src/routes.js",
+			"hash": "BLHebB4AJdCKt4Dc87jNbd4a4wqEXPatGw0AnoPHW7g=",
+			"size": 3060
+		},
+		{
+			"name": "/frontend/src/stores/theme.js",
+			"hash": "3ysrwzBJyb5a2v1H87kSHbGFIaLx1hBZWKzb30WDgPI=",
+			"size": 496
+		},
+		{
+			"name": "/frontend/src/styles/global.scss",
+			"hash": "BMEqYwZh0DU0rp0WOnClBSB3fEkEj5X/gahvVAhnaXk=",
+			"size": 1025
+		},
+		{
+			"name": "/frontend/src/styles/variables.scss",
+			"hash": "NNsFeTYa1ljPe0wT5gjHiR3FvWOPw0n+2zAkScrA5CA=",
+			"size": 1230
+		},
+		{
+			"name": "/frontend/src/utils/format.js",
+			"hash": "ZI4RSfgNJ3HgdCmRewehv8qL0d/yuupp84lO33H38QI=",
+			"size": 1717
+		},
+		{
+			"name": "/frontend/team/assets/3d_report_txt_s_01-RtWEbW6n.png",
+			"hash": "/hP+RZP+LZ8C5NkZEW2BKyN0UWlGElILVG7reejCGWE=",
+			"size": 57816
+		},
+		{
+			"name": "/frontend/team/assets/3d_report_txt_s_02-Cuu9nFDR.png",
+			"hash": "4H3Hczcf3aqbouVidWemUefcFMobv2PesHtlKgBv9Pc=",
+			"size": 12135
+		},
+		{
+			"name": "/frontend/team/assets/3d_report_txt_s_03-3mIrAwBU.png",
+			"hash": "ZDgqbml8PpstrBlGlk5dM3aL1KvYGA6Z2FJuz2QiDHU=",
+			"size": 15755
+		},
+		{
+			"name": "/frontend/team/assets/bg-DNQaNMPo.jpg",
+			"hash": "TLekFuA4kvO0xcDeKJKS4/stDsrQuyTiDnfnwSdtPGY=",
+			"size": 34858
+		},
+		{
+			"name": "/frontend/team/assets/index-CTHhHu0d.js",
+			"hash": "F7G4qKTFuHbOAMrAd5Y1KqpeEXk7WfUdhA9HCQZrumY=",
+			"size": 950768
+		},
+		{
+			"name": "/frontend/team/assets/index-fk8CytI0.css",
+			"hash": "R40XFKXa0qwYnYjonu9PLaGFRKY1ntcAVUTfvPIU27g=",
+			"size": 19773
+		},
+		{
+			"name": "/frontend/team/data.html",
+			"hash": "pO3LZh1+dXVY2+H2Z28fG4609W7J/CrWlNpdo9se3HM=",
+			"size": 457
+		},
+		{
+			"name": "/frontend/vite.config.js",
+			"hash": "4Prt4sDF9Nf+PK1GWWxlqzMpZa/mSSLRQUkO/bb3PtQ=",
+			"size": 299
+		},
+		{
+			"name": "/frontend/wailsjs/go/main/App.d.ts",
+			"hash": "EdogVivCZAL5OUDJ6mRmzSkVVNVZN6dfhhDl0cL6HMs=",
+			"size": 1849
+		},
+		{
+			"name": "/frontend/wailsjs/go/main/App.js",
+			"hash": "fHrUO/eAuDClvyP96LDfGw4HTnnOdoYSVANMIdJDce4=",
+			"size": 2984
+		},
+		{
+			"name": "/frontend/wailsjs/runtime/package.json",
+			"hash": "4XmYQh7Q/2FdjFOPotmaDcRv+XTpFaUTpuTxrEdFDZI=",
+			"size": 538
+		},
+		{
+			"name": "/frontend/wailsjs/runtime/runtime.d.ts",
+			"hash": "pyBQ1ED2ApjWl7efvwADACRbQ8I32PpPfYf8G360KYc=",
+			"size": 11115
+		},
+		{
+			"name": "/frontend/wailsjs/runtime/runtime.js",
+			"hash": "Qu0hOe9UQF1HlQuLyfMs97JezGhxYYUknD4aruN98Ds=",
+			"size": 5615
+		},
+		{
+			"name": "/global/log.go",
+			"hash": "fsC8w4uW5zOgRWpflhOL70px1E8EqekKOu9iOeX/cg0=",
+			"size": 974
+		},
+		{
+			"name": "/global/response.go",
+			"hash": "edCEIASPJrPRv+5IFBBu9Z3h4w5XNddd6vnAdRhBZuI=",
+			"size": 550
+		},
+		{
+			"name": "/global/variable.go",
+			"hash": "4jAw+tBWAKMme9b9oG7YrxTGd+/mH0+92fDUSIZQGCY=",
+			"size": 844
+		},
+		{
+			"name": "/go.mod",
+			"hash": "mJYVKZnMVPvqLZTGCbT47nd2VOfmbaDIjyZZ7fx5ILc=",
+			"size": 2002
+		},
+		{
+			"name": "/go.sum",
+			"hash": "A7dLp0+QSK2elul8Q9U1aaaWMo1xiFO+34FSuwEQI/w=",
+			"size": 10800
+		},
+		{
+			"name": "/LICENSE",
+			"hash": "OXLcl0T2SZ8Pmy2/dmlvKuetivmyPd5m1q+Gyd+zaYY=",
+			"size": 35149
+		},
+		{
+			"name": "/main.go",
+			"hash": "p5EDUm6DGxzY6Sa/q/VKqUp7jtNn6C0yIDSv+IGilGo=",
+			"size": 771
+		},
+		{
+			"name": "/model/battlereport.go",
+			"hash": "fknm/Se0jLc6unkxlbgkeFT3pct/3lnWVeZ9pFRxdS4=",
+			"size": 5832
+		},
+		{
+			"name": "/model/database.go",
+			"hash": "79bU9NjZHOkBUg6AYRbe8rD8WZXOPL5ZgQogNOuBzs4=",
+			"size": 1532
+		},
+		{
+			"name": "/model/report.go",
+			"hash": "EibRNTVh0+lmy0BTbpPJRJyob0ePbDcKjwp6tmSlQJU=",
+			"size": 5930
+		},
+		{
+			"name": "/model/task.go",
+			"hash": "B8YmYuIac9SkYgCBTND7mqgRlzJwCQ0f595//vIfHn4=",
+			"size": 2112
+		},
+		{
+			"name": "/model/teamuser.go",
+			"hash": "bDPmjs79Ua3FLRMYdMZCWv+i7y4YRmbhr+lqhgox+jc=",
+			"size": 1429
+		},
+		{
+			"name": "/npacp.go",
+			"hash": "1fAZglkqeTaLz5zx8e2ixLFyTZ2NlY5GA6ASFXHexoM=",
+			"size": 7708
+		},
+		{
+			"name": "/parse.go",
+			"hash": "rWqcnvbxK04i5TBLKeu4+H3D2QLpi9vP2fJHLra1RuI=",
+			"size": 15241
+		},
+		{
+			"name": "/README.md",
+			"hash": "YdnNy8YzzffPg+jQlAP3kDyJxj9HzuuhjOUIVIhTs/w=",
+			"size": 711
+		},
+		{
+			"name": "/wails.json",
+			"hash": "M/zV8vM/ITFzLg42VODK+4/JT4xcA3MO7ksFMJsCsys=",
+			"size": 331
+		}
+	],
+	"links": {
+		"stats": "https://data.jsdelivr.com/v1/stats/packages/gh/FlxSNX/stzbHelper@main"
+	}
+}

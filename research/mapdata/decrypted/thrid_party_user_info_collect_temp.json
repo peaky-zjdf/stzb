@@ -1,0 +1,9 @@
+��方个人信息清单",
+    "Content": [
+        "广点通转化SDK",
+        "使用目的：广告监测、广告归因、广告效果优化",
+        "第三方主体：深圳市腾讯计算机系统有限公司",
+        "数据类型：设备标识符（Android ID、OAID、meid、IDFA、IDFV、IMEI）、设备型号、设备启动时间、系统语言、开发者应用包名、使用状态，联网权限、检测联网方式、读取电话状态、写入外置存储器、广告曝光、点击数据",
+        "处理方式：去标识化和加密处理",
+        "隐私政策链接：https://datanexus.qq.com/doc/develop/compliance/android/privacy_policy"
+  O�#�

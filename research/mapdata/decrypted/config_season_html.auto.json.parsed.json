@@ -1,0 +1,1789 @@
+{
+ "LINK_MAP_CFG": {
+  "14": [
+   "20210909/35877_965281",
+   "20210909/35877_754010",
+   "20250110/35877_1205972"
+  ],
+  "24": [
+   "20210909/35877_764352",
+   "20210909/35877_764353",
+   "20250110/35877_1205907"
+  ],
+  "34": [
+   "20210909/35877_772619",
+   "20210909/35877_823928",
+   "20250110/35877_1205913"
+  ],
+  "54": [
+   "20210910/35877_855299;20210910/35877_855302",
+   "20210909/35877_855304",
+   "20250110/35877_1205970"
+  ],
+  "64": [
+   "20210909/35877_816007",
+   "20210909/35877_845297",
+   "20210909/35877_886031"
+  ],
+  "74": [
+   "20210909/35877_832119",
+   "20210909/35877_832121",
+   "20250110/35877_1205974"
+  ],
+  "84": [
+   "20210909/35877_848405",
+   "20210909/35877_848406",
+   "20210909/35877_886033"
+  ],
+  "94": [
+   "20210909/35877_933914",
+   "20210909/35877_933915",
+   "20210909/35877_933917"
+  ],
+  "204": [
+   "20210909/35877_891905",
+   "20210909/35877_891907",
+   "20250110/35877_1205925"
+  ],
+  "214": [
+   "20210909/35877_923950",
+   "20210909/35877_923951",
+   "20250110/35877_1205929"
+  ],
+  "224": [
+   "20210909/35877_927871",
+   "20210909/35877_927872",
+   "20250110/35877_1205977"
+  ],
+  "904": [
+   "20250721/35877_1248698",
+   "20250721/35877_1248699",
+   "20250721/35877_1248700"
+  ],
+  "914": [
+   "20240705/35877_1165435",
+   "20240705/35877_1165428",
+   "20240705/35877_1165431"
+  ],
+  "234": [
+   "20210909/35877_947598",
+   "20210909/35877_947597",
+   "20250110/35877_1205979"
+  ],
+  "244": [
+   "20211019/35877_980244",
+   "20211019/35877_980245",
+   "20250110/35877_1205982"
+  ],
+  "254": [
+   "20220419/35877_1013462",
+   "20220419/35877_1013463",
+   "20250110/35877_1205984"
+  ],
+  "264": [
+   "20230223/35877_1074806",
+   "20230223/35877_1074807",
+   "20250110/35877_1205936"
+  ],
+  "274": [
+   "20230724/35877_1100408",
+   "20230724/35877_1100409",
+   "20250110/35877_1205941"
+  ],
+  "284": [
+   "20231101/35877_1117809",
+   "20231101/35877_1117804",
+   "20250110/35877_1205949"
+  ],
+  "294": [
+   "20240318/35877_1143840",
+   "20240318/35877_1143841",
+   "20250110/35877_1205955"
+  ],
+  "304": [
+   "20240417/35877_1150014",
+   "20240417/35877_1150015",
+   "20250110/35877_1205919"
+  ],
+  "314": [
+   "20240718/35877_1168147",
+   "20240718/35877_1168148",
+   "20250110/35877_1205962"
+  ],
+  "324": [
+   "20241125/35877_1195875",
+   "20241125/35877_1195872",
+   "20250110/35877_1205969"
+  ],
+  "334": [
+   "20250331/35877_1223254",
+   "20250331/35877_1223255",
+   "20250331/35877_1223256"
+  ],
+  "344": [
+   "20250520/35877_1231923",
+   "20250520/35877_1231924",
+   "20250520/35877_1231925"
+  ],
+  "354": [
+   "20250722/35877_1248832",
+   "20250722/35877_1248833",
+   "20250722/35877_1248834"
+  ],
+  "364": [
+   "20251208/35877_1275302",
+   "20251208/35877_1275308",
+   "20251208/35877_1275315"
+  ],
+  "1014": [
+   "20210909/35877_754006",
+   "20210909/35877_754010",
+   "20210909/35877_886027"
+  ],
+  "5224": [
+   "20220209/35877_1001694",
+   "20220209/35877_1001695",
+   "20250110/35877_1205978"
+  ],
+  "5054": [
+   "20210910/35877_855299;20220113/35877_997633",
+   "20210909/35877_855304",
+   "20250110/35877_1205971"
+  ],
+  "5014": [
+   "20220222/35877_1003465",
+   "20220222/35877_1003466",
+   "20250110/35877_1205973"
+  ],
+  "5074": [
+   "20210909/35877_832119",
+   "20210909/35877_832121",
+   "20250110/35877_1205976"
+  ],
+  "5204": [
+   "20210909/35877_891905",
+   "20210909/35877_891907",
+   "20250110/35877_1205926"
+  ],
+  "5024": [
+   "20220222/35877_1003462",
+   "20220222/35877_1003461",
+   "20250110/35877_1205908"
+  ],
+  "5234": [
+   "20210909/35877_947598",
+   "20210909/35877_947597",
+   "20250110/35877_1205981"
+  ],
+  "5034": [
+   "20210909/35877_772619",
+   "20210909/35877_823928",
+   "20250110/35877_1205914"
+  ],
+  "5214": [
+   "20210909/35877_923950",
+   "20210909/35877_923951",
+   "20250110/35877_1205930"
+  ],
+  "5094": [
+   "20210909/35877_933914",
+   "20210909/35877_933915",
+   "20220419/35877_1013365"
+  ],
+  "5244": [
+   "20220602/35877_1022330",
+   "20220602/35877_1022331",
+   "20250110/35877_1205983"
+  ],
+  "5254": [
+   "20221220/35877_1058429",
+   "20221220/35877_1058430",
+   "20250110/35877_1205986"
+  ],
+  "5264": [
+   "20230224/35877_1075012",
+   "20230224/35877_1075013",
+   "20250110/35877_1205937"
+  ],
+  "5274": [
+   "20230724/35877_1100408",
+   "20230722/35877_1100153",
+   "20250110/35877_1205942"
+  ],
+  "5284": [
+   "20231103/35877_1118253",
+   "20231103/35877_1118252",
+   "20250110/35877_1205950"
+  ],
+  "5294": [
+   "20240318/35877_1143840",
+   "20240318/35877_1143841",
+   "20250110/35877_1205956"
+  ],
+  "5304": [
+   "20240418/35877_1150193",
+   "20240418/35877_1150194",
+   "20250110/35877_1205920"
+  ],
+  "5314": [
+   "20240718/35877_1168147",
+   "20240718/35877_1168148",
+   "20250110/35877_1205963"
+  ],
+  "5334": [
+   "20250331/35877_1223254",
+   "20250331/35877_1223255",
+   "20250331/35877_1223790"
+  ],
+  "5354": [
+   "20250722/35877_1248832",
+   "20250722/35877_1248833",
+   "20250804/35877_1251830"
+  ],
+  "5364": [
+   "20251208/35877_1275302",
+   "20251208/35877_1275308",
+   "20251208/35877_1275313"
+  ],
+  "984": [
+   "20241012/35877_1186337",
+   "20241012/35877_1186339",
+   "20241012/35877_1186341"
+  ],
+  "994": [
+   "20210909/35877_832119",
+   "20210909/35877_832121",
+   "20210909/35877_886032"
+  ],
+  "10014": [
+   "20250527/35877_1237040",
+   "20250527/35877_1237041",
+   "20250527/35877_1237042"
+  ],
+  "15014": [
+   "20250527/35877_1237040",
+   "20250527/35877_1237041",
+   "20250527/35877_1237043"
+  ],
+  "10024": [
+   "20250729/35877_1250410",
+   "20250729/35877_1250411",
+   "20250729/35877_1250412"
+  ],
+  "15024": [
+   "20250729/35877_1250410",
+   "20250729/35877_1250411",
+   "20250729/35877_1250414"
+  ],
+  "10034": [
+   "20250609/35877_1239339",
+   "20250609/35877_1239340",
+   "20250609/35877_1239341"
+  ],
+  "15034": [
+   "20250609/35877_1239339",
+   "20250609/35877_1239340",
+   "20250609/35877_1239342"
+  ],
+  "10054": [
+   "20250704/35877_1245258;20250704/35877_1245259",
+   "20250704/35877_1245260",
+   "20250704/35877_1245261"
+  ],
+  "15054": [
+   "20250704/35877_1245258;20250704/35877_1245259",
+   "20250704/35877_1245260",
+   "20250704/35877_1245262"
+  ],
+  "10074": [
+   "20251020/35877_1265812",
+   "20251020/35877_1265813",
+   "20251020/35877_1265814"
+  ],
+  "15074": [
+   "20251020/35877_1265812",
+   "20251020/35877_1265813",
+   "20251020/35877_1265825"
+  ],
+  "10204": [
+   "20251105/35877_1269133",
+   "20251105/35877_1269134",
+   "20251105/35877_1269135"
+  ],
+  "15204": [
+   "20251105/35877_1269133",
+   "20251105/35877_1269134",
+   "20251105/35877_1269199"
+  ],
+  "10214": [
+   "20260902/35877_1312975",
+   "20260902/35877_1312976",
+   "20260902/35877_1312977"
+  ],
+  "15214": [
+   "20260902/35877_1312975",
+   "20260902/35877_1312976",
+   "20260902/35877_1312978"
+  ]
+ },
+ "LINK_MAP_CFG_WARFARE": {
+  "14": [
+   "20240111/35877_1131220",
+   "20240111/35877_1131221",
+   "20240111/35877_1131219"
+  ],
+  "5014": [
+   "20240111/35877_1131220",
+   "20240111/35877_1131221",
+   "20240111/35877_1131219"
+  ],
+  "34": [
+   "20240111/35877_1131220",
+   "20240111/35877_1131221",
+   "20240111/35877_1131219"
+  ],
+  "5034": [
+   "20240111/35877_1131220",
+   "20240111/35877_1131221",
+   "20240111/35877_1131219"
+  ],
+  "214": [
+   "20240111/35877_1131220",
+   "20240111/35877_1131221",
+   "20240111/35877_1131219"
+  ],
+  "5214": [
+   "20240111/35877_1131220",
+   "20240111/35877_1131221",
+   "20240111/35877_1131219"
+  ]
+ },
+ "LINK_MAP_CFG_NEW_OF_REWARD": {
+  "5074": "20250110/35877_1205976",
+  "5294": "20250110/35877_1205956"
+ },
+ "LINK_MAP_CFG_OF_REWARD_PERSON_ASSESSMENT": {
+  "14": "20230608/35877_1092360",
+  "24": "20230608/35877_1092370",
+  "34": "20230608/35877_1092376",
+  "54": "20230608/35877_1092425",
+  "74": "20230608/35877_1092430",
+  "94": "20230608/35877_1092436",
+  "204": "20230608/35877_1092472",
+  "214": "20230608/35877_1092477",
+  "224": "20230608/35877_1092479",
+  "904": "20231019/35877_1115699",
+  "234": "20230608/35877_1092482",
+  "244": "20230609/35877_1092537",
+  "254": "20230609/35877_1092540",
+  "264": "20230609/35877_1092543",
+  "5224": "20230608/35877_1092480",
+  "5054": "20230608/35877_1092427",
+  "5014": "20230608/35877_1092362",
+  "5204": "20230608/35877_1092475",
+  "5024": "20230608/35877_1092372",
+  "5234": "20230608/35877_1092485",
+  "5034": "20230608/35877_1092379",
+  "5214": "20230608/35877_1092478",
+  "5094": "20230608/35877_1092440",
+  "5244": "20230609/35877_1092538",
+  "5254": "20230609/35877_1092541",
+  "5264": "20230609/35877_1092544"
+ },
+ "LINK_MAP_CFG_SEA": {
+  "zh_Hans": {
+   "14": [
+    "https://www.daisangoku.com/20230724/31175_1100436.html",
+    "https://www.daisangoku.com/20230724/31175_1100437.html",
+    "https://www.daisangoku.com/20250116/31175_1207128.html"
+   ],
+   "24": [
+    "https://www.daisangoku.com/20230614/31175_1093368.html",
+    "https://www.daisangoku.com/20230614/31175_1093369.html",
+    "https://www.daisangoku.com/20250110/31175_1205912.html"
+   ],
+   "34": [
+    "https://www.daisangoku.com/20240308/31175_1142347.html",
+    "https://www.daisangoku.com/20240308/31175_1142348.html",
+    "https://www.daisangoku.com/20250110/31175_1205915.html"
+   ],
+   "54": [
+    ";",
+    "https://www.daisangoku.com/20221223/31175_1059082.html",
+    "https://www.daisangoku.com/20250116/31175_1207342.html"
+   ],
+   "94": [
+    "https://www.daisangoku.com/20221223/31175_1059157.html",
+    "https://www.daisangoku.com/20221223/31175_1059158.html",
+    "https://www.daisangoku.com/20221223/31175_1059159.html"
+   ],
+   "204": [
+    "https://www.daisangoku.com/20221223/31175_1059043.html",
+    "https://www.daisangoku.com/20221223/31175_1059045.html",
+    "https://www.daisangoku.com/20221223/31175_1059047.html"
+   ],
+   "214": [
+    "https://www.daisangoku.com/20230607/31175_1092203.html",
+    "https://www.daisangoku.com/20230607/31175_1092206.html",
+    "https://www.daisangoku.com/20250110/31175_1205933.html"
+   ],
+   "224": [
+    "https://www.daisangoku.com/20230918/31175_1110331.html",
+    "https://www.daisangoku.com/20230918/31175_1110332.html",
+    "https://www.daisangoku.com/20250116/31175_1207344.html"
+   ],
+   "234": [
+    "https://www.daisangoku.com/20230216/31175_1073678.html",
+    "https://www.daisangoku.com/20230216/31175_1073675.html",
+    "https://www.daisangoku.com/20250116/31175_1207329.html"
+   ],
+   "244": [
+    "https://www.daisangoku.com/20230709/31175_1097562.html",
+    "https://www.daisangoku.com/20230709/31175_1097563.html",
+    "https://www.daisangoku.com/20250116/31175_1207332.html"
+   ],
+   "254": [
+    "https://www.daisangoku.com/20221209/31175_1056919.html",
+    "https://www.daisangoku.com/20221209/31175_1056920.html",
+    "https://www.daisangoku.com/20250116/31175_1207337.html"
+   ],
+   "264": [
+    "https://www.daisangoku.com/20230223/31175_1074803.html",
+    "https://www.daisangoku.com/20230223/31175_1074804.html",
+    "https://www.daisangoku.com/20250110/31175_1205938.html"
+   ],
+   "274": [
+    "https://www.daisangoku.com/20230718/31175_1099302.html",
+    "https://www.daisangoku.com/20230718/31175_1099303.html",
+    "https://www.daisangoku.com/20250110/31175_1205943.html"
+   ],
+   "284": [
+    "https://www.daisangoku.com/20231101/31175_1117817.html",
+    "https://www.daisangoku.com/20231101/31175_1117816.html",
+    "https://www.daisangoku.com/20250110/31175_1205951.html"
+   ],
+   "294": [
+    "https://www.daisangoku.com/20240318/31175_1143817.html",
+    "https://www.daisangoku.com/20240318/31175_1143818.html",
+    "https://www.daisangoku.com/20250110/31175_1205959.html"
+   ],
+   "304": [
+    "https://www.daisangoku.com/20240417/31175_1149992.html",
+    "https://www.daisangoku.com/20240417/31175_1149993.html",
+    "https://www.daisangoku.com/20250110/31175_1205924.html"
+   ],
+   "314": [
+    "https://www.daisangoku.com/20240719/31175_1168256.html",
+    "https://www.daisangoku.com/20240719/31175_1168257.html",
+    "https://www.daisangoku.com/20250110/31175_1205964.html"
+   ],
+   "334": [
+    "https://www.daisangoku.com/20250331/31175_1223638.html",
+    "https://www.daisangoku.com/20250331/31175_1223640.html",
+    "https://www.daisangoku.com/20250331/31175_1223641.html"
+   ],
+   "344": [
+    "http://www.daisangoku.com/20250430/31175_1231936.html",
+    "http://www.daisangoku.com/20250430/31175_1231937.html",
+    "http://www.daisangoku.com/20250430/31175_1231938.html"
+   ],
+   "354": [
+    "https://www.daisangoku.com/20250828/31175_1256536.html",
+    "https://www.daisangoku.com/20250828/31175_1256537.html",
+    "https://www.daisangoku.com/20250828/31175_1256539.html"
+   ],
+   "364": [
+    "https://www.daisangoku.com/20251226/31175_1278771.html",
+    "https://www.daisangoku.com/20251226/31175_1278775.html",
+    "https://www.daisangoku.com/20251226/31175_1278799.html"
+   ],
+   "984": [
+    "https://www.daisangoku.com/20230921/31175_1111090.html",
+    "https://www.daisangoku.com/20230921/31175_1111091.html",
+    "https://www.daisangoku.com/20230921/31175_1111092.html"
+   ]
+  },
+  "zh_Hant": {
+   "14": [
+    "https://stzb.gamedreamer.com.tw/chsjl/force.html",
+    "https://stzb.gamedreamer.com.tw/chsjl/map.html",
+    "https://stzb.gamedreamer.com.tw/chsjl/nreward.html"
+   ],
+   "24": [
+    "https://stzb.gamedreamer.com.tw/jshju/map.html",
+    "https://stzb.gamedreamer.com.tw/jshju/system.html",
+    "https://stzb.gamedreamer.com.tw/jshju/nreward.html"
+   ],
+   "34": [
+    "https://stzb.gamedreamer.com.tw/ndjsj/power.html",
+    "https://stzb.gamedreamer.com.tw/ndjsj/alliance.html",
+    "https://stzb.gamedreamer.com.tw/ndjsj/nreward.html"
+   ],
+   "54": [
+    "https://stzb.gamedreamer.com.tw/yxzh/ctbz.html;https://stzb.gamedreamer.com.tw/yxzh/fgtx.html",
+    "https://stzb.gamedreamer.com.tw/yxzh/wjpy.html",
+    "https://stzb.gamedreamer.com.tw/ishzh/nreward.html"
+   ],
+   "64": [
+    "https://stzb.gamedreamer.com.tw/bjt/bjt.html",
+    "https://stzb.gamedreamer.com.tw/bjt/mwq.html",
+    "https://stzb.gamedreamer.com.tw/bjt/sjjl.html"
+   ],
+   "74": [
+    "https://stzb.gamedreamer.com.tw/tcxb/py.html",
+    "https://stzb.gamedreamer.com.tw/tcxb/gf.html",
+    "https://stzb.gamedreamer.com.tw/tchxb/nreward.html"
+   ],
+   "84": [
+    "https://stzb.gamedreamer.com.tw/spfy/tech.html",
+    "https://stzb.gamedreamer.com.tw/spfy/alliance.html",
+    "https://stzb.gamedreamer.com.tw/spfy/reward.html"
+   ],
+   "94": [
+    "https://stzb.gamedreamer.com.tw/ytss/strategy.html",
+    "https://stzb.gamedreamer.com.tw/ytss/map.html",
+    "https://stzb.gamedreamer.com.tw/ytss/reward.html"
+   ],
+   "204": [
+    "https://stzb.gamedreamer.com.tw/tslh/force.html",
+    "https://stzb.gamedreamer.com.tw/tslh/captive.html",
+    "https://stzb.gamedreamer.com.tw/tshlh/nreward.html"
+   ],
+   "214": [
+    "https://stzb.gamedreamer.com.tw/gijsh/strategy.html",
+    "https://stzb.gamedreamer.com.tw/gijsh/stamp.html",
+    "https://stzb.gamedreamer.com.tw/ginjsh/nreward.html"
+   ],
+   "224": [
+    "https://stzb.gamedreamer.com.tw/rezfgs/generation.html",
+    "https://stzb.gamedreamer.com.tw/rezfgs/technology.html",
+    "https://stzb.gamedreamer.com.tw/rezfgs/nreward.html"
+   ],
+   "234": [
+    "https://stzb.gamedreamer.com.tw/bhchch/instrument.html",
+    "https://stzb.gamedreamer.com.tw/bhchch/construction.html",
+    "https://stzb.gamedreamer.com.tw/bhchch/nreward.html"
+   ],
+   "244": [
+    "https://stzb.gamedreamer.com.tw/nfhltr/connection.html",
+    "https://stzb.gamedreamer.com.tw/nfhltr/products.html",
+    "https://stzb.gamedreamer.com.tw/nfhltrule/nreward.html"
+   ],
+   "254": [
+    "https://stzb.gamedreamer.com.tw/jzly/country.html",
+    "https://stzb.gamedreamer.com.tw/jzly/parties.html",
+    "https://stzb.gamedreamer.com.tw/jzlye/nreward.html"
+   ],
+   "264": [
+    "https://www.daisangoku.com/20230223/31175_1074803.html",
+    "https://www.daisangoku.com/20230223/31175_1074804.html",
+    "https://stzb.gamedreamer.com.tw/gdfd/nreward.html"
+   ],
+   "274": [
+    "https://stzb.gamedreamer.com.tw/gdjf/hostility.html",
+    "https://stzb.gamedreamer.com.tw/gdjf/warehouse.html",
+    "https://stzb.gamedreamer.com.tw/gdjf/nreward.html"
+   ],
+   "284": [
+    "https://stzb.gamedreamer.com.tw/trbob/war.html",
+    "https://stzb.gamedreamer.com.tw/trbob/river.html",
+    "https://stzb.gamedreamer.com.tw/trbob/nreward.html"
+   ],
+   "294": [
+    "https://stzb.gamedreamer.com.tw/byjm/develp.html",
+    "https://stzb.gamedreamer.com.tw/byjm/map.html",
+    "https://stzb.gamedreamer.com.tw/byjm/nreward.html"
+   ],
+   "304": [
+    "https://stzb.gamedreamer.com.tw/shtcb/season.html",
+    "https://stzb.gamedreamer.com.tw/shtcb/war.html",
+    "https://stzb.gamedreamer.com.tw/shtcb/nreward.html"
+   ],
+   "314": [
+    "https://stzb.gamedreamer.com.tw/jjel/terrain.html",
+    "https://stzb.gamedreamer.com.tw/jjel/cocamp.html",
+    "https://stzb.gamedreamer.com.tw/jjel/nreward.html"
+   ],
+   "334": [
+    "https://stzb.gamedreamer.com.tw/sjbg/snow.html",
+    "https://stzb.gamedreamer.com.tw/sjbg/bonfire.html",
+    "https://stzb.gamedreamer.com.tw/sjbg/divine.html"
+   ],
+   "344": [
+    "https://stzb.gamedreamer.com.tw/bfsh/asist.html",
+    "https://stzb.gamedreamer.com.tw/bfsh/prepared.html",
+    "https://stzb.gamedreamer.com.tw/bfsh/beacon.html"
+   ],
+   "354": [
+    "https://stzb.gamedreamer.com.tw/nbjt/format.html",
+    "https://stzb.gamedreamer.com.tw/nbjt/qimen.html",
+    "https://stzb.gamedreamer.com.tw/nbjt/occupy.html"
+   ],
+   "364": [
+    "https://stzb.gamedreamer.com.tw/hjsz/march.html",
+    "https://stzb.gamedreamer.com.tw/hjsz/frontline.html",
+    "https://stzb.gamedreamer.com.tw/hjsz/strategy.html"
+   ],
+   "984": [
+    "https://stzb.gamedreamer.com.tw/event/lsjs.html",
+    "https://stzb.gamedreamer.com.tw/event/gtrgl.html",
+    "https://stzb.gamedreamer.com.tw/event/sdsg.html"
+   ]
+  },
+  "ja": {
+   "14": [
+    "https://www.daisangoku.com/20230720/31175_1099679.html",
+    "https://www.daisangoku.com/20230720/31175_1099677.html",
+    "https://www.daisangoku.com/20250116/31175_1207129.html"
+   ],
+   "24": [
+    "https://www.daisangoku.com/20230614/31175_1093377.html",
+    "https://www.daisangoku.com/20230614/31175_1093378.html",
+    "https://www.daisangoku.com/20250110/31175_1205909.html"
+   ],
+   "34": [
+    "https://www.daisangoku.com/20240308/31175_1142352.html",
+    "https://www.daisangoku.com/20240308/31175_1142353.html",
+    "https://www.daisangoku.com/20250110/31175_1205916.html"
+   ],
+   "54": [
+    "https://www.daisangoku.com/20200218/31175_864494.html;https://www.daisangoku.com/20200218/31175_864498.html",
+    "https://www.daisangoku.com/20200218/31175_864493.html",
+    "https://www.daisangoku.com/20250306/31175_1216636.html"
+   ],
+   "64": [
+    "https://www.daisangoku.com/20200511/31175_880053.html",
+    "https://www.daisangoku.com/20200511/31175_880054.html",
+    "https://www.daisangoku.com/20200511/31175_880055.html"
+   ],
+   "74": [
+    "https://www.daisangoku.com/20230530/31175_1090806.html",
+    "https://www.daisangoku.com/20230530/31175_1090807.html",
+    "https://www.daisangoku.com/20250116/31175_1207340.html"
+   ],
+   "84": [
+    "https://www.daisangoku.com/20210309/31175_935757.html",
+    "https://www.daisangoku.com/20210309/31175_935750.html",
+    "https://www.daisangoku.com/20210309/31175_935755.html"
+   ],
+   "94": [
+    "https://www.daisangoku.com/20210615/31175_953617.html",
+    "https://www.daisangoku.com/20210615/31175_953616.html",
+    "https://www.daisangoku.com/20210615/31175_953619.html"
+   ],
+   "204": [
+    "https://www.daisangoku.com/20220728/31175_1033590.html",
+    "https://www.daisangoku.com/20220728/31175_1033593.html",
+    "https://www.daisangoku.com/20250110/31175_1205928.html"
+   ],
+   "214": [
+    "https://www.daisangoku.com/20230607/31175_1092057.html",
+    "https://www.daisangoku.com/20230607/31175_1092062.html",
+    "https://www.daisangoku.com/20250110/31175_1205932.html"
+   ],
+   "224": [
+    "https://www.daisangoku.com/20230918/31175_1110339.html",
+    "https://www.daisangoku.com/20230918/31175_1110340.html",
+    "https://www.daisangoku.com/20250116/31175_1207345.html"
+   ],
+   "234": [
+    "https://www.daisangoku.com/20230216/31175_1073601.html",
+    "https://www.daisangoku.com/20230216/31175_1073602.html",
+    "https://www.daisangoku.com/20250116/31175_1207330.html"
+   ],
+   "244": [
+    "https://www.daisangoku.com/20230709/31175_1097568.html",
+    "https://www.daisangoku.com/20230709/31175_1097570.html",
+    "https://www.daisangoku.com/20250116/31175_1207334.html"
+   ],
+   "254": [
+    "https://www.daisangoku.com/20221208/31175_1056862.html",
+    "https://www.daisangoku.com/20221208/31175_1056864.html",
+    "https://www.daisangoku.com/20250116/31175_1207338.html"
+   ],
+   "264": [
+    "https://www.daisangoku.com/20230223/31175_1074792.html",
+    "https://www.daisangoku.com/20230223/31175_1074793.html",
+    "https://www.daisangoku.com/20250110/31175_1205939.html"
+   ],
+   "274": [
+    "https://www.daisangoku.com/20230718/31175_1099315.html",
+    "https://www.daisangoku.com/20230718/31175_1099316.html",
+    "https://www.daisangoku.com/20250110/31175_1205945.html"
+   ],
+   "284": [
+    "https://www.daisangoku.com/20231101/31175_1117820.html",
+    "https://www.daisangoku.com/20231101/31175_1117819.html",
+    "https://www.daisangoku.com/20250110/31175_1205952.html"
+   ],
+   "294": [
+    "https://www.daisangoku.com/20240318/31175_1143821.html",
+    "https://www.daisangoku.com/20240318/31175_1143822.html",
+    "https://www.daisangoku.com/20250110/31175_1205957.html"
+   ],
+   "304": [
+    "https://www.daisangoku.com/20240417/31175_1149984.html",
+    "https://www.daisangoku.com/20240417/31175_1149985.html",
+    "https://www.daisangoku.com/20250110/31175_1205923.html"
+   ],
+   "314": [
+    "https://www.daisangoku.com/20240719/31175_1168264.html",
+    "https://www.daisangoku.com/20240719/31175_1168265.html",
+    "https://www.daisangoku.com/20250110/31175_1205965.html"
+   ],
+   "334": [
+    "https://www.daisangoku.com/20250328/31175_1223271.html",
+    "https://www.daisangoku.com/20250328/31175_1223272.html",
+    "https://www.daisangoku.com/20250328/31175_1223273.html"
+   ],
+   "344": [
+    "http://www.daisangoku.com/20250430/31175_1231927.html",
+    "http://www.daisangoku.com/20250430/31175_1231928.html",
+    "http://www.daisangoku.com/20250430/31175_1231929.html"
+   ],
+   "354": [
+    "https://www.daisangoku.com/20250820/31175_1254969.html",
+    "https://www.daisangoku.com/20250820/31175_1254974.html",
+    "https://www.daisangoku.com/20250820/31175_1254980.html"
+   ],
+   "364": [
+    "https://www.daisangoku.com/20251226/31175_1278773.html",
+    "https://www.daisangoku.com/20251226/31175_1278788.html",
+    "https://www.daisangoku.com/20251226/31175_1278802.html"
+   ],
+   "984": [
+    "https://www.daisangoku.com/20230921/31175_1111101.html",
+    "https://www.daisangoku.com/20230921/31175_1111102.html",
+    "https://www.daisangoku.com/20230921/31175_1111103.html"
+   ]
+  },
+  "ko": {
+   "14": [
+    "https://www.infiniteborders.kr/20230720/37029_1099676.html",
+    "https://www.infiniteborders.kr/20230720/37029_1099674.html",
+    "https://www.infiniteborders.kr/20250116/37029_1207130.html"
+   ],
+   "24": [
+    "https://www.infiniteborders.kr/20230614/37029_1093380.html",
+    "https://www.infiniteborders.kr/20230614/37029_1093381.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205910.html"
+   ],
+   "34": [
+    "https://www.infiniteborders.kr/20240308/37029_1142363.html",
+    "https://www.infiniteborders.kr/20240308/37029_1142364.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205917.html"
+   ],
+   "54": [
+    "https://d2ef07w1101v54.cloudfront.net/guide_season/Season_explanation4.html;https://d2ef07w1101v54.cloudfront.net/guide_season/Season_explanation3.html",
+    "https://d2ef07w1101v54.cloudfront.net/guide_season/Season_explanation1.html",
+    "https://www.infiniteborders.kr/20250306/37029_1216634.html"
+   ],
+   "64": [
+    "https://s3-ap-southeast-1.amazonaws.com/g10kr.cdn.netease.com/guide_paljindo/season_main.html",
+    "https://s3-ap-southeast-1.amazonaws.com/g10kr.cdn.netease.com/guide_paljindo/season_battle.html",
+    "https://s3-ap-southeast-1.amazonaws.com/g10kr.cdn.netease.com/guide_paljindo/season_reward.html"
+   ],
+   "74": [
+    "https://www.infiniteborders.kr/20230530/37029_1090831.html",
+    "https://www.infiniteborders.kr/20230530/37029_1090832.html",
+    "https://www.infiniteborders.kr/20250116/37029_1207341.html"
+   ],
+   "84": [
+    "https://s3-ap-southeast-1.amazonaws.com/g10kr.cdn.netease.com/guide_20210113_kr/season.html",
+    "https://s3-ap-southeast-1.amazonaws.com/g10kr.cdn.netease.com/guide_20210113_kr/skill.html",
+    "https://s3-ap-southeast-1.amazonaws.com/g10kr.cdn.netease.com/guide_20210113_kr/reward.html"
+   ],
+   "94": [
+    "https://s3.ap-southeast-1.amazonaws.com/g10kr.cdn.netease.com/guide_20210607/military_strategy.html",
+    "https://s3.ap-southeast-1.amazonaws.com/g10kr.cdn.netease.com/guide_20210607/map_change.html",
+    "https://s3.ap-southeast-1.amazonaws.com/g10kr.cdn.netease.com/guide_20210607/season_closing.html"
+   ],
+   "204": [
+    "https://www.infiniteborders.kr/20220728/37029_1033605.html",
+    "https://www.infiniteborders.kr/20220728/37029_1033610.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205927.html"
+   ],
+   "214": [
+    "https://www.infiniteborders.kr/20230607/37029_1092046.html",
+    "https://www.infiniteborders.kr/20230607/37029_1092047.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205931.html"
+   ],
+   "224": [
+    "https://www.infiniteborders.kr/20230918/37029_1110367.html",
+    "https://www.infiniteborders.kr/20230918/37029_1110368.html",
+    "https://www.infiniteborders.kr/20250116/37029_1207346.html"
+   ],
+   "234": [
+    "https://www.infiniteborders.kr/20230216/37029_1073604.html",
+    "https://www.infiniteborders.kr/20230216/37029_1073605.html",
+    "https://www.infiniteborders.kr/20250116/37029_1207331.html"
+   ],
+   "244": [
+    "https://www.infiniteborders.kr/20230709/37029_1097573.html",
+    "https://www.infiniteborders.kr/20230709/37029_1097574.html",
+    "https://www.infiniteborders.kr/20250116/37029_1207333.html"
+   ],
+   "254": [
+    "https://www.infiniteborders.kr/20221208/37029_1056854.html",
+    "https://www.infiniteborders.kr/20221208/37029_1056855.html",
+    "https://www.infiniteborders.kr/20250116/37029_1207339.html"
+   ],
+   "264": [
+    "https://www.infiniteborders.kr/20230223/37029_1074787.html",
+    "https://www.infiniteborders.kr/20230223/37029_1074788.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205940.html"
+   ],
+   "274": [
+    "https://www.infiniteborders.kr/20230718/37029_1099318.html",
+    "https://www.infiniteborders.kr/20230718/37029_1099319.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205947.html"
+   ],
+   "284": [
+    "https://www.infiniteborders.kr/20231101/37029_1117838.html",
+    "https://www.infiniteborders.kr/20231101/37029_1117837.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205953.html"
+   ],
+   "294": [
+    "https://www.infiniteborders.kr/20240318/37029_1143832.html",
+    "https://www.infiniteborders.kr/20240318/37029_1143833.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205960.html"
+   ],
+   "304": [
+    "https://www.infiniteborders.kr/20240417/37029_1149978.html",
+    "https://www.infiniteborders.kr/20240417/37029_1149982.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205921.html"
+   ],
+   "314": [
+    "https://www.infiniteborders.kr/20240719/37029_1168268.html",
+    "https://www.infiniteborders.kr/20240719/37029_1168269.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205966.html"
+   ],
+   "334": [
+    "https://www.infiniteborders.kr/20250328/37029_1223278.html",
+    "https://www.infiniteborders.kr/20250328/37029_1223279.html",
+    "https://www.infiniteborders.kr/20250328/37029_1223280.html"
+   ],
+   "344": [
+    "https://www.infiniteborders.kr/20250430/37029_1231930.html",
+    "https://www.infiniteborders.kr/20250430/37029_1231931.html",
+    "https://www.infiniteborders.kr/20250430/37029_1231932.html"
+   ],
+   "354": [
+    "https://www.infiniteborders.kr/20250820/37029_1254970.html",
+    "https://www.infiniteborders.kr/20250820/37029_1254975.html",
+    "https://www.infiniteborders.kr/20250820/37029_1254981.html"
+   ],
+   "364": [
+    "https://www.infiniteborders.kr/20251226/37029_1278774.html",
+    "https://www.infiniteborders.kr/20251226/37029_1278796.html",
+    "https://www.infiniteborders.kr/20251226/37029_1278803.html"
+   ],
+   "984": [
+    "https://www.infiniteborders.kr/20230921/37029_1111104.html",
+    "https://www.infiniteborders.kr/20230921/37029_1111105.html",
+    "https://www.infiniteborders.kr/20230921/37029_1111106.html"
+   ]
+  },
+  "th": {
+   "14": [
+    "https://www.infinitebordersgame.com/client/manual/20230720/39160_1099682.html",
+    "https://www.infinitebordersgame.com/client/manual/20230720/39160_1099680.html",
+    "https://www.infinitebordersgame.com/client/manual/20250116/39160_1207131.html"
+   ],
+   "24": [
+    "https://www.daisangoku.com/20230614/31175_1093374.html",
+    "https://www.daisangoku.com/20230614/31175_1093375.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205911.html"
+   ],
+   "34": [
+    "https://www.daisangoku.com/20240308/31175_1142359.html",
+    "https://www.daisangoku.com/20240308/31175_1142360.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205918.html"
+   ],
+   "54": [
+    ";",
+    "",
+    "https://www.infinitebordersgame.com/client/manual/20250306/39160_1216640.html"
+   ],
+   "74": [
+    "https://www.daisangoku.com/20230530/31175_1090824.html",
+    "https://www.daisangoku.com/20230530/31175_1090825.html",
+    ""
+   ],
+   "204": [
+    "https://www.daisangoku.com/20240228/31175_1140315.html",
+    "https://www.daisangoku.com/20240228/31175_1140313.html",
+    "https://www.daisangoku.com/20240228/31175_1140314.html"
+   ],
+   "214": [
+    "https://www.daisangoku.com/20230607/31175_1092163.html",
+    "https://www.daisangoku.com/20230607/31175_1092173.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205934.html"
+   ],
+   "224": [
+    "https://www.daisangoku.com/20230918/31175_1110353.html",
+    "https://www.daisangoku.com/20230918/31175_1110354.html",
+    "https://www.infinitebordersgame.com/client/manual/20250116/39160_1207347.html"
+   ],
+   "234": [
+    "https://www.infinitebordersgame.com/client/manual/20251022/39160_1266268.html",
+    "https://www.infinitebordersgame.com/client/manual/20251022/39160_1266259.html",
+    "https://www.infinitebordersgame.com/client/manual/20251027/39160_1267195.html"
+   ],
+   "244": [
+    "https://www.daisangoku.com/20230709/31175_1097580.html",
+    "https://www.daisangoku.com/20230709/31175_1097581.html",
+    "https://www.infinitebordersgame.com/client/manual/20250116/39160_1207335.html"
+   ],
+   "254": [
+    "https://www.daisangoku.com/20221208/31175_1056872.html",
+    "https://www.daisangoku.com/20221208/31175_1056873.html",
+    "https://www.daisangoku.com/20221208/31175_1056874.html"
+   ],
+   "264": [
+    "https://www.daisangoku.com/20230223/31175_1074799.html",
+    "https://www.daisangoku.com/20230223/31175_1074800.html",
+    "https://www.daisangoku.com/20230223/31175_1074798.html"
+   ],
+   "274": [
+    "https://www.daisangoku.com/20230718/31175_1099312.html",
+    "https://www.daisangoku.com/20230718/31175_1099313.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205948.html"
+   ],
+   "284": [
+    "https://www.daisangoku.com/20231101/31175_1117825.html",
+    "https://www.daisangoku.com/20231101/31175_1117824.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205954.html"
+   ],
+   "294": [
+    "https://www.daisangoku.com/20240318/31175_1143828.html",
+    "https://www.daisangoku.com/20240318/31175_1143829.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205961.html"
+   ],
+   "304": [
+    "https://www.daisangoku.com/20240417/31175_1149997.html",
+    "https://www.daisangoku.com/20240417/31175_1149996.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205922.html"
+   ],
+   "314": [
+    "https://www.infinitebordersgame.com/client/manual/20240719/39160_1168271.html",
+    "https://www.infinitebordersgame.com/client/manual/20240719/39160_1168272.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205968.html"
+   ],
+   "334": [
+    "https://www.infinitebordersgame.com/client/manual/20250328/39160_1223284.html",
+    "https://www.infinitebordersgame.com/client/manual/20250328/39160_1223285.html",
+    "https://www.infinitebordersgame.com/client/manual/20250328/39160_1223286.html"
+   ],
+   "344": [
+    "https://www.infinitebordersgame.com/client/manual/20250430/39160_1231933.html",
+    "https://www.infinitebordersgame.com/client/manual/20250430/39160_1231934.html",
+    "https://www.infinitebordersgame.com/client/manual/20250430/39160_1231935.html"
+   ],
+   "354": [
+    "https://www.infinitebordersgame.com/client/manual/20250820/39160_1254967.html",
+    "https://www.infinitebordersgame.com/client/manual/20250820/39160_1254972.html",
+    "https://www.infinitebordersgame.com/client/manual/20250820/39160_1254977.html"
+   ],
+   "364": [
+    "https://www.infinitebordersgame.com/client/manual/20251226/39160_1278772.html",
+    "https://www.infinitebordersgame.com/client/manual/20251226/39160_1278779.html",
+    "https://www.infinitebordersgame.com/client/manual/20251226/39160_1278800.html"
+   ],
+   "984": [
+    "https://www.daisangoku.com/20230921/31175_1111097.html",
+    "https://www.daisangoku.com/20230921/31175_1111098.html",
+    "https://www.daisangoku.com/20230921/31175_1111099.html"
+   ]
+  },
+  "vi": {
+   "14": [
+    "https://www.infinitebordersgame.com/client/manual/20230720/39160_1099682.html",
+    "https://www.infinitebordersgame.com/client/manual/20230720/39160_1099680.html",
+    "https://www.infinitebordersgame.com/client/manual/20250116/39160_1207131.html"
+   ],
+   "24": [
+    "https://www.daisangoku.com/20230614/31175_1093371.html",
+    "https://www.daisangoku.com/20230614/31175_1093372.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205911.html"
+   ],
+   "34": [
+    "https://www.daisangoku.com/20240308/31175_1142356.html",
+    "https://www.daisangoku.com/20240308/31175_1142357.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205918.html"
+   ],
+   "54": [
+    ";",
+    "",
+    "https://www.infinitebordersgame.com/client/manual/20250306/39160_1216640.html"
+   ],
+   "74": [
+    "https://www.daisangoku.com/20230530/31175_1090817.html",
+    "https://www.daisangoku.com/20230530/31175_1090818.html",
+    "https://www.daisangoku.com/20230530/31175_1090820.html"
+   ],
+   "204": [
+    "https://www.daisangoku.com/20240228/31175_1140312.html",
+    "https://www.daisangoku.com/20240228/31175_1140310.html",
+    "https://www.daisangoku.com/20240228/31175_1140311.html"
+   ],
+   "214": [
+    "https://www.daisangoku.com/20230607/31175_1092191.html",
+    "https://www.daisangoku.com/20230607/31175_1092194.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205934.html"
+   ],
+   "224": [
+    "https://www.daisangoku.com/20230918/31175_1110346.html",
+    "https://www.daisangoku.com/20230918/31175_1110347.html",
+    "https://www.infinitebordersgame.com/client/manual/20250116/39160_1207347.html"
+   ],
+   "234": [
+    "https://www.infinitebordersgame.com/client/manual/20251022/39160_1266268.html",
+    "https://www.infinitebordersgame.com/client/manual/20251022/39160_1266259.html",
+    "https://www.infinitebordersgame.com/client/manual/20251027/39160_1267195.html"
+   ],
+   "244": [
+    "https://www.daisangoku.com/20230709/31175_1097576.html",
+    "https://www.daisangoku.com/20230709/31175_1097578.html",
+    "https://www.infinitebordersgame.com/client/manual/20250116/39160_1207335.html"
+   ],
+   "254": [
+    "https://www.daisangoku.com/20221208/31175_1056869.html",
+    "https://www.daisangoku.com/20221208/31175_1056870.html",
+    "https://www.daisangoku.com/20221208/31175_1056871.html"
+   ],
+   "264": [
+    "https://www.daisangoku.com/20230223/31175_1074796.html",
+    "https://www.daisangoku.com/20230223/31175_1074797.html",
+    "https://www.daisangoku.com/20230223/31175_1074795.html"
+   ],
+   "274": [
+    "https://www.daisangoku.com/20230718/31175_1099309.html",
+    "https://www.daisangoku.com/20230718/31175_1099310.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205948.html"
+   ],
+   "284": [
+    "https://www.daisangoku.com/20231101/31175_1117830.html",
+    "https://www.daisangoku.com/20231101/31175_1117829.html ",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205954.html"
+   ],
+   "294": [
+    "https://www.daisangoku.com/20240318/31175_1143824.html",
+    "https://www.daisangoku.com/20240318/31175_1143825.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205961.html"
+   ],
+   "304": [
+    "https://www.daisangoku.com/20240417/31175_1149987.html",
+    "https://www.daisangoku.com/20240417/31175_1149988.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205922.html"
+   ],
+   "314": [
+    "https://www.infinitebordersgame.com/client/manual/20240719/39160_1168271.html",
+    "https://www.infinitebordersgame.com/client/manual/20240719/39160_1168272.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205968.html"
+   ],
+   "334": [
+    "https://www.infinitebordersgame.com/client/manual/20250328/39160_1223284.html",
+    "https://www.infinitebordersgame.com/client/manual/20250328/39160_1223285.html",
+    "https://www.infinitebordersgame.com/client/manual/20250328/39160_1223286.html"
+   ],
+   "344": [
+    "https://www.infinitebordersgame.com/client/manual/20250430/39160_1231933.html",
+    "https://www.infinitebordersgame.com/client/manual/20250430/39160_1231934.html",
+    "https://www.infinitebordersgame.com/client/manual/20250430/39160_1231935.html"
+   ],
+   "354": [
+    "https://www.infinitebordersgame.com/client/manual/20250820/39160_1254967.html",
+    "https://www.infinitebordersgame.com/client/manual/20250820/39160_1254972.html",
+    "https://www.infinitebordersgame.com/client/manual/20250820/39160_1254977.html"
+   ],
+   "364": [
+    "https://www.infinitebordersgame.com/client/manual/20251226/39160_1278772.html",
+    "https://www.infinitebordersgame.com/client/manual/20251226/39160_1278779.html",
+    "https://www.infinitebordersgame.com/client/manual/20251226/39160_1278800.html"
+   ],
+   "984": [
+    "https://www.daisangoku.com/20230921/31175_1111094.html",
+    "https://www.daisangoku.com/20230921/31175_1111095.html",
+    "https://www.daisangoku.com/20230921/31175_1111096.html"
+   ]
+  },
+  "en": {
+   "14": [
+    "https://www.infinitebordersgame.com/client/manual/20230720/39160_1099682.html",
+    "https://www.infinitebordersgame.com/client/manual/20230720/39160_1099680.html",
+    "https://www.infinitebordersgame.com/client/manual/20250116/39160_1207131.html"
+   ],
+   "24": [
+    "https://www.infinitebordersgame.com/client/manual/20230614/39160_1093383.html",
+    "https://www.infinitebordersgame.com/client/manual/20230614/39160_1093384.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205911.html"
+   ],
+   "34": [
+    "https://www.infinitebordersgame.com/client/manual/20240308/39160_1142366.html",
+    "https://www.infinitebordersgame.com/client/manual/20240308/39160_1142367.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205918.html"
+   ],
+   "54": [
+    ";",
+    "",
+    "https://www.infinitebordersgame.com/client/manual/20250306/39160_1216640.html"
+   ],
+   "204": [
+    "https://www.infinitebordersgame.com/client/manual/20240228/39160_1140318.html",
+    "https://www.infinitebordersgame.com/client/manual/20240228/39160_1140316.html",
+    "https://www.infinitebordersgame.com/client/manual/20240228/39160_1140317.html"
+   ],
+   "214": [
+    "https://www.infinitebordersgame.com/client/manual/20230630/39160_1096196.html",
+    "https://www.infinitebordersgame.com/client/manual/20230630/39160_1096210.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205934.html"
+   ],
+   "224": [
+    "https://www.infinitebordersgame.com/client/manual/20230918/39160_1110359.html",
+    "https://www.infinitebordersgame.com/client/manual/20230918/39160_1110361.html",
+    "https://www.infinitebordersgame.com/client/manual/20250116/39160_1207347.html"
+   ],
+   "234": [
+    "https://www.infinitebordersgame.com/client/manual/20251022/39160_1266268.html",
+    "https://www.infinitebordersgame.com/client/manual/20251022/39160_1266259.html",
+    "https://www.infinitebordersgame.com/client/manual/20251027/39160_1267195.html"
+   ],
+   "244": [
+    "https://www.infinitebordersgame.com/client/manual/20230710/39160_1097708.html",
+    "https://www.infinitebordersgame.com/client/manual/20230710/39160_1097710.html",
+    "https://www.infinitebordersgame.com/client/manual/20250116/39160_1207335.html"
+   ],
+   "274": [
+    "https://www.infinitebordersgame.com/client/manual/20230718/39160_1099321.html",
+    "https://www.infinitebordersgame.com/client/manual/20230718/39160_1099322.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205948.html"
+   ],
+   "284": [
+    "https://www.infinitebordersgame.com/client/manual/20231101/39160_1117846.html",
+    "https://www.infinitebordersgame.com/client/manual/20231101/39160_1117845.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205954.html"
+   ],
+   "294": [
+    "https://www.infinitebordersgame.com/client/manual/20240318/39160_1143835.html",
+    "https://www.infinitebordersgame.com/client/manual/20240318/39160_1143836.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205961.html"
+   ],
+   "304": [
+    "https://www.infinitebordersgame.com/client/manual/20240417/39160_1149971.html",
+    "https://www.infinitebordersgame.com/client/manual/20240417/39160_1149975.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205922.html"
+   ],
+   "314": [
+    "https://www.infinitebordersgame.com/client/manual/20240719/39160_1168271.html",
+    "https://www.infinitebordersgame.com/client/manual/20240719/39160_1168272.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205968.html"
+   ],
+   "334": [
+    "https://www.infinitebordersgame.com/client/manual/20250328/39160_1223284.html",
+    "https://www.infinitebordersgame.com/client/manual/20250328/39160_1223285.html",
+    "https://www.infinitebordersgame.com/client/manual/20250328/39160_1223286.html"
+   ],
+   "344": [
+    "https://www.infinitebordersgame.com/client/manual/20250430/39160_1231933.html",
+    "https://www.infinitebordersgame.com/client/manual/20250430/39160_1231934.html",
+    "https://www.infinitebordersgame.com/client/manual/20250430/39160_1231935.html"
+   ],
+   "354": [
+    "https://www.infinitebordersgame.com/client/manual/20250820/39160_1254967.html",
+    "https://www.infinitebordersgame.com/client/manual/20250820/39160_1254972.html",
+    "https://www.infinitebordersgame.com/client/manual/20250820/39160_1254977.html"
+   ],
+   "364": [
+    "https://www.infinitebordersgame.com/client/manual/20251226/39160_1278772.html",
+    "https://www.infinitebordersgame.com/client/manual/20251226/39160_1278779.html",
+    "https://www.infinitebordersgame.com/client/manual/20251226/39160_1278800.html"
+   ],
+   "984": [
+    "https://www.infinitebordersgame.com/client/manual/20230921/39160_1111107.html",
+    "https://www.infinitebordersgame.com/client/manual/20230921/39160_1111108.html",
+    "https://www.infinitebordersgame.com/client/manual/20230921/39160_1111109.html"
+   ]
+  }
+ },
+ "SEASON_RECENT_CHANGE_URL": {
+  "40001": [
+   "20210719/29006_960764",
+   "20210812/29006_965836"
+  ],
+  "40005": [
+   "20220413/35877_1012615",
+   "20220413/35877_1012616",
+   "20220413/35877_1012617"
+  ],
+  "40006": [
+   "20220602/35877_1022335",
+   "20220602/35877_1022336",
+   "20220602/35877_1022337"
+  ],
+  "40007": [
+   "20250411/35877_1226777",
+   "20250411/35877_1226784",
+   ""
+  ],
+  "40008": [
+   "",
+   "20230223/35877_1074762",
+   "",
+   ""
+  ],
+  "40009": [
+   "20230223/35877_1074761",
+   "20230223/35877_1074762",
+   "20230223/35877_1074763"
+  ],
+  "40010": [
+   "20230420/35877_1084106",
+   "20230420/35877_1084107",
+   "20230420/35877_1084108"
+  ],
+  "40011": [
+   "20230511/35877_1087497",
+   "20230511/35877_1087498",
+   "20230511/35877_1087499"
+  ],
+  "40012": [
+   "20230523/35877_1089490",
+   "20230523/35877_1089491",
+   "20230523/35877_1089492"
+  ],
+  "40013": [
+   "20230602/35877_1091572"
+  ],
+  "40014": [
+   "20240308/35877_1142322",
+   "20240308/35877_1142323",
+   "20240308/35877_1142324"
+  ],
+  "40015": [
+   "20240401/35877_1146643",
+   "20240401/35877_1146644",
+   "20240401/35877_1146645"
+  ],
+  "40016": [
+   "20250808/35877_1252722",
+   "20250110/35877_1205941",
+   ""
+  ],
+  "40020": [
+   "20240704/35877_1165023",
+   "",
+   ""
+  ],
+  "40021": [
+   "20240704/35877_1165022",
+   "",
+   ""
+  ],
+  "40023": [
+   "20240318/35877_1143840",
+   "",
+   ""
+  ],
+  "40024": [
+   ""
+  ],
+  "40025": [
+   "20240417/35877_1150014",
+   "20240417/35877_1150015",
+   ""
+  ],
+  "40026": [
+   "20240418/35877_1150193",
+   "20240418/35877_1150194",
+   ""
+  ],
+  "40027": [
+   "20240805/40840_1172047"
+  ]
+ },
+ "SEASON_RECENT_CHANGE_URL_SEA": {
+  "40006": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20230710/31175_1097861.html",
+    "https://www.daisangoku.com/20230710/31175_1097862.html",
+    "https://www.daisangoku.com/20230710/31175_1097863.html"
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/nfhltrule/connection.html",
+    "https://stzb.gamedreamer.com.tw/nfhltrule/products.html",
+    "https://stzb.gamedreamer.com.tw/nfhltrule/bonus.html"
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20230710/31175_1097864.html",
+    "https://www.daisangoku.com/20230710/31175_1097865.html",
+    "https://www.daisangoku.com/20230710/31175_1097866.html"
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20230710/37029_1097879.html",
+    "https://www.infiniteborders.kr/20230710/37029_1097880.html",
+    "https://www.infiniteborders.kr/20230710/37029_1097881.html"
+   ],
+   "th": [
+    "https://www.daisangoku.com/20230710/31175_1097867.html",
+    "https://www.daisangoku.com/20230710/31175_1097868.html",
+    "https://www.daisangoku.com/20230710/31175_1097869.html"
+   ],
+   "vi": [
+    "https://www.daisangoku.com/20230710/31175_1097872.html",
+    "https://www.daisangoku.com/20230710/31175_1097873.html",
+    "https://www.daisangoku.com/20230710/31175_1097874.html"
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20230710/39160_1097882.html",
+    "https://www.infinitebordersgame.com/client/manual/20230710/39160_1097883.html",
+    "https://www.infinitebordersgame.com/client/manual/20230710/39160_1097884.html"
+   ]
+  },
+  "40008": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20230216/31175_1073665.html",
+    "https://www.daisangoku.com/20230216/31175_1073669.html",
+    "https://www.daisangoku.com/20230216/31175_1073661.html",
+    "https://www.daisangoku.com/20230216/31175_1073661.html"
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/gssm/country.html",
+    "https://stzb.gamedreamer.com.tw/gssm/machine.html",
+    "https://stzb.gamedreamer.com.tw/gssm/usage.html",
+    "https://www.daisangoku.com/20230216/31175_1073661.html"
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20230216/31175_1073609.html",
+    "https://www.daisangoku.com/20230216/31175_1073610.html",
+    "https://www.daisangoku.com/20230216/31175_1073613.html",
+    "https://www.daisangoku.com/20230216/31175_1073661.html"
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20230216/37029_1073606.html",
+    "https://www.infiniteborders.kr/20230216/37029_1073611.html",
+    "https://www.infiniteborders.kr/20230216/37029_1073612.html",
+    "https://www.daisangoku.com/20230216/31175_1073661.html"
+   ],
+   "th": [
+    "https://www.daisangoku.com/20230216/31175_1073668.html",
+    "https://www.daisangoku.com/20230216/31175_1073671.html",
+    "https://www.daisangoku.com/20230216/31175_1073664.html",
+    "https://www.daisangoku.com/20230216/31175_1073661.html"
+   ],
+   "vi": [
+    "https://www.daisangoku.com/20230216/31175_1073667.html",
+    "https://www.daisangoku.com/20230216/31175_1073670.html",
+    "https://www.daisangoku.com/20230216/31175_1073662.html",
+    "https://www.daisangoku.com/20230216/31175_1073661.html"
+   ]
+  },
+  "40009": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20230918/31175_1110334.html",
+    "https://www.daisangoku.com/20230918/31175_1110336.html",
+    "https://www.daisangoku.com/20230918/31175_1110338.html"
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/rezfgs/marketplace.html",
+    "https://stzb.gamedreamer.com.tw/rezfgs/election.html",
+    "https://stzb.gamedreamer.com.tw/rezfgs/property.html"
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20230918/31175_1110342.html",
+    "https://www.daisangoku.com/20230918/31175_1110343.html",
+    "https://www.daisangoku.com/20230918/31175_1110344.html"
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20230918/37029_1110370.html",
+    "https://www.infiniteborders.kr/20230918/37029_1110371.html",
+    "https://www.infiniteborders.kr/20230918/37029_1110372.html"
+   ],
+   "th": [
+    "https://www.daisangoku.com/20230918/31175_1110356.html",
+    "https://www.daisangoku.com/20230918/31175_1110357.html",
+    "https://www.daisangoku.com/20230918/31175_1110358.html"
+   ],
+   "vi": [
+    "https://www.daisangoku.com/20230918/31175_1110349.html",
+    "https://www.daisangoku.com/20230918/31175_1110350.html",
+    "https://www.daisangoku.com/20230918/31175_1110351.html"
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20230918/39160_1110363.html",
+    "https://www.infinitebordersgame.com/client/manual/20230918/39160_1110364.html",
+    "https://www.infinitebordersgame.com/client/manual/20230918/39160_1110366.html"
+   ]
+  },
+  "40010": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20231102/31175_1118025.html",
+    "https://www.daisangoku.com/20231102/31175_1118023.html",
+    "https://www.daisangoku.com/20231102/31175_1118024.html"
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/ishzh/bjtj.html",
+    "https://stzb.gamedreamer.com.tw/ishzh/tstj.html",
+    "https://stzb.gamedreamer.com.tw/ishzh/utrtj.html"
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20231102/31175_1118034.html",
+    "https://www.daisangoku.com/20231102/31175_1118032.html",
+    "https://www.daisangoku.com/20231102/31175_1118033.html"
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20231102/37029_1118062.html",
+    "https://www.infiniteborders.kr/20231102/37029_1118060.html",
+    "https://www.infiniteborders.kr/20231102/37029_1118061.html"
+   ],
+   "th": [
+    "https://www.daisangoku.com/20231102/31175_1118041.html",
+    "https://www.daisangoku.com/20231102/31175_1118039.html",
+    "https://www.daisangoku.com/20231102/31175_1118040.html"
+   ],
+   "vi": [
+    "https://www.daisangoku.com/20231102/31175_1118048.html",
+    "https://www.daisangoku.com/20231102/31175_1118046.html",
+    "https://www.daisangoku.com/20231102/31175_1118047.html"
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20231102/39160_1118070.html",
+    "https://www.infinitebordersgame.com/client/manual/20231102/39160_1118068.html",
+    "https://www.infinitebordersgame.com/client/manual/20231102/39160_1118069.html"
+   ]
+  },
+  "40011": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20230724/31175_1100440.html",
+    "https://www.daisangoku.com/20230724/31175_1100441.html",
+    "https://www.daisangoku.com/20230724/31175_1100442.html"
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/chsjl/rules.html",
+    "https://stzb.gamedreamer.com.tw/chsjl/world.html",
+    "https://stzb.gamedreamer.com.tw/chsjl/merchandise.html"
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20230721/31175_1099928.html",
+    "https://www.daisangoku.com/20230721/31175_1099931.html",
+    "https://www.daisangoku.com/20230721/31175_1099924.html"
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20230720/37029_1099809.html",
+    "https://www.infiniteborders.kr/20230720/37029_1099812.html",
+    "https://www.infiniteborders.kr/20230720/37029_1099790.html"
+   ],
+   "th": [
+    "https://www.daisangoku.com/20230721/31175_1099941.html",
+    "https://www.daisangoku.com/20230721/31175_1099945.html",
+    "https://www.daisangoku.com/20230721/31175_1099940.html"
+   ],
+   "vi": [
+    "https://www.daisangoku.com/20230721/31175_1099934.html",
+    "https://www.daisangoku.com/20230721/31175_1099938.html",
+    "https://www.daisangoku.com/20230721/31175_1099933.html"
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20230720/39160_1099787.html",
+    "https://www.infinitebordersgame.com/client/manual/20230720/39160_1099788.html",
+    "https://www.infinitebordersgame.com/client/manual/20230720/39160_1099785.html"
+   ]
+  },
+  "40012": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20230607/31175_1092208.html",
+    "https://www.daisangoku.com/20230607/31175_1092210.html",
+    "https://www.daisangoku.com/20230607/31175_1092209.html"
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/gijsh/newstf.html",
+    "https://stzb.gamedreamer.com.tw/gijsh/newstt.html",
+    "https://stzb.gamedreamer.com.tw/gijsh/newsts.html"
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20230607/31175_1092067.html",
+    "https://www.daisangoku.com/20230607/31175_1092069.html",
+    "https://www.daisangoku.com/20230607/31175_1092068.html"
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20230607/37029_1092050.html",
+    "https://www.infiniteborders.kr/20230607/37029_1092053.html",
+    "https://www.infiniteborders.kr/20230607/37029_1092052.html"
+   ],
+   "th": [
+    "https://www.daisangoku.com/20230607/31175_1092185.html",
+    "https://www.daisangoku.com/20230607/31175_1092189.html",
+    "https://www.daisangoku.com/20230607/31175_1092187.html"
+   ],
+   "vi": [
+    "https://www.daisangoku.com/20230607/31175_1092199.html",
+    "https://www.daisangoku.com/20230607/31175_1092202.html",
+    "https://www.daisangoku.com/20230607/31175_1092201.html"
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20230630/39160_1096220.html",
+    "https://www.infinitebordersgame.com/client/manual/20230630/39160_1096223.html",
+    "https://www.infinitebordersgame.com/client/manual/20230630/39160_1096225.html"
+   ]
+  },
+  "40014": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20240308/31175_1142326.html",
+    "https://www.daisangoku.com/20240308/31175_1142327.html",
+    "https://www.daisangoku.com/20240308/31175_1142328.html"
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/ndjsj/rules.html",
+    "https://stzb.gamedreamer.com.tw/ndjsj/system.html",
+    "https://stzb.gamedreamer.com.tw/ndjsj/nbonus.html"
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20240308/31175_1142330.html",
+    "https://www.daisangoku.com/20240308/31175_1142331.html",
+    "https://www.daisangoku.com/20240308/31175_1142332.html"
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20240308/37029_1142341.html",
+    "https://www.infiniteborders.kr/20240308/37029_1142342.html",
+    "https://www.infiniteborders.kr/20240308/37029_1142343.html"
+   ],
+   "th": [
+    "https://www.daisangoku.com/20240308/31175_1142337.html",
+    "https://www.daisangoku.com/20240308/31175_1142338.html",
+    "https://www.daisangoku.com/20240308/31175_1142339.html"
+   ],
+   "vi": [
+    "https://www.daisangoku.com/20240308/31175_1142333.html",
+    "https://www.daisangoku.com/20240308/31175_1142334.html",
+    "https://www.daisangoku.com/20240308/31175_1142335.html"
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20240308/39160_1142344.html",
+    "https://www.infinitebordersgame.com/client/manual/20240308/39160_1142345.html",
+    "https://www.infinitebordersgame.com/client/manual/20240308/39160_1142346.html"
+   ]
+  },
+  "40015": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20240401/31175_1146580.html",
+    "https://www.daisangoku.com/20240401/31175_1146581.html",
+    "https://www.daisangoku.com/20240401/31175_1146582.html"
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/jdfd/ground.html",
+    "https://stzb.gamedreamer.com.tw/jdfd/build.html",
+    "https://stzb.gamedreamer.com.tw/jdfd/speed.html"
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20240401/31175_1146583.html",
+    "https://www.daisangoku.com/20240401/31175_1146584.html",
+    "https://www.daisangoku.com/20240401/31175_1146585.html"
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20240401/37029_1146593.html",
+    "https://www.infiniteborders.kr/20240401/37029_1146594.html",
+    "https://www.infiniteborders.kr/20240401/37029_1146595.html"
+   ],
+   "th": [
+    "https://www.daisangoku.com/20240401/31175_1146589.html",
+    "https://www.daisangoku.com/20240401/31175_1146590.html",
+    "https://www.daisangoku.com/20240401/31175_1146591.html"
+   ],
+   "vi": [
+    "https://www.daisangoku.com/20240401/31175_1146586.html",
+    "https://www.daisangoku.com/20240401/31175_1146587.html",
+    "https://www.daisangoku.com/20240401/31175_1146588.html"
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20240401/39160_1146596.html",
+    "https://www.infinitebordersgame.com/client/manual/20240401/39160_1146597.html",
+    "https://www.infinitebordersgame.com/client/manual/20240401/39160_1146598.html"
+   ]
+  },
+  "40016": {
+   "zh_Hans": [
+    "http://www.daisangoku.com/20250808/31175_1252783.html",
+    "http://www.daisangoku.com/20250110/31175_1205943.html",
+    ""
+   ],
+   "zh_Hant": [
+    "http://www.daisangoku.com/20250808/31175_1252782.html",
+    "https://stzb.gamedreamer.com.tw/gdjf/bonus.html",
+    ""
+   ],
+   "ja": [
+    "http://www.daisangoku.com/20250808/31175_1252778.html",
+    "http://www.daisangoku.com/20250110/31175_1205945.html",
+    ""
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20250808/37029_1252779.html",
+    "https://www.infiniteborders.kr/20250110/37029_1205947.html",
+    ""
+   ],
+   "th": [
+    "https://www.infinitebordersgame.com/client/manual/20250808/39160_1252780.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205948.html",
+    ""
+   ],
+   "vi": [
+    "https://www.infinitebordersgame.com/client/manual/20250808/39160_1252780.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205948.html",
+    ""
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20250808/39160_1252780.html",
+    "https://www.infinitebordersgame.com/client/manual/20250110/39160_1205948.html",
+    ""
+   ]
+  },
+  "40020": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20240704/31175_1165018.html",
+    "",
+    ""
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/trbob/nrule.html",
+    "",
+    ""
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20240704/31175_1165019.html",
+    "",
+    ""
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20240704/37029_1165020.html",
+    "",
+    ""
+   ],
+   "th": [
+    "https://www.infinitebordersgame.com/client/manual/20240704/39160_1165021.html",
+    "",
+    ""
+   ],
+   "vi": [
+    "https://www.infinitebordersgame.com/client/manual/20240704/39160_1165021.html",
+    "",
+    ""
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20240704/39160_1165021.html",
+    "",
+    ""
+   ]
+  },
+  "40021": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20240704/31175_1165018.html",
+    "",
+    ""
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/trbob/nrule.html",
+    "",
+    ""
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20240704/31175_1165019.html",
+    "",
+    ""
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20240704/37029_1165020.html",
+    "",
+    ""
+   ],
+   "th": [
+    "https://www.infinitebordersgame.com/client/manual/20240704/39160_1165021.html",
+    "",
+    ""
+   ],
+   "vi": [
+    "https://www.infinitebordersgame.com/client/manual/20240704/39160_1165021.html",
+    "",
+    ""
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20240704/39160_1165021.html",
+    "",
+    ""
+   ]
+  },
+  "40023": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20240318/31175_1143817.html",
+    "",
+    ""
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/byjm/develp.html",
+    "",
+    ""
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20240318/31175_1143821.html",
+    "",
+    ""
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20240318/37029_1143832.html",
+    "",
+    ""
+   ],
+   "th": [
+    "https://www.infinitebordersgame.com/client/manual/20240318/39160_1143835.html",
+    "",
+    ""
+   ],
+   "vi": [
+    "https://www.infinitebordersgame.com/client/manual/20240318/39160_1143835.html",
+    "",
+    ""
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20240318/39160_1143835.html",
+    "",
+    ""
+   ]
+  },
+  "40026": {
+   "zh_Hans": [
+    "https://www.daisangoku.com/20240417/31175_1149992.html",
+    "https://www.daisangoku.com/20240417/31175_1149993.html",
+    ""
+   ],
+   "zh_Hant": [
+    "https://stzb.gamedreamer.com.tw/shtcb/season.html",
+    "https://stzb.gamedreamer.com.tw/shtcb/war.html",
+    ""
+   ],
+   "ja": [
+    "https://www.daisangoku.com/20240417/31175_1149984.html",
+    "https://www.daisangoku.com/20240417/31175_1149985.html",
+    ""
+   ],
+   "ko": [
+    "https://www.infiniteborders.kr/20240417/37029_1149978.html",
+    "https://www.infiniteborders.kr/20240417/37029_1149982.html",
+    ""
+   ],
+   "th": [
+    "https://www.daisangoku.com/20240417/31175_1149997.html",
+    "https://www.daisangoku.com/20240417/31175_1149996.html",
+    ""
+   ],
+   "vi": [
+    "https://www.daisangoku.com/20240417/31175_1149987.html",
+    "https://www.daisangoku.com/20240417/31175_1149988.html",
+    ""
+   ],
+   "en": [
+    "https://www.infinitebordersgame.com/client/manual/20240417/39160_1149971.html",
+    "https://www.infinitebordersgame.com/client/manual/20240417/39160_1149975.html",
+    ""
+   ]
+  }
+ }
+}

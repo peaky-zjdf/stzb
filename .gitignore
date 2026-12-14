@@ -1,0 +1,21 @@
+# 构建缓存
+build_tmp/
+build_server_tmp/
+__pycache__/
+*.pyc
+
+# 打包产物（可由 .bat 重新构建，避免仓库臃肿）
+*.zip
+
+# 抓包原始数据 / 运行时缓存
+research/dumps/
+spool.jsonl
+*.log
+
+# 运行时数据库（含真实玩家数据，默认不上传；私有仓库需要时可删除本行）
+server/data/*.db
+**/dist_server/data/
+
+# 系统杂物
+Thumbs.db
+desktop.ini

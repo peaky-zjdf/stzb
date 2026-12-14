@@ -1,0 +1,626 @@
+{
+ "STATE_IDS": {
+  "sili": {
+   "id": 1,
+   "wid": 7490725
+  },
+  "yongzhou": {
+   "id": 2,
+   "wid": 6690449
+  },
+  "yanzhou": {
+   "id": 3
+  },
+  "yuzhou": {
+   "id": 4
+  },
+  "jizhou": {
+   "id": 5,
+   "wid": 4121072
+  },
+  "qingzhou": {
+   "id": 6,
+   "wid": 7281335
+  },
+  "xuzhou": {
+   "id": 7,
+   "wid": 11121251
+  },
+  "yangzhou": {
+   "id": 8
+  },
+  "bingzhou": {
+   "id": 9,
+   "wid": 3360647
+  },
+  "liangzhou": {
+   "id": 10,
+   "wid": 2480227
+  },
+  "yizhou": {
+   "id": 11,
+   "wid": 8840137
+  },
+  "youzhou": {
+   "id": 12,
+   "wid": 861171
+  },
+  "jingzhou": {
+   "id": 13
+  },
+  "jingzhoubei": {
+   "id": 14,
+   "wid": 8870511
+  }
+ },
+ "BZT_STATE_IDS": {
+  "zhonggong": {
+   "id": 21,
+   "wid": 7000800
+  },
+  "qinglong": {
+   "id": 22,
+   "wid": 8040968
+  },
+  "baihu": {
+   "id": 23,
+   "wid": 6990543
+  },
+  "zhuque": {
+   "id": 24,
+   "wid": 9550703
+  },
+  "xuanwu": {
+   "id": 25,
+   "wid": 5300740
+  },
+  "tianfu": {
+   "id": 26,
+   "wid": 3140309
+  },
+  "difu": {
+   "id": 27,
+   "wid": 12200325
+  },
+  "fengyang": {
+   "id": 28,
+   "wid": 11891204
+  },
+  "yunchui": {
+   "id": 29,
+   "wid": 2691207
+  },
+  "longfei": {
+   "id": 30,
+   "wid": 8100257
+  },
+  "huyi": {
+   "id": 31,
+   "wid": 7181229
+  },
+  "shepan": {
+   "id": 32,
+   "wid": 12530825
+  },
+  "niaoxiang": {
+   "id": 33,
+   "wid": 2280775
+  }
+ },
+ "HZZZ_STATE_IDS": {
+  "hanzhong": {
+   "id": 41,
+   "wid": 8030854
+  },
+  "wudu": {
+   "id": 42,
+   "wid": 5050477
+  },
+  "xicheng": {
+   "id": 43,
+   "wid": 10801191
+  },
+  "jingzhaoyin": {
+   "id": 44,
+   "wid": 5261273
+  },
+  "youfufeng": {
+   "id": 45,
+   "wid": 4280940
+  },
+  "hanxing": {
+   "id": 46,
+   "wid": 1650560
+  },
+  "guanghan": {
+   "id": 47,
+   "wid": 8170267
+  },
+  "baxi": {
+   "id": 48,
+   "wid": 10680593
+  },
+  "badong": {
+   "id": 49,
+   "wid": 13170969
+  }
+ },
+ "NZZZ_STATE_IDS": {
+  "zhuti": {
+   "id": 51,
+   "wid": 7640816
+  },
+  "yuexi": {
+   "id": 52,
+   "wid": 6150424
+  },
+  "zangke": {
+   "id": 53,
+   "wid": 8831243
+  },
+  "hanjia": {
+   "id": 54,
+   "wid": 2170202
+  },
+  "jianwei": {
+   "id": 55,
+   "wid": 2510819
+  },
+  "ba": {
+   "id": 56,
+   "wid": 3001235
+  },
+  "yunnan": {
+   "id": 57,
+   "wid": 11000195
+  },
+  "jianning": {
+   "id": 58,
+   "wid": 12000651
+  },
+  "xinggu": {
+   "id": 59,
+   "wid": 13201180
+  }
+ },
+ "S1_AERA_IDS": {
+  "jiangdong": {
+   "id": 8,
+   "wid": 13801125
+  },
+  "sainei": {
+   "id": 9,
+   "wid": 4760692
+  },
+  "bashu": {
+   "id": 11,
+   "wid": 7670169
+  },
+  "jingbei": {
+   "id": 13,
+   "wid": 9570610
+  },
+  "jingnan": {
+   "id": 14,
+   "wid": 12980358
+  },
+  "nanzhong": {
+   "id": 15,
+   "wid": 11600094
+  },
+  "saiwai": {
+   "id": 16,
+   "wid": 850626
+  },
+  "jiangxi": {
+   "id": 17,
+   "wid": 13530751
+  }
+ },
+ "STATE_GOVERNMENT_IDS": {
+  "zhoufu_sili": {
+   "id": 1,
+   "belong_state_id": 1
+  },
+  "zhoufu_yongzhou": {
+   "id": 2,
+   "belong_state_id": 2
+  },
+  "zhoufu_yanzhou": {
+   "id": 3,
+   "belong_state_id": 3
+  },
+  "zhoufu_yuzhou": {
+   "id": 4,
+   "belong_state_id": 4
+  },
+  "zhoufu_jizhou": {
+   "id": 5,
+   "belong_state_id": 5
+  },
+  "zhoufu_qingzhou": {
+   "id": 6,
+   "belong_state_id": 6
+  },
+  "zhoufu_xuzhou": {
+   "id": 7,
+   "belong_state_id": 7
+  },
+  "zhoufu_yangzhou": {
+   "id": 8,
+   "belong_state_id": 8
+  },
+  "zhoufu_bingzhou": {
+   "id": 9,
+   "belong_state_id": 9
+  },
+  "zhoufu_liangzhou": {
+   "id": 10,
+   "belong_state_id": 10
+  },
+  "zhoufu_yizhou": {
+   "id": 11,
+   "belong_state_id": 11
+  },
+  "zhoufu_youzhou": {
+   "id": 12,
+   "belong_state_id": 12
+  },
+  "zhoufu_jingzhou": {
+   "id": 13,
+   "belong_state_id": 13
+  }
+ },
+ "SCENIC_IDS": {
+  "mingsheng_beiyuehengshan": {
+   "id": 1,
+   "belong_state_id": 1
+  },
+  "mingsheng_changcheng_01": {
+   "id": 2,
+   "belong_state_id": 2
+  },
+  "mingsheng_changcheng_02": {
+   "id": 2,
+   "belong_state_id": 9
+  },
+  "mingsheng_changcheng_03": {
+   "id": 2,
+   "belong_state_id": 5
+  },
+  "mingsheng_changcheng_04": {
+   "id": 2,
+   "belong_state_id": 5
+  },
+  "mingsheng_changcheng_05": {
+   "id": 2,
+   "belong_state_id": 5
+  },
+  "mingsheng_changcheng_06": {
+   "id": 2,
+   "belong_state_id": 1
+  },
+  "mingsheng_lushan": {
+   "id": 3,
+   "belong_state_id": 8
+  },
+  "mingsheng_nanyuehengshan": {
+   "id": 4,
+   "belong_state_id": 13
+  },
+  "mingsheng_taishan": {
+   "id": 5,
+   "belong_state_id": 7
+  },
+  "mingsheng_wutaishan": {
+   "id": 6,
+   "belong_state_id": 13
+  },
+  "mingsheng_zhongyuesongshan": {
+   "id": 7,
+   "belong_state_id": 2
+  }
+ },
+ "COUNTY_IDS": {
+  "sili_luoyang": {
+   "id": 101
+  },
+  "sili_hongnong": {
+   "id": 102
+  },
+  "sili_pingyang": {
+   "id": 103
+  },
+  "sili_hedong": {
+   "id": 104
+  },
+  "sili_henei": {
+   "id": 105
+  },
+  "sili_xinzheng": {
+   "id": 106
+  },
+  "yongzhou_changan": {
+   "id": 201
+  },
+  "yongzhou_longxi": {
+   "id": 202
+  },
+  "yongzhou_tianshui": {
+   "id": 203
+  },
+  "yongzhou_anding": {
+   "id": 204
+  },
+  "yongzhou_shangluo": {
+   "id": 205
+  },
+  "yongzhou_fengyi": {
+   "id": 206
+  },
+  "yongzhou_jingzhao": {
+   "id": 207
+  },
+  "yongzhou_fufeng": {
+   "id": 208
+  },
+  "yanzhou_puyang": {
+   "id": 301
+  },
+  "yanzhou_dongjun": {
+   "id": 302
+  },
+  "yanzhou_dongping": {
+   "id": 303
+  },
+  "yanzhou_jibei": {
+   "id": 304
+  },
+  "yanzhou_linqiu": {
+   "id": 305
+  },
+  "yanzhou_taishan": {
+   "id": 306
+  },
+  "yanzhou_dingtao": {
+   "id": 307,
+   "wid": 8800987
+  },
+  "yanzhou_chenliu": {
+   "id": 308
+  },
+  "yuzhou_qiao": {
+   "id": 401
+  },
+  "yuzhou_xuchang": {
+   "id": 402
+  },
+  "yuzhou_runan": {
+   "id": 403
+  },
+  "yuzhou_yinchuan": {
+   "id": 404
+  },
+  "yuzhou_liang": {
+   "id": 405
+  },
+  "yuzhou_shouchun": {
+   "id": 406
+  },
+  "yuzhou_huainan": {
+   "id": 407
+  },
+  "yuzhou_chenliu": {
+   "id": 408
+  },
+  "jizhou_ye": {
+   "id": 501
+  },
+  "jizhou_changshan": {
+   "id": 502
+  },
+  "jizhou_zhongshan": {
+   "id": 503
+  },
+  "jizhou_hejian": {
+   "id": 504
+  },
+  "jizhou_nanpi": {
+   "id": 505
+  },
+  "jizhou_qinghe": {
+   "id": 506
+  },
+  "jizhou_guangping": {
+   "id": 507
+  },
+  "qingzhou_linzi": {
+   "id": 601
+  },
+  "qingzhou_jinan": {
+   "id": 602
+  },
+  "qingzhou_pingyuan": {
+   "id": 603
+  },
+  "qingzhou_lean": {
+   "id": 604
+  },
+  "qingzhou_beihai": {
+   "id": 605
+  },
+  "qingzhou_donglai": {
+   "id": 606
+  },
+  "qingzhou_chengyang": {
+   "id": 607
+  },
+  "xuzhou_pengcheng": {
+   "id": 701
+  },
+  "xuzhou_xiapi": {
+   "id": 702
+  },
+  "xuzhou_linyi": {
+   "id": 703
+  },
+  "xuzhou_langya": {
+   "id": 704
+  },
+  "xuzhou_donghai": {
+   "id": 705
+  },
+  "xuzhou_guangling": {
+   "id": 706
+  },
+  "yangzhou_jianye": {
+   "id": 801
+  },
+  "yangzhou_lujiangold": {
+   "id": 802,
+   "wid": 11780879
+  },
+  "yangzhou_lujiang": {
+   "id": 802,
+   "wid": 12170944
+  },
+  "yangzhou_wu": {
+   "id": 803
+  },
+  "yangzhou_kuaiji": {
+   "id": 804
+  },
+  "yangzhou_jianan": {
+   "id": 805
+  },
+  "yangzhou_luling": {
+   "id": 806
+  },
+  "yangzhou_yuzhang": {
+   "id": 807
+  },
+  "yangzhou_poyang": {
+   "id": 808
+  },
+  "yangzhou_qichun": {
+   "id": 809,
+   "wid": 11040805
+  },
+  "bingzhou_taiyuan": {
+   "id": 901
+  },
+  "bingzhou_yanmen": {
+   "id": 902
+  },
+  "bingzhou_xinxing": {
+   "id": 903
+  },
+  "bingzhou_leping": {
+   "id": 904
+  },
+  "bingzhou_shangdang": {
+   "id": 905
+  },
+  "bingzhou_xihe": {
+   "id": 906
+  },
+  "liangzhou_wuwei": {
+   "id": 1001
+  },
+  "liangzhou_dunhuang": {
+   "id": 1002
+  },
+  "liangzhou_jiuquan": {
+   "id": 1003
+  },
+  "liangzhou_xihai": {
+   "id": 1004
+  },
+  "liangzhou_zhangye": {
+   "id": 1005
+  },
+  "liangzhou_jincheng": {
+   "id": 1006
+  },
+  "liangzhou_xiping": {
+   "id": 1007
+  },
+  "yizhou_chengdu": {
+   "id": 1101
+  },
+  "yizhou_zitong": {
+   "id": 1102
+  },
+  "yizhou_wudu": {
+   "id": 1103
+  },
+  "yizhou_hanzhong": {
+   "id": 1104
+  },
+  "yizhou_ba": {
+   "id": 1105
+  },
+  "yizhou_yongchang": {
+   "id": 1106
+  },
+  "yizhou_yunnan": {
+   "id": 1107
+  },
+  "yizhou_hanjia": {
+   "id": 1108
+  },
+  "youzhou_ji": {
+   "id": 1201
+  },
+  "youzhou_dai": {
+   "id": 1202
+  },
+  "youzhou_shanggu": {
+   "id": 1203
+  },
+  "youzhou_fanyang": {
+   "id": 1204
+  },
+  "youzhou_youbeiping": {
+   "id": 1205
+  },
+  "youzhou_liaoxi": {
+   "id": 1206
+  },
+  "youzhou_yuyang": {
+   "id": 1207
+  },
+  "jingzhou_xiangyang": {
+   "id": 1301
+  },
+  "jingzhou_nanyang": {
+   "id": 1302
+  },
+  "jingzhou_nanjun": {
+   "id": 1303
+  },
+  "jingzhou_wuling": {
+   "id": 1304
+  },
+  "jingzhou_changsha": {
+   "id": 1305
+  },
+  "jingzhou_lingling": {
+   "id": 1306
+  },
+  "jingzhou_guiyang": {
+   "id": 1307
+  },
+  "jingzhou_jiangxia": {
+   "id": 1308
+  },
+  "jingzhoubei_nanyang": {
+   "id": 1401,
+   "wid": 9870451
+  },
+  "jingzhoubei_nanjun": {
+   "id": 1402,
+   "wid": 8710497
+  }
+ }
+}

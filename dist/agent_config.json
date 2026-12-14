@@ -1,0 +1,9 @@
+{
+  "server_url": "http://127.0.0.1:8787",
+  "token": "stzb-jungong-2026",
+  "iface": "",
+  "bpf_filter": "tcp and src port 8001",
+  "upload_interval_sec": 5,
+  "upload_max_batch": 500,
+  "agent_id": ""
+}

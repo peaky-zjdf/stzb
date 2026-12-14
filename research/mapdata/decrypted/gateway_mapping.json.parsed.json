@@ -1,0 +1,7 @@
+{
+ "machine": "1005苹果审核",
+ "gateway_domain": "g10dev-gw-idc.tenth.netease.com",
+ "gateway_port": 10443,
+ "server_ip": "35.236.113.14",
+ "server_port": 8001
+}

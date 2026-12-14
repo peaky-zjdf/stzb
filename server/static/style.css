@@ -1,0 +1,135 @@
+:root {
+  --bg: #101418; --card: #1a2027; --border: #2a323c;
+  --text: #e8edf2; --muted: #8b98a5; --accent: #c9a227; --accent2: #4a9eff;
+  --danger: #e05252; --ok: #3fb27f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 14px;
+}
+.topbar {
+  display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+  padding: 14px 24px; background: var(--card); border-bottom: 1px solid var(--border);
+}
+.topbar h1 { font-size: 18px; margin: 0; color: var(--accent); }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab {
+  background: transparent; color: var(--muted); border: 1px solid transparent;
+  padding: 7px 14px; border-radius: 8px; cursor: pointer; font-size: 14px;
+}
+.tab:hover { color: var(--text); }
+.tab.active { background: var(--bg); color: var(--accent); border-color: var(--border); }
+main { padding: 20px 24px; max-width: 1280px; margin: 0 auto; }
+.panel { display: none; }
+.panel.active { display: block; }
+h2 { font-size: 16px; margin: 18px 0 10px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  padding: 14px 16px;
+}
+.card .v { font-size: 24px; font-weight: 700; color: var(--accent); }
+.card .k { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.tbl { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 10px; overflow: hidden; }
+.tbl th {
+  text-align: left; color: var(--muted); font-weight: 600; font-size: 12px;
+  padding: 10px 12px; background: rgba(0,0,0,.18); white-space: nowrap;
+}
+.tbl td { padding: 9px 12px; border-top: 1px solid var(--border); white-space: nowrap; }
+.tbl tbody tr:hover td { background: rgba(255,255,255,.03); }
+.toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+input, select {
+  background: var(--card); color: var(--text); border: 1px solid var(--border);
+  border-radius: 8px; padding: 8px 10px; font-size: 14px;
+}
+.btn {
+  background: var(--accent2); color: #fff; border: none; border-radius: 8px;
+  padding: 8px 16px; cursor: pointer; font-size: 14px; text-decoration: none; display: inline-block;
+}
+.btn.primary { background: var(--accent); color: #1a1408; }
+.btn.ghost { background: transparent; color: var(--accent2); border: 1px solid var(--accent2); }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.seg button {
+  background: transparent; color: var(--muted); border: none; padding: 8px 16px; cursor: pointer;
+}
+.seg button.on { background: var(--accent2); color: #fff; }
+.formula { color: var(--muted); margin-top: 10px; font-size: 12px; }
+.pager { margin: 12px 0; display: flex; gap: 12px; align-items: center; color: var(--muted); }
+.empty { color: var(--muted); padding: 40px 0; text-align: center; }
+.hidden { display: none; }
+.rank1 { color: var(--accent); font-weight: 700; }
+.rank2, .rank3 { color: var(--accent2); font-weight: 700; }
+.score { color: var(--accent); font-weight: 700; }
+.zero-warn { color: var(--danger); font-weight: 700; }
+.ev {
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px 16px; margin-bottom: 12px;
+}
+.ev h4 { margin: 0 0 8px; color: var(--accent); }
+.rule-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 12px 0; }
+.rule-item {
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px;
+}
+.rule-item label { display: block; color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+.rule-item input { width: 100%; }
+.rule-switches { display: flex; gap: 20px; flex-wrap: wrap; margin: 12px 0; align-items: center; }
+.rule-switches label { display: flex; gap: 6px; align-items: center; color: var(--text); }
+.rule-switches input[type=number] { width: 80px; }
+.msg { color: var(--ok); margin-left: 12px; }
+.hint { color: var(--muted); line-height: 1.8; }
+.tag {
+  padding: 2px 8px; border-radius: 6px; font-size: 12px;
+}
+.tag.main { background: rgba(74,158,255,.15); color: var(--accent2); }
+.tag.demolish { background: rgba(224,82,82,.15); color: var(--danger); }
+.tag.win { background: rgba(63,178,127,.15); color: var(--ok); }
+.tag.lose { background: rgba(139,152,165,.15); color: var(--muted); }
+#rep-table tbody tr { cursor: pointer; }
+.modal {
+  position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 50;
+  display: flex; align-items: center; justify-content: center;
+}
+.modal.hidden { display: none; }
+.modal-box {
+  background: var(--bg); border: 1px solid var(--border); border-radius: 12px;
+  width: min(960px, 92vw); max-height: 86vh; overflow: auto; padding: 18px 22px;
+}
+.modal-head { display: flex; justify-content: space-between; align-items: center; }
+.side-block { margin: 14px 0; }
+.side-block h4 { margin: 8px 0; color: var(--accent); }
+.stars { color: #e05252; letter-spacing: -1px; }
+.hero-cell small { color: var(--muted); display: block; }
+.lib-desc { white-space: normal; max-width: 420px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.lib-name { white-space: nowrap; }
+.lib-icon {
+  height: 30px; border-radius: 6px; vertical-align: middle;
+  margin-right: 8px; background: rgba(255,255,255,.06);
+}
+.lib-icon.card { height: 52px; }
+.hero-img {
+  height: 66px; border-radius: 8px; float: left;
+  margin: 0 10px 4px 0; background: rgba(255,255,255,.06);
+}
+.hero-img.big { height: 120px; }
+#lib-heroes-table tbody tr, #lib-skills-table tbody tr, #lib-gears-table tbody tr { cursor: pointer; }
+.lib-hero-head { display: flex; gap: 14px; align-items: center; margin: 10px 0 16px; }
+.lib-hero-head h2 { margin: 0 0 6px; }
+.chip {
+  display: inline-block; padding: 2px 10px; border-radius: 999px;
+  background: rgba(201,162,39,.15); color: var(--accent); font-size: 12px; vertical-align: middle;
+}
+.kv-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px;
+}
+.kv {
+  background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+  padding: 8px 12px; font-size: 13px;
+}
+.kv span { color: var(--muted); display: block; font-size: 12px; }
+.skill-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px 16px; line-height: 1.7;
+}
+.skill-card .link { color: var(--accent2); cursor: pointer; font-size: 12px; }
+.link { color: var(--accent2); cursor: pointer; }

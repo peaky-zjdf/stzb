@@ -1,0 +1,582 @@
+_cfg.py, do not edit manually!!!
+{
+  "CSB_GUIDE_RES": {
+    "1": "ui/3d_guid_b_jzfc.csb",
+    "2": "ui/3d_guid_b_ldsm_03.csb", // 掠夺声明3
+    "3": "ui/3d_guid_b_jzdl.csb", // 建造队列
+    "4": "ui/3d_guid_b_zssm.csb", // 驻守声明
+    "5": "ui/3d_guid_b_zfyj.csb", // 战法研究
+    "6": "ui/3d_guid_b_zfxx.csb", // 战法学习
+    "7": "ui/3d_guid_b_zfjyhq_02.csb", // 战法经验获取2
+    "8": "ui/3d_guid_b_zfjyhq_01.csb", // 战法经验获取1
+    "9": "ui/3d_guid_b_ttsm.csb", // 屯田声明
+    "10": "ui/3d_guid_b_lbsm.csb", // 练兵声明
+    "11": "ui/3d_guid_a_kjsm.csb", // 扩建声明
+    "12": "ui/3d_guid_b_wjjj.csb", // 武将进阶
+    "13": "ui/3d_guid_b_fqld.csb", // 放弃领地
+    "14": "ui/3d_guid_b_gcsm.csb", // 攻城声明
+    "15": "ui/3d_guid_b_lxsm.csb", // 沦陷声明
+    "17": "ui/3d_guid_b_tssl_01.csb",
+    "18": "ui/3d_guid_b_tssl_02.csb",
+    "19": "ui/3d_guid_b_tssl_03.csb",
+    "20": "ui/3d_guid_b_zfsm.csb", // 战法声明
+    "21": "ui/3d_guid_b_tddj.csb", // 土地等级
+    "22": "ui/3d_guid_b_jyzy.csb", // 交易资源
+    "23": "ui/3d_guid_b_qxsm_01.csb", // 强袭声明1
+    "25": "ui/3d_guid_b_kfsm.csb", // 开发声明
+    "26": "ui/3d_guid_b_jsyd_01.csb", // 建设用地1
+    "27": "ui/3d_guid_b_jsyd_02.csb", // 建设用地2
+    "29": "ui/3d_guid_b_fcsm.csb", // 分城声明
+    "30": "ui/3d_guid_b_lljsm_01.csb", // 流浪军声明1
+    "31": "ui/3d_guid_b_hdsm_01.csb", // 豪夺声明1
+    "32": "ui/3d_guid_b_ldsm_01.csb", // 掠夺声明1
+    "33": "ui/3d_guid_b_gjjlsm.csb", // 攻击距离声明
+    "34": "ui/3d_guid_a_yqjrdzsl.csb", // 一起加入董卓阵营
+    "35": "ui/3d_guid_a_jrdz.csb", // 加入董卓
+    "36": "ui/3d_guid_a_dzslsm_01.csb", // 董卓势力声明1
+    "37": "ui/3d_guid_a_dzslsm_02.csb", // 董卓势力声明2
+    "38": "ui/3d_guid_b_bdpz.csb", // 部队配置
+    "39": "ui/3d_guid_b_wjsj.csb", // 武将升级
+    "40": "ui/3d_guid_b_stzb.csb", // 率土之滨
+    "41": "ui/3d_guid_b_zcjs.csb", // 主城建设
+    "43": "ui/3d_guid_b_gcld.csb",
+    "44": "ui/3d_guid_b_ldsm_02.csb", // 掠夺声明2
+    "45": "ui/3d_guid_b_wjpy.csb", // 武将培养
+    "47": "ui/3d_guid_b_xsbhqjs.csb", // 新手保护
+    "51": "ui/3d_guid_a_dhhx.csb", // 兑换画像
+    "54": "ui/3d_guid_c_sasm.csb", // 山隘山脉
+    "55": "ui/3d_guid_a_jrtdlj.csb", // 加入讨董联军
+    "56": "ui/3d_guid_a_hspqh.csb", // 横竖屏切换
+    "59": "ui/3d_guid_b_zqsm.csb", // 战区声明
+    "60": "ui/3d_guid_c_az.csb", // 鏖战
+    "61": "ui/3d_guid_a_hxty.csb", // 画像体验
+    "62": "ui/3d_guid_b_jzfc.csb", // 建造分城
+    "63": "ui/3d_guid_b_jzsc.csb", // 建造戍城
+    "64": "ui/3d_guid_b_jzjht.csb", // 建造金虎台
+    "65": "ui/3d_guid_b_jzqjt.csb", // 建造遣将台
+    "66": "ui/3d_guid_b_qxsm_01.csb", // 强袭声明1
+    "67": "ui/3d_guid_b_scsm.csb", // 戍城声明
+    "68": "ui/3d_guid_b_xjjlxz.csb", // 行军距离限制
+    "69": "ui/3d_guid_a_jl.csb", // 出征距离过远
+    "70": "ui/3d_guid_b_kfsm.csb", // 开发声明
+    "71": "ui/3d_guid_b_kfsm.csb", // 开发声明
+    "72": "ui/3d_guid_b_fhlc_01.csb", // 烽火连城赛季声明1
+    "73": "ui/3d_guid_b_fhlc_02.csb", // 烽火连城赛季声明2
+    "74": "ui/3d_guid_b_jt_pvejyxz.csb", // pve经验限制
+    "75": "ui/3d_guid_b_fhlc_04.csb", // 烽火连城赛季声明4
+    "76": "ui/3d_guid_a_dc.csb", // 典藏
+    "77": "ui/3d_guid_b_fhlc_03.csb", // 烽火连城赛季声明3
+    "78": "ui/3d_guid_a_xjwg.csb", // 行军外观
+    "79": "ui/3d_guid_a_lqwxhbfm.csb", // 领取微信红包封面
+    "80": "ui/3d_guid_b_fcsm.csb", // 分城声明
+    "81": "ui/3d_guid_b_fcsm.csb", // 分城声明
+    "83": "ui/3d_guid_a_zhjh_2.csb", // 同盟指挥
+    "84": "ui/3d_guid_a_zhjh_1.csb", // 同盟指挥
+    "85": "ui/3d_guid_d_s2_sjts_01.csb", // 第二赛季特色——绝版武将
+    "86": "ui/3d_guid_d_s2_sjts_02.csb", // 第二赛季特色——重置土地
+    "87": "ui/3d_guid_d_s2_sjts_03.csb", // 第二赛季特色——开荒推荐
+    "88": "ui/3d_guid_d_s2_sjts_04.csb", // 第二赛季特色——群雄问鼎
+    "89": "ui/3d_guid_d_s2_sjts_05.csb", // 第二赛季特色——典藏介绍
+    "90": "ui/3d_guid_d_s2_sjts_06.csb", // 第二赛季特色——兵种进阶
+    "91": "ui/3d_guid_d_s2_sjts_07.csb", // 第二赛季特色——流浪军玩法
+    "100": "ui/3d_guid_a_dtsf.csb", // Ctrl键+滑鼠滚轮可进行地图的缩放
+    "101": "ui/3d_guid_b_hdsm_02.csb", // 豪夺声明2
+    "102": "ui/3d_guid_a_xhyf.csb", // 消耗玉符
+    "103": "ui/3d_guid_b_zlsm.csb", // 政令说明
+    "104": "ui/3d_guid_c_wt_02.csb", // 沃土（太师乱汉赛季
+    "105": "ui/3d_guid_c_hjnz.csb", // 沃土（太师乱汉赛季
+    "115": "ui/3d_guid_b_jzsc_old.csb", // 建造戍城
+    "113": "ui/3d_guid_a_ygsm.csb", // 全赛季佣工
+    "114": "ui/3d_guid_a_ygsm_jzly.csb", // 全赛季佣工-黄巾版
+    "117": "ui/3d_guid_a_xhyf_fair.csb",
+    "200": "ui/3d_guid_c_sgy_01.csb", // 三国弈01
+    "201": "ui/3d_guid_b_zqsm.csb", // 特殊通路说明
+    "204": "ui/3d_guid_c_zlxgrh.csb", // 占领融合说明
+    "205": "ui/3d_guid_a_ygsm.csb", // 全赛季佣工
+    "206": "ui/3d_guid_a_ygsm_jzly.csb", // 全赛季佣工-黄巾版
+    "1001": "ui/3d_guild_img_b_05.csb", // 新手引导-攻击距离
+    "1002": "ui/3d_guild_img_b_03.csb", // 新手引导-出征
+    "1003": "ui/3d_guild_img_b_01.csb", // 新手引导-武将升级
+    "1009": "ui/3d_guid_b_cbzz_lhsm.csb", // 赤壁连环
+    "1010": "ui/3d_guid_b_cbzz_hcsm.csb", // 赤壁火船
+    "1011": "ui/3d_guid_d_cbzz_dczy.csb", // 赤壁登船
+    "2001": "ui/3d_guid_b_mc_binding.csb", // 绑定我的世界联动码
+    "10000": "ui/3d_guid_b_2d3d.csb", // 切换2d/3d
+    "10002": "ui/3d_guid_a_hspqh.csb", // 横竖屏切换
+    "10003": "ui/3d_guid_c_hd.csb", // 荒地
+    "10004": "ui/3d_guid_c_hg.csb", // 火攻
+    "10005": "ui/3d_guid_c_ls.csb", // 落实
+    "10006": "ui/3d_guid_c_kd.csb", // 溃堤
+    "10007": "ui/3d_guid_a_hspqh.csb", // 横竖屏切换
+    "10008": "ui/3d_guid_b_lljsm_02.csb", // 流浪军声明2
+    "10010": "ui/3d_guid_b_2d3d.csb", // 切换2d/3d
+    "10011": "ui/3d_guid_c_yl.csb", // 引雷
+    "10012": "ui/3d_guid_c_qr.csb", // 祈禳
+    "10013": "ui/3d_guid_c_hg.csb", // 火攻
+    "10014": "ui/3d_guid_c_ls.csb", // 落实
+    "10015": "ui/3d_guid_c_kd.csb", // 溃堤
+    "10016": "ui/3d_guid_b_jt.csb", // 祭坛
+    "10019": "ui/3d_guid_c_qr_2.csb", // 祈禳(包含祭雪)
+    "20001": "ui/3d_guid_a_jl.csb", // 出征距离过远（原图3d_guild_img_mubiaoyuan无引用）
+    "20007": "ui/3d_guid_d_zfsjjbdj.csb", // 征服赛季典籍（原图3d_guild_img_season_s3_3无引用）
+    "20008": "ui/3d_guid_a_zbjj.csb", // 战备集结（原图3d_guild_img_season_zhengfu_1无引用）
+    "20009": "ui/3d_guid_a_zfsj.csb", // 征服赛季（原图3d_guild_img_season_zhengfu_2无引用）
+    "30002": "ui/3d_guid_mod_a_lkyd.csb",
+    "30003": "ui/3d_guid_mod_a_ck.csb",
+    "30004": "ui/3d_guid_mod_a_chyd.csb",
+    "30005": "ui/3d_guide_a_mod_sfkd.csb",
+    "30011": "ui/3d_guide_d_alliance_jrts.csb",
+    "30012": "ui/3d_guide_d_alliacne_jrtm.csb",
+    "40028": "ui/3d_guide_b_mod_fjwf.csb",
+    "50001": "ui/3d_guid_b_liondance.csb",
+    "50002": "ui/3d_guid_d_xiaoshu.csb",
+    "50003": "ui/3d_guid_a_gdzf_zyk.csb",
+    "50004": "ui/3d_guide_c_tddj.csb",
+    "50006": "ui/3d_guide_d_kftd_01.csb",
+    "50007": "ui/3d_guide_d_kftd_02.csb",
+    "50008": "ui/3d_guide_d_kftd_01.csb",
+    "50009": "ui/3d_guide_d_kftd_02.csb",
+    "50010": "ui/3d_guide_d_kftd_03.csb",
+    "50011": "ui/3d_guide_d_kftd_02_limit.csb",
+    "50012": "ui/3d_guide_d_kftd_03_limit.csb",
+    "50017": "ui/3d_guid_d_mod_sdzc_10.csb",
+    "900000": "ui/3d_zhanghao_img_tips.csb" // 常驻账号绑定活动教程
+  },
+  "CSB_GUIDE_RES_PIC_4": {
+    "10003": "ui/3d_guid_d_wt_04.csb",
+    "10004": "ui/3d_guid_d_wt_05.csb",
+    "10005": "ui/3d_guid_d_wt_06.csb",
+    "20001": "ui/3d_guid_d_24bailu_01.csb",
+    "20007": "ui/3d_guid_d_gdzf_zzc_1.csb",
+    "20008": "ui/3d_guid_d_gdzf_zzc_2.csb",
+    "20009": "ui/3d_guid_d_gdzf_zzc_3.csb",
+    "20010": "ui/3d_guid_d_gdzf_zzc_4.csb",
+    "20011": "ui/3d_guid_d_mod_sdzc_01.csb",
+    "20012": "ui/3d_guid_d_mod_sdzc_02.csb",
+    "20013": "ui/3d_guid_d_mod_sdzc_03.csb",
+    "20014": "ui/3d_guid_d_mod_sdzc_04.csb",
+    "300071": "ui/3d_guid_d_scenic_1.csb",
+    "300072": "ui/3d_guid_d_scenic_2.csb",
+    "300073": "ui/3d_guid_d_scenic_3.csb",
+    "300074": "ui/3d_guid_d_scenic_4.csb",
+    "300081": "ui/3d_guid_d_shtxsm_01.csb",
+    "300082": "ui/3d_guid_d_shtxsm_02.csb",
+    "300083": "ui/3d_guid_d_shtxsm_03.csb",
+    "300084": "ui/3d_guid_d_shtxsm_04.csb",
+    "300085": "ui/3d_guid_d_shtxsm_05.csb",
+    "300114": "ui/3d_guid_d_cbzz_zc_01.csb",
+    "300117": "ui/3d_guid_d_cbzz_zc_04.csb",
+    "300118": "ui/3d_guid_d_cbzz_zc_05.csb",
+    "300119": "ui/3d_guid_d_cbzz_zc_06.csb",
+    "300120": "ui/3d_guid_d_cbzz_zc_07.csb",
+    "300121": "ui/3d_guid_d_cbzz_zc_08.csb",
+    "300122": "ui/3d_guid_d_cbzz_gk_01.csb",
+    "300123": "ui/3d_guid_d_cbzz_gk_02.csb",
+    "300211": "ui/3d_guid_d_23dongzhism_01.csb",
+    "300212": "ui/3d_guid_d_23dongzhism_02.csb",
+    "300242": "ui/3d_guid_d_activity_world_boss_02.csb",
+    "300243": "ui/3d_guid_d_activity_world_boss_03.csb",
+    "300244": "ui/3d_guid_d_activity_world_boss_04.csb",
+    "300245": "ui/3d_guid_d_activity_world_boss_05.csb",
+    "300252": "ui/3d_guid_d_activity_world_boss_02_1.csb",
+    "2021": "ui/3d_guid_d_2024duanwu_1.csb",
+    "2022": "ui/3d_guid_d_2024duanwu_2.csb",
+    "10564": "ui/3d_guid_d_25xiaoxue_04.csb",
+    "300261": "ui/3d_guid_d_family_reputation_explain_01.csb",
+    "300262": "ui/3d_guid_d_family_reputation_explain_02.csb",
+    "300263": "ui/3d_guid_d_family_reputation_explain_03.csb"
+  },
+  "CSB_GUIDE_RES_PIC_5": {
+    "4000501": "ui/3d_transfer_season_newtips_02.csb",
+    "4000502": "ui/3d_transfer_season_newtips_03.csb",
+    "4000503": "ui/3d_transfer_season_newtips_04.csb",
+    "4000901": "ui/3d_transfer_season_newtips_zfjx_4.csb",
+    "4000902": "ui/3d_transfer_season_newtips_zfjx_5.csb",
+    "4001001": "ui/3d_transfer_season_newtips_yxzh_1_s.csb",
+    "4001003": "ui/3d_transfer_season_newtips_yxzh_3.csb",
+    "4001101": "ui/3d_transfer_season_newtips_qxzl_1.csb",
+    "4001102": "ui/3d_transfer_season_newtips_qxzl_2.csb",
+    "4001103": "ui/3d_transfer_season_newtips_qxzl_3.csb",
+    "4001401": "ui/3d_transfer_season_newtips_qxtd_1.csb",
+    "4001501": "ui/3d_transfer_season_newtips_jdfd_1.csb",
+    "4001502": "ui/3d_transfer_season_newtips_jdfd_2.csb",
+    "4001503": "ui/3d_transfer_season_newtips_jdfd_3.csb",
+    "4001601": "ui/3d_transfer_season_newtips_gdzf_1.csb",
+    "4001602": "ui/3d_transfer_season_newtips_gdzf_3.csb",
+    "4002003": "ui/3d_transfer_season_newtips_cbab_3.csb",
+    "4002103": "ui/3d_transfer_season_newtips_cbab_3.csb",
+    "4002601": "ui/3d_transfer_season_newtips_sxtx_1.csb",
+    "4002602": "ui/3d_transfer_season_newtips_sxtx_2.csb",
+    "4002603": "ui/3d_transfer_season_newtips_sxtx_3.csb",
+    "4002901": "ui/3d_transfer_season_newtips_fhwj_1.csb",
+    "4002902": "ui/3d_transfer_season_newtips_fhwj_2.csb",
+    "4002903": "ui/3d_transfer_season_newtips_fhwj_3.csb"
+  },
+  "CSB_GUIDE_RES_SEASON": {
+    "0": "ui/3d_guid_d_jbwj.csb",
+    "1": "ui/3d_guid_d_tmjjjlgj.csb",
+    "2": "ui/3d_guid_c_jjwf.csb",
+    "3": "ui/3d_guid_d_qxsjjbwj_02.csb",
+    "4": "ui/3d_guid_d_gjsjgc.csb",
+    "5": "ui/3d_guid_d_zfsjjbdj.csb",
+    "6": "ui/3d_guid_a_zbjj.csb",
+    "7": "ui/3d_guid_a_zfsj.csb",
+    "9": "ui/3d_guid_d_s3_sjyg_shuangwan_01.csb",
+    "10": "ui/3d_guid_d_s3_sjyg_shuangwan_02.csb",
+    "11": "ui/3d_guid_d_s3_sjyg_shuangwan_03.csb"
+  },
+  "CSB_GUIDE_RES_BAOHU": {
+    "0": "ui/3d_guild_a_07.csb",
+    "107": "ui/3d_guild_a_05.csb"
+  },
+  "CSB_GUIDE_RES_SEASON_SWITCH_ICON": {
+    "4": "ui/3d_world_cityaward_img_06.csb",
+    "7": "ui/3d_world_cityaward_img_08.csb",
+    "8": "ui/3d_world_cityaward_img_12.csb",
+    "10": "ui/3d_world_cityaward_img_19.csb",
+    "14": "ui/3d_world_cityaward_img_14.csb"
+  },
+  "CSB_GUIDE_RES_SEASON_GUIDE": {
+    "24402": "ui/3d_season_explain_fhlc_02.csb",
+    "2401": "ui/3d_season_explain_jszy_01.csb",
+    "2402": "ui/3d_season_explain_jszy_02.csb",
+    "21401": "ui/3d_season_explain_jyzs_01.csb",
+    "3401": "ui/3d_season_explain_qxtd_01.csb",
+    "1402": "ui/3d_season_explain_qxzl_02.csb",
+    "7401": "ui/3d_season_explain_tcxb_01.csb",
+    "7403": "ui/3d_season_explain_tcxb_03.csb",
+    "8402": "ui/3d_season_explain_xpfy_02.csb",
+    "9402": "ui/3d_season_explain_ytss_02.csb",
+    "5402": "ui/3d_season_explain_yxzh_02.csb",
+    "22402": "ui/3d_season_explain_zfjx_02.csb",
+    "29402": "ui/3d_season_explain_byzm_01.csb",
+    "30401": "ui/3d_season_explain_sxtx_01.csb",
+    "30402": "ui/3d_season_explain_sxtx_02.csb",
+    "98401": "ui/3d_season_explain_sdzc_01.csb",
+    "98402": "ui/3d_season_explain_sdzc_02.csb",
+    "98403": "ui/3d_season_explain_sdzc_03.csb",
+    "31403": "ui/3d_season_explain_ylzz_03.csb",
+    "33403": "ui/3d_season_explain_xjbg_03.csb",
+    "34401": "ui/3d_season_explain_bfxh_01.csb",
+    "34402": "ui/3d_season_explain_bfxh_02.csb",
+    "35401": "ui/3d_season_explain_bzt_01.csb",
+    "35403": "ui/3d_season_explain_bzt_03.csb",
+    "36403": "ui/3d_season_explain_hzzz_03.csb"
+  },
+  "CSB_GUIDE_RES_MOD_FJYF": {
+    "0": "ui/3d_guid_d_01.csb",
+    "1": "ui/3d_guid_d_02.csb",
+    "2": "ui/3d_guid_d_03.csb",
+    "3": "ui/3d_guid_d_04.csb",
+    "4": "ui/3d_guid_d_05.csb",
+    "5": "ui/3d_guid_d_06.csb"
+  },
+  "CSB_GUIDE_RES_MOD_DBLC": {
+    "1": "ui/3d_guid_a_ccsj.csb",
+    "2": "ui/3d_guid_a_bdcz.csb",
+    "3": "ui/3d_guid_a_blss.csb",
+    "4": "ui/3d_guid_a_yxjs.csb"
+  },
+  "CSB_GUIDE_RES_MOD_BXSL": {
+    "0": "ui/3d_guid_d_roguelike_zqxj.csb",
+    "1": "ui/3d_guid_d_roguelike_slts.csb",
+    "2": "ui/3d_guid_d_roguelike_csjs.csb"
+  },
+  "CSB_GUIDE_RES_MOD_XJSL": {
+    "0": "ui/3d_guid_d_roguelike_zqxj_2.csb",
+    "1": "ui/3d_guid_d_roguelike_slts.csb",
+    "2": "ui/3d_guid_d_roguelike_csjs_2.csb"
+  },
+  "CSB_GUIDE_RES_MOD_STSL": {
+    "0": "ui/3d_guid_d_roguelike_zqxj_fair.csb",
+    "1": "ui/3d_guid_d_roguelike_slts.csb",
+    "2": "ui/3d_guid_d_roguelike_csjs_fair.csb"
+  },
+  "CSB_GUIDE_RES_MOD_BCZH": {
+    "0": "ui/3d_guid_d_gcbz.csb",
+    "1": "ui/3d_guid_d_dtjz_01.csb",
+    "2": "ui/3d_guid_d_dtjz_02.csb",
+    "3": "ui/3d_guid_d_zlcc.csb",
+    "4": "ui/3d_guid_d_bdzb.csb",
+    "5": "ui/3d_guid_d_yxjs.csb"
+  },
+  "CSB_GUIDE_RES_MOD_JXPZ": {
+    "0": "ui/3d_guid_b_jxpz_01.csb",
+    "1": "ui/3d_guid_b_jxpz_02.csb",
+    "2": "ui/3d_guid_b_jxpz_03.csb",
+    "3": "ui/3d_guid_b_jxpz_04.csb",
+    "4": "ui/3d_guid_b_jxpz_05.csb",
+    "5": "ui/3d_guid_b_jxpz_06.csb"
+  },
+  "CSB_GUIDE_RES_MOD_SSZK": {
+    "0": "ui/3d_guid_d_mod_sszk_01.csb",
+    "1": "ui/3d_guid_d_mod_sszk_02.csb",
+    "2": "ui/3d_guid_d_mod_sszk_03.csb",
+    "3": "ui/3d_guid_d_mod_sszk_04.csb",
+    "4": "ui/3d_guid_d_mod_sszk_05.csb"
+  },
+  "NEED_LOAD_ARMY_FOR_FJYF_OF_HP": {
+    "3": [{"hero_id": 100078, "level": 35, "hp": 21000, "parent_node": "img_1/panel_position_1", "scale": 0.8}],
+    "5": [{"hero_id": 100078, "level": 35, "hp": 21000, "parent_node": "img_1/panel_position_4", "scale": 0.65}]
+  },
+  "CSB_GUIDE_RES_MOD_LBLZ": {
+    "0": "ui/3d_guid_d_mod_ppmssm.csb",
+    "1": "ui/3d_guid_d_mod_tdsjsm.csb",
+    "2": "ui/3d_guid_d_mod_wjzfsm.csb",
+    "3": "ui/3d_guid_d_mod_bdpzsm.csb",
+    "4": "ui/3d_guid_d_mod_djsm.csb"
+  },
+  "CSB_GUIDE_RES_SPEED_UP_SERVER_INTRO": {
+    "4": "ui/c3d_shuangwan_img_guide_5.csb"
+  },
+  "CSB_GUIDE_RES_WYQL": {
+    "20": "ui/3d_activity_woyeqianli_img_guide_b_01.csb",
+    "21": "ui/3d_activity_woyeqianli_img_guide_b_02.csb",
+    "22": "ui/3d_activity_woyeqianli_img_guide_b_03.csb",
+    "23": "ui/3d_activity_woyeqianli_img_guide_b_04.csb",
+    "30": "ui/3d_activity_woyeqianli_img_guide_c_01.csb",
+    "31": "ui/3d_activity_woyeqianli_img_guide_c_02.csb",
+    "32": "ui/3d_activity_woyeqianli_img_guide_c_03.csb"
+  },
+  "CSB_GUIDE_JOIN_UNION_TIPS": {
+    "1": "ui/3d_guild_a_09.csb",
+    "2": "ui/3d_guild_a_10.csb"
+  },
+  "CSB_GUIDE_RES_MOD_SCLJ": {
+    "0": "ui/3d_guid_d_mod_sclj_01.csb",
+    "1": "ui/3d_guid_d_mod_sclj_02.csb",
+    "2": "ui/3d_guid_d_mod_sclj_03.csb",
+    "3": "ui/3d_guid_d_mod_sclj_04.csb"
+  },
+  "NEED_LOAD_HERO_FOR_LBLZ_OF_LS": {
+    "3": [{"hero_id": 100027, "level": 20, "parent_node": "panel_content_1/panel_the_card_1", "scale": 0.6}, {"hero_id": 100016, "level": 20, "parent_node": "panel_content_1/panel_the_card_2", "scale": 0.6}, {"hero_id": 100030, "level": 20, "parent_node": "panel_content_1/panel_the_card_3", "scale": 0.6}]
+  },
+  "NEED_LOAD_HERO_FOR_LBLZ_BFXH_OF_LS": {
+    "0": [{"hero_id": 100478, "level": 50, "parent_node": "panel_1", "scale": 0.6}, {"hero_id": 100031, "level": 50, "parent_node": "panel_2", "scale": 0.6}, {"hero_id": 100020, "level": 50, "parent_node": "panel_3", "scale": 0.6}, {"hero_id": 100478, "level": 50, "parent_node": "panel_4", "scale": 0.6}, {"hero_id": 100035, "level": 50, "parent_node": "panel_5", "scale": 0.6}, {"hero_id": 100031, "level": 50, "parent_node": "panel_6", "scale": 0.6}]
+  },
+  "NEED_LOAD_HERO": {
+    "5": [{"hero_id": 100016, "level": 50, "parent_node": "img_1/panel_position_1", "scale": 0.8}, {"hero_id": 100042, "level": 50, "parent_node": "img_1/panel_position_2", "scale": 0.8}, {"hero_id": 100031, "level": 20, "parent_node": "img_1/panel_position_3", "scale": 1.0}],
+    "10": [{"hero_id": 100031, "level": 50, "parent_node": "img_1/panel_position_1", "scale": 0.54}, {"hero_id": 100016, "level": 50, "parent_node": "img_1/panel_position_2", "scale": 0.54}, {"hero_id": 100042, "level": 50, "parent_node": "img_1/panel_position_3", "scale": 0.54}],
+    "17": [{"hero_id": 100042, "level": 18, "parent_node": "img_1/panel_position_1", "scale": 1.0}, {"hero_id": 100016, "level": 50, "parent_node": "img_1/panel_position_2", "scale": 0.8}, {"hero_id": 100031, "level": 50, "parent_node": "img_1/panel_position_3", "scale": 0.8}],
+    "18": [{"hero_id": 100042, "level": 18, "parent_node": "img_1/panel_position_1", "scale": 0.6}],
+    "19": [{"hero_id": 100042, "level": 18, "parent_node": "img_1/panel_position_1", "scale": 0.6}],
+    "12": [{"hero_id": 100042, "level": 2, "parent_node": "img_1/panel_position_1", "scale": 1.0}, {"hero_id": 100042, "level": 2, "parent_node": "img_1/panel_position_2", "scale": 1.0}],
+    "38": [{"hero_id": 100042, "level": 50, "parent_node": "img_1/panel_position_1", "scale": 0.8}, {"hero_id": 100016, "level": 50, "parent_node": "img_1/panel_position_2", "scale": 0.8}, {"hero_id": 100031, "level": 50, "parent_node": "img_1/panel_position_3", "scale": 0.8}],
+    "39": [{"hero_id": 100042, "level": 2, "parent_node": "img_1/panel_position_6", "scale": 1.2}],
+    "45": [{"hero_id": 100042, "level": 2, "parent_node": "img_1/panel_position_1", "scale": 1.0}],
+    "60": [{"hero_id": 100016, "level": 2, "parent_node": "img_1/Panel_6/panel_position_1", "scale": 0.9}],
+    "76": [{"hero_id": 100021, "level": 1, "parent_node": "img_1/panel_position_1", "scale": 0.9}, {"hero_id": 100044, "level": 1, "parent_node": "img_1/panel_position_2", "scale": 0.9}, {"hero_id": 100064, "level": 1, "parent_node": "img_1/panel_position_3", "scale": 0.9}],
+    "1003": [{"hero_id": 100042, "level": 2, "parent_node": "img_1/panel_position_6", "scale": 1.0}],
+    "40028": [{"hero_id": 100478, "level": 50, "parent_node": "panel_1", "scale": 0.5}, {"hero_id": 100784, "level": 50, "parent_node": "panel_2", "scale": 0.5}, {"hero_id": 100020, "level": 50, "parent_node": "panel_3", "scale": 0.5}, {"hero_id": 100478, "level": 50, "parent_node": "panel_4", "scale": 0.5}, {"hero_id": 100035, "level": 50, "parent_node": "panel_5", "scale": 0.5}, {"hero_id": 100784, "level": 50, "parent_node": "panel_6", "scale": 0.5}]
+  },
+  "NEED_LOAD_HERO_FOR_SCLJ": {
+    "0": [{"hero_id": 100013, "level": 40, "parent_node": "img_1/panel_hero_1", "scale": 1.0}, {"hero_id": 100027, "level": 40, "parent_node": "img_1/panel_hero_2", "scale": 1.0}, {"hero_id": 100023, "level": 40, "parent_node": "img_1/panel_hero_3", "scale": 1.0}, {"hero_id": 130002, "level": 40, "parent_node": "img_1/panel_hero_4", "scale": 1.0}, {"hero_id": 130495, "level": 40, "parent_node": "img_1/panel_hero_5", "scale": 1.0}, {"hero_id": 100023, "level": 40, "parent_node": "img_1/panel_hero_6", "scale": 1.0}, {"hero_id": 130647, "level": 40, "parent_node": "img_1/panel_hero_7", "scale": 1.0}, {"hero_id": 130790, "level": 40, "parent_node": "img_1/panel_hero_8", "scale": 1.0}, {"hero_id": 130519, "level": 40, "parent_node": "img_1/panel_hero_9", "scale": 1.0}, {"hero_id": 130519, "level": 40, "parent_node": "img_1/panel_hero_10", "scale": 1.0}, {"hero_id": 100398, "level": 40, "parent_node": "img_1/panel_hero_11", "scale": 1.0}, {"hero_id": 100377, "level": 40, "parent_node": "img_1/panel_hero_12", "scale": 1.0}, {"hero_id": 130670, "level": 40, "parent_node": "img_1/panel_hero_13", "scale": 1.0}]
+  },
+  "NEED_LOAD_HERO_FOR_SCLJ_OF_LS": {
+    "1": [{"hero_id": 100145, "level": 40, "parent_node": "img_1/panel_hero_1", "scale": 1.0}, {"hero_id": 100145, "level": 40, "parent_node": "img_1/panel_hero_2", "scale": 1.0}, {"hero_id": 100359, "level": 40, "parent_node": "img_1/panel_hero_3", "scale": 1.0}, {"hero_id": 100314, "level": 40, "parent_node": "img_1/panel_hero_4", "scale": 1.0}, {"hero_id": 100426, "level": 40, "parent_node": "img_1/panel_hero_5", "scale": 1.0}, {"hero_id": 100529, "level": 40, "parent_node": "img_1/panel_hero_6", "scale": 1.0}, {"hero_id": 100575, "level": 40, "parent_node": "img_1/panel_hero_7", "scale": 1.0}, {"hero_id": 100793, "level": 40, "parent_node": "img_1/panel_hero_8", "scale": 1.0}, {"hero_id": 130450, "level": 40, "parent_node": "img_1/panel_hero_9", "scale": 1.0}]
+  },
+  "NEED_LOAD_HERO_FOR_LBLZ": {
+    "3": [{"hero_id": 100016, "level": 20, "parent_node": "panel_daying/panel_card", "scale": 0.55}, {"hero_id": 100027, "level": 20, "parent_node": "panel_zhongjun/panel_the_card", "scale": 0.55}]
+  },
+  "NEED_LOAD_HERO_FOR_DBLC": {
+    "2": [{"hero_id": 100008, "level": 40, "parent_node": "panel_content/panel_position_1", "scale": 1.0}, {"hero_id": 100562, "level": 40, "parent_node": "panel_content/panel_position_2", "scale": 1.0}, {"hero_id": 100051, "level": 40, "parent_node": "panel_content/panel_position_3", "scale": 1.0}]
+  },
+  "NEED_LOAD_HERO_FOR_SSZK": {
+    "2": [{"hero_id": 9001001, "level": 30, "parent_node": "panel_content_1/panel_position_1", "scale": 1.0}, {"hero_id": 9001033, "level": 30, "parent_node": "panel_content_1/panel_position_2", "scale": 1.0}, {"hero_id": 9001036, "level": 30, "parent_node": "panel_content_1/panel_position_3", "scale": 1.0}, {"hero_id": 9001045, "level": 30, "parent_node": "panel_content_1/panel_position_4", "scale": 1.0}, {"hero_id": 9001053, "level": 30, "parent_node": "panel_content_1/panel_position_5", "scale": 1.0}],
+    "3": [{"hero_id": 9001030, "level": 30, "parent_node": "panel_position_1", "scale": 1.0}, {"hero_id": 9001019, "level": 30, "parent_node": "panel_position_2", "scale": 1.0}, {"hero_id": 9001023, "level": 30, "parent_node": "panel_position_3", "scale": 1.0}, {"hero_id": 9001042, "level": 30, "parent_node": "panel_position_4", "scale": 1.0}, {"hero_id": 9001053, "level": 30, "parent_node": "panel_position_5", "scale": 1.0}, {"hero_id": 9001033, "level": 30, "parent_node": "panel_position_6", "scale": 1.0}]
+  },
+  "NEED_LOAD_HERO_FOR_SSZK_OF_LS": {
+    "2": [{"hero_id": 9001019, "level": 30, "parent_node": "panel_content_2/panel_position_1", "scale": 1.0, "advance_num": 1}, {"hero_id": 9001053, "level": 30, "parent_node": "panel_content_2/panel_position_2", "scale": 1.0, "advance_num": 0}, {"hero_id": 9001042, "level": 30, "parent_node": "panel_content_2/panel_position_3", "scale": 1.0, "advance_num": 0}, {"hero_id": 9001033, "level": 30, "parent_node": "panel_content_2/panel_position_4", "scale": 1.0, "advance_num": 0}, {"hero_id": 9001030, "level": 30, "parent_node": "panel_content_2/panel_position_5", "scale": 1.0, "advance_num": 0}, {"hero_id": 9001023, "level": 30, "parent_node": "panel_content_2/panel_position_6", "scale": 1.0, "advance_num": 0}]
+  },
+  "NEED_LOAD_HERO_FOR_BXSL": {
+    "0": [{"hero_id": 100031, "level": 20, "parent_node": "img_1/panel_position_1", "scale": 1.0}, {"hero_id": 100687, "level": 20, "parent_node": "img_1/panel_position_2", "scale": 1.0}, {"hero_id": 100089, "level": 20, "parent_node": "img_1/panel_position_3", "scale": 1.0}, {"hero_id": 100095, "level": 20, "parent_node": "img_1/panel_position_4", "scale": 1.0}, {"hero_id": 100088, "level": 20, "parent_node": "img_1/panel_position_5", "scale": 1.0}]
+  },
+  "NEED_LOAD_HERO_FOR_XJSL": {
+    "0": [{"hero_id": 100031, "level": 20, "parent_node": "img_1/panel_position_1", "scale": 1.0}, {"hero_id": 100687, "level": 20, "parent_node": "img_1/panel_position_2", "scale": 1.0}, {"hero_id": 100089, "level": 20, "parent_node": "img_1/panel_position_3", "scale": 1.0}, {"hero_id": 100095, "level": 20, "parent_node": "img_1/panel_position_4", "scale": 1.0}, {"hero_id": 100088, "level": 20, "parent_node": "img_1/panel_position_5", "scale": 1.0}]
+  },
+  "NEED_LOAD_HERO_FOR_STSL": {
+    "0": [{"hero_id": 100031, "level": 20, "parent_node": "img_1/panel_position_1", "scale": 1.0}, {"hero_id": 100687, "level": 20, "parent_node": "img_1/panel_position_2", "scale": 1.0}, {"hero_id": 100089, "level": 20, "parent_node": "img_1/panel_position_3", "scale": 1.0}, {"hero_id": 100095, "level": 20, "parent_node": "img_1/panel_position_4", "scale": 1.0}, {"hero_id": 100088, "level": 20, "parent_node": "img_1/panel_position_5", "scale": 1.0}]
+  },
+  "NEED_LOAD_HERO_FOR_PIC_4": {
+    "10004": [{"hero_id": 100044, "level": 1, "parent_node": "panel_position_1", "scale": 0.54}, {"hero_id": 100042, "level": 1, "parent_node": "panel_position_2", "scale": 0.54}, {"hero_id": 100043, "level": 1, "parent_node": "panel_position_3", "scale": 0.54}],
+    "20012": [{"hero_id": 100031, "level": 1, "parent_node": "img_1/panel_2", "scale": 1, "left_time": 12}],
+    "300243": [{"hero_id": 100013, "level": 20, "parent_node": "img_1/panel_hero_1", "scale": 1.0}, {"hero_id": 100670, "level": 20, "parent_node": "img_1/panel_hero_2", "scale": 1.0}, {"hero_id": 100072, "level": 20, "parent_node": "img_1/panel_hero_3", "scale": 1.0}],
+    "300244": [{"hero_id": 100024, "level": 20, "parent_node": "img_1/panel_hero_1", "scale": 1.0}, {"hero_id": 100028, "level": 20, "parent_node": "img_1/panel_hero_2", "scale": 1.0}, {"hero_id": 100015, "level": 20, "parent_node": "img_1/panel_hero_3", "scale": 1.0}, {"hero_id": 100030, "level": 20, "parent_node": "img_1/panel_hero_4", "scale": 1.0}, {"hero_id": 100029, "level": 20, "parent_node": "img_1/panel_hero_5", "scale": 1.0}, {"hero_id": 100094, "level": 20, "parent_node": "img_1/panel_hero_6", "scale": 1.0}, {"hero_id": 100027, "level": 20, "parent_node": "img_1/panel_hero_7", "scale": 1.0}, {"hero_id": 100496, "level": 20, "parent_node": "img_1/panel_hero_8", "scale": 1.0}, {"hero_id": 100337, "level": 20, "parent_node": "img_1/panel_hero_9", "scale": 1.0}, {"hero_id": 100451, "level": 20, "parent_node": "img_1/panel_hero_10", "scale": 1.0}, {"hero_id": 100013, "level": 20, "parent_node": "img_1/panel_hero_11", "scale": 1.0}]
+  },
+  "NEED_LOAD_ARMY_FOR_PIC_4": {
+    "300114": [{"hero_id": 100016, "level": 50, "hp": 30000, "parent_node": "img_1/panel_hero", "scale": 0.8}]
+  },
+  "NEED_LOAD_HERO_FOR_PIC_5": {
+    "4001003": [{"hero_id": 120677, "level": 1, "parent_node": "panel_position_1", "scale": 0.64}, {"hero_id": 120435, "level": 1, "parent_node": "panel_position_2", "scale": 0.64}, {"hero_id": 121005, "level": 1, "parent_node": "panel_position_3", "scale": 0.64}],
+    "4001503": [{"hero_id": 100020, "level": 20, "parent_node": "panel_position_1", "scale": 1.0}, {"hero_id": 100016, "level": 20, "parent_node": "panel_position_2", "scale": 1.0}, {"hero_id": 100021, "level": 20, "parent_node": "panel_position_3", "scale": 1.0}]
+  },
+  "NEED_LOAD_HERO_FOR_SEASON_GUIDE": {
+    "5402": [{"hero_id": 100036, "level": 1, "parent_node": "img_1/panel_position_1", "scale": 0.6}, {"hero_id": 100005, "level": 1, "parent_node": "img_1/panel_position_2", "scale": 0.6}, {"hero_id": 100019, "level": 1, "parent_node": "img_1/panel_position_3", "scale": 0.6}],
+    "98401": [{"hero_id": 100451, "level": 1, "parent_node": "img_1/panel_1", "scale": 1, "left_time": 12}, {"hero_id": 100022, "level": 1, "parent_node": "img_1/panel_2", "scale": 1, "left_time": 12}, {"hero_id": 100016, "level": 1, "parent_node": "img_1/panel_3", "scale": 1, "left_time": 12}]
+  },
+  "NEED_LOAD_SOLDIER_FOR_SEASON_GUIDE": {
+    "7401": [{"hero_id": 1000001, "level": 20, "parent_node": "img_2", "scale": 0.6}, {"hero_id": 1000002, "level": 20, "parent_node": "img_3", "scale": 0.6}, {"hero_id": 1000003, "level": 20, "parent_node": "img_4", "scale": 0.6}]
+  },
+  "NEW_GUIDE_TYPE": {
+    "74": ["ui/3d_guide_a_hero_wjsj_02.csb", "ui/3d_guide_a_hero_wjsj.csb"], // 武将升级
+    "12": ["ui/3d_guide_a_hero_wjjj.csb"], // 武将进阶
+    "60066": ["ui/3d_guide_a_hero_wjjj.csb"], // 武将进阶
+    "60007": ["ui/3d_guide_a_hero_bzzh_2.csb", "ui/3d_guide_a_hero_bzzh_1.csb"], // 武将兵种转换
+    "60100": ["ui/3d_guide_a_hero_bzzh_2.csb", "ui/3d_guide_a_hero_bzzh_1.csb"], // 武将兵种转换
+    "6": ["ui/3d_guide_a_skill_zfxx.csb"], // 武将战法
+    "60068": ["ui/3d_guide_a_skill_zfxx.csb"], // 武将战法
+    "20": ["ui/3d_guide_a_skill_zfsm.csb"], // 战法获取
+    "60069": ["ui/3d_guide_a_skill_zfsm.csb"], // 战法获取
+    "8": ["ui/3d_guide_a_skill_zfjyhq_01_new.csb"], // 战法经验(巡察)
+    "60072": ["ui/3d_guide_a_skill_zfjyhq_01_new.csb"], // 战法经验(巡察)
+    "60127": ["ui/3d_guide_a_skill_zfjyhq_01.csb"], // 战法经验
+    "60128": ["ui/3d_guide_a_skill_zfjyhq_01.csb"], // 战法经验
+    "7": ["ui/3d_guide_a_skill_zfjyhq_02.csb"], // 战法升级
+    "60032": ["ui/3d_guide_a_skill_dczfjx.csb"], // 战法觉醒
+    "4": ["ui/3d_guide_a_battle_zssm.csb"], // 驻守声明
+    "14": ["ui/3d_guide_a_battle_gcsm.csb"], // 攻城声明
+    "15": ["ui/3d_guide_a_battle_lxsm.csb", "ui/3d_guide_a_battle_lxsm_02.csb"], // 沦陷
+    "16": ["ui/3d_guide_a_battle_lxsm_season_fhwj.csb"], // 沦陷（烽火无疆赛季）
+    "17": ["ui/3d_guide_a_battle_lxsm_season_fhwj.csb"], // 沦陷（龙兴之地赛季）
+    "60059": ["ui/3d_guide_a_battle_ys.csb"], // 要塞
+    "10": ["ui/3d_guide_a_affair_lbsm.csb"], // 练兵
+    "9": ["ui/3d_guide_a_affair_ttsm.csb"], // 屯田
+    "22": ["ui/3d_guide_a_affair_jyzy.csb"], // 交易资源
+    "60070": ["ui/3d_guide_a_affair_jyzy.csb"], // 交易资源
+    "60064": ["ui/3d_guide_a_affair_zcgz.csb"], // 政策
+    "60101": ["ui/3d_guide_a_affair_zcgz.csb"], // 政策
+    "60126": ["ui/3d_guide_a_affair_xc.csb"], // 巡察
+    "11": ["ui/3d_guide_a_build_kjsm.csb"], // 扩建
+    "3": ["ui/3d_guide_a_build_jzdl.csb"], // 建造队列
+    "29": ["ui/3d_guide_a_build_fcsm.csb"], // 分城
+    "60001": ["ui/3d_guide_a_build_scsm.csb"], // 戍城
+    "106": ["ui/3d_guide_a_alliance_jlsm.csb"], // 军略说明
+    "107": ["ui/3d_guide_a_alliance_jlsm.csb"], // 军略说明
+    "108": ["ui/3d_guide_a_alliance_jlsm.csb"], // 军略说明
+    "113": ["ui/3d_guide_a_alliance_jlsm_llj.csb"], // 流浪军军略说明
+    "114": ["ui/3d_guide_a_alliance_jlsm_llj.csb"], // 流浪军军略说明
+    "116": ["ui/3d_guide_a_land_ccybb.csb"], // 城池预备兵
+    "13": ["ui/3d_guide_a_land_tdsx.csb"], // 土地上限
+    "27": ["ui/3d_guide_a_land_jsyd_01.csb"], // 建设用地
+    "30": ["ui/3d_guide_a_land_sdsm.csb"], // 扫荡
+    "82": ["ui/3d_guide_a_land_tdkf.csb"], // 土地开发
+    "60002": ["ui/3d_guide_a_land_tddj_02.csb", "ui/3d_guide_a_land_tddj.csb"], // 土地功能
+    "60008": ["ui/3d_guide_a_land_sdsz.csb"], // 山寨
+    "60009": ["ui/3d_guide_a_land_bjt.csb"], // 拜将坛
+    "60018": ["ui/3d_guide_a_affair_xfsw.csb"], // 寻访
+    "60020": ["ui/3d_guide_a_world_zycz.csb"], // 关闭重振
+    "60021": ["ui/3d_guide_a_affair_lljgn.csb"], // 流浪军
+    "60022": ["ui/3d_guide_a_world_sjjl.csb"], // 赛季奖励评定
+    "60023": ["ui/3d_guide_a_world_zfch.csb"], // 开启州府摧毁
+    "60024": ["ui/3d_guide_a_hero_wjpy.csb"], // 开放武将培养功能
+    "60025": ["ui/3d_guide_a_world_lmyd.csb"], // 出现流民营地
+    "60026": ["ui/3d_guide_a_alliance_zzpx.csb"], // 开启族尊评选
+    "60027": ["ui/3d_guide_a_skill_cjzfxt.csb"], // 开启战法残卷
+    "60028": ["ui/3d_guide_a_alliance_tmwf.csb"], // 同盟玩法介绍
+    "60029": ["ui/3d_guide_a_world_gxzb.csb"], // 贡献战备玩法介绍
+    "60030": ["ui/3d_guide_a_affair_sjsm.csb"], // 市井
+    "60033": ["ui/3d_guide_a_world_flpm.csb"], // 方略排行
+    "60055": ["ui/3d_guide_a_land_tyjzltz.csb"], // 桃源军
+    "60056": ["ui/3d_guide_a_land_tdkpgz.csb"], // 桃源军
+    "60057": ["ui/3d_guide_a_land_tdmz.csb"], // 土地免战
+    "60058": ["ui/3d_guide_a_land_qhsm.csb"], // 起火说明
+    "60061": ["ui/3d_guide_a_attack_tmgc.csb"], // 同盟攻城
+    "60071": ["ui/3d_guide_a_alliance_tmwf_youth.csb"], // 同盟玩法介绍
+    "60073": ["ui/3d_guide_a_skill_gjcj_254.csb"], // 古籍残卷引导-甲子赛季
+    "60074": ["ui/3d_guide_a_skill_gjcj_324.csb"], // 古籍残卷引导-建安赛季
+    "60116": ["ui/3d_guide_a_world_gxzb.csb"], // 汉中之战 贡献战备玩法介绍
+    "60075": ["ui/3d_guide_a_land_hg.csb"], // 火攻说明
+    "60076": ["ui/3d_guide_a_land_kd.csb"], // 溃堤说明
+    "60077": ["ui/3d_guide_a_land_ls.csb"], // 落石说明
+    "60003": ["ui/3d_guide_b_morale_zfxg.csb"],
+    "60004": ["ui/3d_guide_b_morale_bjfw_1.csb"],
+    "60005": ["ui/3d_guide_b_morale_zhtq.csb"],
+    "60006": ["ui/3d_guide_b_morale_zhbh.csb"],
+    "60010": ["ui/3d_guide_b_alliance_friend.csb"], // 甲子狼烟外交引导
+    "60011": ["ui/3d_guide_b_morale_sqbx.csb"], // 士气表现引导
+    "60017": ["ui/3d_guide_a_land_fxsm.csb"], // 废墟
+    "60034": ["ui/3d_guide_a_land_dssm.csb"],
+    "60035": ["ui/3d_guide_a_land_syyx.csb"],
+    "60036": ["ui/3d_guide_a_land_bjfw.csb"],
+    "60037": ["ui/3d_guide_a_land_zsfw.csb"],
+    "60038": ["ui/3d_guide_a_land_sq.csb"],
+    "60039": ["ui/3d_guide_a_land_jz.csb"],
+    "60040": ["ui/3d_guide_a_land_jzdsxg_01.csb"],
+    "60041": ["ui/3d_guide_a_land_jzdsxg_01.csb"],
+    "60042": ["ui/3d_guide_a_land_jzdsxg_01.csb"],
+    "60043": ["ui/3d_guide_a_land_jzdsxg_02.csb"],
+    "60044": ["ui/3d_guide_a_land_jzdsxg_02.csb"],
+    "60045": ["ui/3d_guide_a_land_jzdsxg_02.csb"],
+    "60049": ["ui/3d_guide_a_land_msytx.csb"],
+    "60050": ["ui/3d_guide_a_land_msy.csb"],
+    "60051": ["ui/3d_guide_a_land_ly.csb"],
+    "60052": ["ui/3d_guide_a_land_yh.csb"],
+    "60053": ["ui/3d_guide_a_land_tdsjhf.csb"],
+    "60054": ["ui/3d_guide_a_affair_tyjgz.csb"],
+    "60065": ["ui/3d_guide_a_world_xyvxw.csb"],
+    "60078": ["ui/3d_guide_a_alliance_tmzy.csb"],
+    "60079": ["ui/3d_guide_a_alliance_cysx.csb"],
+    "60080": ["ui/3d_guide_a_alliance_ysgx.csb"],
+    "60081": ["ui/3d_guide_a_alliance_lg.csb"],
+    "60108": ["ui/3d_guide_a_alliance_tmwj.csb"],
+    "60137": ["ui/3d_guide_a_alliance_tmfl.csb"],
+    "60082": ["ui/3d_guide_a_attack_sjscjs.csb"],
+    "60083": ["ui/3d_guide_a_attack_cczy.csb"],
+    "60084": ["ui/3d_guide_a_attack_cqzy.csb"],
+    "60085": ["ui/3d_guide_a_attack_tsf.csb"],
+    "60086": ["ui/3d_guide_a_world_sjjs.csb"],
+    "60088": ["ui/3d_guide_a_attack_gcylsm_1.csb"],
+    "60091": ["ui/3d_guide_a_land_hlhjsm.csb"],
+    "60092": ["ui/3d_guide_a_hero_fjsm.csb"],
+    "60122": ["ui/3d_guide_a_hero_fjsm_bj.csb"],
+    "60103": ["ui/3d_guide_a_affair_ssl.csb"],
+    "60107": ["ui/3d_guide_a_alliance_tmwf.csb"], // 同盟玩法介绍
+    "60105": ["ui/3d_guide_a_world_lkyd.csb"],
+    "60110": ["ui/3d_guide_a_land_dssm.csb"],
+    "60111": ["ui/3d_guide_a_land_syyx_hzzz.csb"],
+    "60112": ["ui/3d_guide_a_land_bjfw.csb"],
+    "60113": ["ui/3d_guide_a_land_zsfw_hzzz.csb"],
+    "60114": ["ui/3d_guide_a_land_sq_hzzz.csb"],
+    "60115": ["ui/3d_guide_a_land_jz_hzzz.csb"],
+    "60117": ["ui/3d_guide_a_mentor_djgx.csb", "ui/3d_guide_a_mentor_cs.csb", "ui/3d_guide_a_mentor_ybxz.csb", "ui/3d_guide_a_mentor_cdsy.csb", "ui/3d_guide_a_mentor_bs.csb"], // 拜师
+    "60123": ["ui/3d_guide_a_attack_gcylsm_1.csb"], // 攻城营垒,世族
+    "60124": ["ui/3d_guide_a_world_gxzb.csb"],
+    "60125": ["ui/3d_guide_a_world_gxzb_qxzl.csb"],
+    "60129": ["ui/3d_guide_a_world_gxzb.csb"],
+    "60130": ["ui/3d_season_beizhanqu_img_explain_new_01.csb"],
+    "60131": ["ui/3d_season_beizhanqu_img_explain_new_02.csb"],
+    "60132": ["ui/3d_season_beizhanqu_img_explain_new_03.csb"],
+    "60133": ["ui/3d_season_beizhanqu_img_explain_new_04.csb"],
+    "60134": ["ui/3d_season_beizhanqu_img_explain_new_05.csb"],
+    "60135": ["ui/3d_season_beizhanqu_img_explain_new_01.csb"],
+    "60136": ["ui/3d_season_beizhanqu_img_explain_new_02.csb"],
+    "60145": ["ui/3d_guide_a_world_gxzb_fhwj.csb"],
+    "60150": ["ui/3d_guide_a_season_njdx_01.csb"], // 瘴气说明
+    "60151": ["ui/3d_guide_a_season_njdx_02.csb"], // 藤林说明
+    "60152": ["ui/3d_guide_a_season_njdx_03.csb"], // 蛇谷说明
+    "60153": ["ui/3d_guide_a_season_njdx_04.csb"], // 毒泉说明
+    "60154": ["ui/3d_guide_a_season_zjzsm.csb"], // 中军帐说明
+    "60155": ["ui/3d_guide_a_world_gxzb.csb"],
+    "60156": ["ui/3d_guide_a_season_lxzd_sdzdlt.csb"], // 乡党子弟来投
+    "60157": ["ui/3d_guide_a_hero_bjwj_03.csb", "ui/3d_guide_a_hero_bjwj_02.csb", "ui/3d_guide_a_hero_bjwj_01.csb"],
+    "60158": ["ui/3d_guide_a_season_lxzd_craftsman.csb"],
+    "10001": ["ui/3d_guide_a_land_ldsm.csb"],
+    "10012": ["ui/3d_guide_a_hero_wjgj.csb"]
+  },
+  "GUIDE_LAYOUT": {
+    "1": ["ui/3d_set_guide_function_a.csb", "ui/3d_guild_function_5_a.csb"],
+    "2": ["ui/3d_set_guide_function_b.csb", "ui/3d_guild_function_5_b.csb"]
+  },
+  "NEED_LOAD_HERO_NEW": {
+    "ui/3d_guide_a_affair_lbsm.csb": [{"hero_id": 100044, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_1", "scale": 0.42}, {"hero_id": 100042, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_2", "scale": 0.42}, {"hero_id": 100043, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_3", "scale": 0.4}],
+    "ui/3d_guide_a_hero_wjjj.csb": [{"hero_id": 100042, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_1", "scale": 0.54}, {"hero_id": 100042, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_2", "scale": 0.54}, {"hero_id": 100042, "level": 1, "advance_num": 2, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_3", "scale": 0.54}],
+    "ui/3d_guide_a_hero_wjsj_02.csb": [{"hero_id": 100044, "level": 40, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position", "scale": 0.6}],
+    "ui/3d_guide_a_skill_zfjyhq_01.csb": [{"hero_id": 100178, "level": 2, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_1", "scale": 0.6}, {"hero_id": 100178, "level": 2, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_2", "scale": 0.6}, {"hero_id": 100208, "level": 2, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_3", "scale": 0.6}],
+    "ui/3d_guide_a_skill_zfjyhq_02.csb": [{"hero_id": 100042, "level": 5, "advance_num": 0, "awake_state": false, "card_size": 11, "parent_node": "img_1/panel_position_1", "scale": 0.8, "hp": 1500, "relation": 1}, {"hero_id": 100665, "level": 6, "advance_num": 0, "awake_state": false, "card_size": 11, "parent_node": "img_1/panel_position_2", "scale": 0.8, "hp": 1500, "relation": 3}],
+    "ui/3d_guide_a_skill_zfsm.csb": [{"hero_id": 100042, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_1", "scale": 0.6}, {"hero_id": 100156, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_2", "scale": 0.6}, {"hero_id": 100131, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_3", "scale": 0.6}],
+    "ui/3d_guide_a_skill_zfxx.csb": [{"hero_id": 100044, "level": 20, "advance_num": 0, "awake_state": true, "card_size": 2, "parent_node": "img_1/panel_position_1", "scale": 0.8}],
+    "ui/3d_guide_a_battle_gcsm.csb": [{"hero_id": 100044, "level": 20, "advance_num": 0, "awake_state": true, "card_size": 14, "parent_node": "img_1/panel_hero_3/panel_hero_card", "scale": 1}, {"hero_id": 100042, "level": 20, "advance_num": 0, "awake_state": true, "card_size": 14, "parent_node": "img_1/panel_hero_2/panel_hero_card", "scale": 1}, {"hero_id": 100043, "level": 20, "advance_num": 0, "awake_state": true, "card_size": 14, "parent_node": "img_1/panel_hero_1/panel_hero_card", "scale": 1}],
+    "ui/3d_guide_a_affair_xfsw.csb": [{"hero_id": 100150, "level": 5, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_1", "scale": 1}, {"hero_id": 100582, "level": 5, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_4", "scale": 1}],
+    "ui/3d_guide_a_hero_bzzh_1.csb": [{"hero_id": 100042, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_item_lock", "scale": 0.6}, {"hero_id": 100042, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_item", "scale": 0.6}, {"hero_id": 100042, "level": 1, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_item_1", "scale": 0.6}],
+    "ui/3d_guide_a_skill_dczfjx.csb": [{"hero_id": 110421, "level": 5, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_position_1", "scale": 1}],
+    "ui/3d_guide_a_hero_bjwj_01.csb": [{"hero_id": 100027, "level": 20, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_content/panel_position_1", "scale": 0.9, "hp": 0, "relation": 0, "sub_hero_id": 140002}, {"hero_id": 140002, "level": 20, "advance_num": 0, "awake_state": false, "card_size": 2, "parent_node": "img_1/panel_content/panel_position_2", "scale": 0.9}]e�^t��

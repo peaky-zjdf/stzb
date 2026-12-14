@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>率土之滨 · 同盟军功系统</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>⚔️ 率土之滨 · 同盟军功系统</h1>
+  <nav class="tabs">
+    <button class="tab active" data-tab="overview">总览</button>
+    <button class="tab" data-tab="board">军功排行</button>
+    <button class="tab" data-tab="reports">战报明细</button>
+    <button class="tab" data-tab="attend">攻城考勤</button>
+    <button class="tab" data-tab="members">同盟成员</button>
+    <button class="tab" data-tab="rules">军功规则</button>
+    <button class="tab" data-tab="lib-heroes">武将库</button>
+    <button class="tab" data-tab="lib-skills">战法库</button>
+    <button class="tab" data-tab="lib-gears">宝物库</button>
+    <button class="tab" data-tab="cities">城池坐标</button>
+    <button class="tab" data-tab="recon">战场情报</button>
+  </nav>
+</header>
+
+<main>
+  <!-- 官方图鉴 -->
+  <section id="recon" class="panel">
+    <h2>🕵️ 敌将阵容档案（战报自动汇总）</h2>
+    <div class="toolbar">
+      <input id="enemy-q" placeholder="搜索敌方玩家 / 盟 / 武将...">
+      <button class="btn" onclick="loadEnemyIntel()">搜索</button>
+      <span class="hint" id="enemy-count"></span>
+    </div>
+    <table class="tbl" id="enemy-table">
+      <thead><tr><th>敌方玩家</th><th>所属盟</th><th>阵容（武将·红度·等级）</th><th>出场</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <h2 style="margin-top:18px">🏰 要塞归属（点击地图/拖动自动积累）</h2>
+    <table class="tbl" id="forts-table">
+      <thead><tr><th>所属同盟</th><th>要塞归属玩家</th><th>要塞数</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <h2 style="margin-top:18px">🔭 兵力侦察（点击敌方部队/建筑自动采集）</h2>
+    <table class="tbl" id="scouts-table">
+      <thead><tr><th>坐标</th><th>名称</th><th>归属</th><th>兵力</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="hint" id="recon-count"></div>
+  </section>
+
+  <section id="cities" class="panel">
+    <div class="toolbar">
+      <input id="cities-q" placeholder="搜索城池 / 关卡名称、坐标 (292,395)、wid...">
+      <select id="cities-kind">
+        <option value="">全部类型</option>
+        <option value="城池">城池（县城/郡城/州府）</option>
+        <option value="港口/关卡">港口 / 关卡</option>
+        <option value="州府">州府地标</option>
+      </select>
+      <button class="btn" onclick="loadCities()">搜索</button>
+      <span class="hint" id="cities-count"></span>
+    </div>
+    <table class="tbl" id="cities-table">
+      <thead><tr><th>名称</th><th>类型</th><th>坐标</th><th>wid</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="lib-heroes" class="panel">
+    <div class="toolbar">
+      <input id="lib-heroes-q" placeholder="搜索武将名称 / ID / 描述...">
+      <button class="btn" onclick="loadLib('heroes')">搜索</button>
+      <span class="hint" id="lib-heroes-count"></span>
+    </div>
+    <table class="tbl" id="lib-heroes-table">
+      <thead><tr><th>ID</th><th>名称</th><th>阵营</th><th>COST</th><th>攻</th><th>防</th><th>谋</th><th>速</th><th>战法</th><th>政策</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="lib-skills" class="panel">
+    <div class="toolbar">
+      <input id="lib-skills-q" placeholder="搜索战法名称 / ID / 效果...">
+      <button class="btn" onclick="loadLib('skills')">搜索</button>
+      <span class="hint" id="lib-skills-count"></span>
+    </div>
+    <table class="tbl" id="lib-skills-table">
+      <thead><tr><th>ID</th><th>名称</th><th>品质</th><th>类型</th><th>目标</th><th>距离</th><th>发动率</th><th>效果</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="lib-gears" class="panel">
+    <div class="toolbar">
+      <input id="lib-gears-q" placeholder="搜索宝物名称 / ID / 效果...">
+      <button class="btn" onclick="loadLib('gears')">搜索</button>
+      <span class="hint" id="lib-gears-count"></span>
+    </div>
+    <table class="tbl" id="lib-gears-table">
+      <thead><tr><th>ID</th><th>名称</th><th>品质</th><th>类型</th><th>技能</th><th>效果</th><th>获取</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- 总览 -->
+  <section id="overview" class="panel active">
+    <div class="cards" id="stat-cards"></div>
+    <h2>采集端状态</h2>
+    <table class="tbl" id="agent-table">
+      <thead><tr><th>采集端</th><th>角色</th><th>累计战报</th><th>累计成员</th><th>最后上报</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div id="overview-empty" class="empty hidden">还没有任何数据 —— 在盟友电脑运行采集 exe 并登录游戏后，数据会自动出现在这里</div>
+  </section>
+
+  <!-- 军功排行 -->
+  <section id="board" class="panel">
+    <div class="toolbar">
+      <div class="seg" id="period-seg">
+        <button data-v="day">今日</button>
+        <button data-v="week">本周</button>
+        <button data-v="season" class="on">赛季</button>
+      </div>
+      <select id="board-group"><option value="">全部分组</option></select>
+      <button class="btn" id="board-refresh">刷新</button>
+      <a class="btn ghost" id="board-export" href="/api/v1/export/leaderboard.csv?period=season">导出 CSV</a>
+    </div>
+    <table class="tbl" id="board-table">
+      <thead><tr>
+        <th>#</th><th>玩家</th><th>分组</th><th>势力</th><th>军功</th>
+        <th>武勋</th><th>杀敌</th><th>出战</th><th>攻城</th><th>拆迁</th><th>考勤</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="formula" id="board-formula"></div>
+  </section>
+
+  <!-- 战报明细 -->
+  <section id="reports" class="panel">
+    <div class="toolbar">
+      <input id="rep-name" placeholder="玩家名（空=全部）">
+      <button class="btn" id="rep-refresh">查询</button>
+      <a class="btn ghost" id="rep-export" href="/api/v1/export/reports.csv">导出 CSV</a>
+    </div>
+    <table class="tbl" id="rep-table">
+      <thead><tr>
+        <th>时间</th><th>地点</th><th>类型</th><th>结果</th>
+        <th>进攻方</th><th>进攻杀敌</th><th>防守方</th><th>防守杀敌</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="pager"><button class="btn ghost" id="rep-more">加载更多</button><span id="rep-total"></span></div>
+    <div class="hint">💡 点击任意战报行可展开「武将统计 + 战法统计」详情（需采集端已捕获该战回放）</div>
+  </section>
+
+  <!-- 攻城考勤 -->
+  <section id="attend" class="panel">
+    <div class="toolbar">
+      <input id="att-wid" placeholder="目标坐标 wid（空=全部）">
+      <button class="btn" id="att-refresh">查询</button>
+    </div>
+    <div id="att-events"></div>
+  </section>
+
+  <!-- 成员 -->
+  <section id="members" class="panel">
+    <table class="tbl" id="mem-table">
+      <thead><tr><th>玩家</th><th>分组</th><th>势力</th><th>总武勋</th><th>总贡献</th><th>周贡献</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- 规则 -->
+  <section id="rules" class="panel">
+    <p class="hint">军功 = Σ(指标 × 权重)。修改后点击保存，立即对所有周期生效。想只按官方武勋计分，把「武勋」权重设为 1、其余设 0 即可。</p>
+    <div id="rule-weights" class="rule-grid"></div>
+    <div class="rule-switches">
+      <label><input type="checkbox" id="rule-exclude-npc"> 忽略 NPC 战斗</label>
+      <label><input type="checkbox" id="rule-count-defense"> 防守方计入武勋/杀敌/出战</label>
+      <label>考勤时间窗（小时）<input type="number" id="rule-window" min="1" max="24"></label>
+    </div>
+    <button class="btn primary" id="rule-save">保存规则</button>
+    <span id="rule-msg" class="msg"></span>
+    <h3>指标口径说明</h3>
+    <ul class="hint">
+      <li><b>武勋</b>：战报下发的单场武勋累计（进攻方 attacker_gongxun + 防守方 defender_gongxun）</li>
+      <li><b>杀敌</b>：战报下发的 xwc 累计（战斗消灭口径）</li>
+      <li><b>出战</b>：作为进攻/防守方的战报次数</li>
+      <li><b>攻城</b>：进攻方且 city_type &gt; 0 的战报次数</li>
+      <li><b>拆迁</b>：进攻方且 garrison = 1（拆迁队）的战报次数</li>
+      <li><b>考勤</b>：按 (目标坐标, 时间窗) 去重的攻城事件参与数</li>
+    </ul>
+  </section>
+</main>
+
+<div id="detail-modal" class="modal hidden">
+  <div class="modal-box">
+    <div class="modal-head"><h3 id="detail-title">战报详情</h3><button class="btn ghost" id="detail-close">关闭</button></div>
+    <div id="detail-body"></div>
+  </div>
+</div>
+<div id="lib-modal" class="modal hidden">
+  <div class="modal-box">
+    <div class="modal-head"><h3 id="lib-modal-title">图鉴详情</h3>
+      <span><a class="btn ghost" id="lib-modal-link" target="_blank" rel="noopener">官网页面 ↗</a>
+      <button class="btn ghost" id="lib-modal-close">关闭</button></span></div>
+    <div id="lib-modal-body"></div>
+  </div>
+</div>
+<div id="city-modal" class="modal hidden">
+  <div class="modal-box">
+    <div class="modal-head"><h3 id="city-modal-title">城池详情</h3>
+      <button class="btn ghost" id="city-modal-close">关闭</button></div>
+    <div id="city-modal-body"></div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
