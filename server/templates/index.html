@@ -22,6 +22,7 @@
     <button class="tab" data-tab="cities">城池坐标</button>
     <button class="tab" data-tab="recon">战场情报</button>
     <button class="tab" data-tab="analytics">深度分析</button>
+    <button class="tab" data-tab="warmap">态势地图</button>
   </nav>
 </header>
 
@@ -239,6 +240,14 @@
       <thead><tr><th>成员</th><th>势力值</th><th>总武勋</th><th>周贡献</th></tr></thead>
       <tbody id="inactive-table"></tbody>
     </table>
+  </section>
+
+  <section id="warmap" class="panel">
+    <h2>🗺️ 战场态势地图（滚轮缩放 · 拖拽平移 · 悬停查看）</h2>
+    <div class="map-legend" id="map-legend"></div>
+    <canvas id="war-map" width="1400" height="820"></canvas>
+    <div class="map-info" id="map-info">悬停查看地块/城池/部队详情</div>
+    <p class="muted">数据来源：拖动/点击地图自动采集（地块归属 cmd 262 / 城池情报 cmd 21 / 部队侦察）。要塞坐标协议未解出，暂不上图。</p>
   </section>
 
 </main>

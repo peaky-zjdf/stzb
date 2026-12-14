@@ -487,6 +487,28 @@ def analytics_api():
         "inactive_members": inactive[:15]}})
 
 
+@app.get("/api/v1/map")
+def map_api():
+    """态势地图数据：地块归属 + 城池 + 敌方部队（wid=x*10000+y 坐标系）。"""
+    tiles = [{"x": r["wid"] // 10000, "y": r["wid"] % 10000,
+              "u": r["union_name"] or ""} for r in
+             db.query("SELECT wid, union_name FROM land_claims")]
+    cities = [{"x": c["wid"] // 10000, "y": c["wid"] % 10000,
+               "n": c["name"], "k": c["kind"] or "",
+               "u": (c["union_name"] or "") if "union_name" in c else "",
+               "r": (c["relation"] or "") if "relation" in c else ""}
+              for c in db.query(
+                  "SELECT cl.wid, cl.name, cl.kind, ci.union_name, ci.relation "
+                  "FROM city_lib cl LEFT JOIN city_live ci ON cl.wid = ci.wid")]
+    troops = [{"x": s["wid"] // 10000, "y": s["wid"] % 10000,
+               "n": s["name"], "o": s["owner"] or "", "hp": s["hp"], "mhp": s["max_hp"]}
+              for s in db.query("SELECT wid, name, owner, hp, max_hp FROM scouts")]
+    my = db.query("SELECT alliance_name FROM books LIMIT 1")
+    return jsonify({"code": 200, "data": {
+        "my_union": (my[0]["alliance_name"] if my else "") or "",
+        "tiles": tiles, "cities": cities, "troops": troops}})
+
+
 @app.get("/api/v1/recon")
 def recon_api():
     """战场情报：要塞归属 + 兵力侦察记录。"""

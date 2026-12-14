@@ -487,6 +487,128 @@ async function loadAnalytics() {
     || `<tr><td colspan="4">暂无（成员均在出战或样本不足）</td></tr>`;
 }
 
+/* ---------------- 态势地图 ---------------- */
+const warMap = { data: null, scale: 0.6, ox: 20, oy: 20 };
+
+function unionColor(name, my) {
+  if (!name) return "#3a3f4b";
+  if (name === my) return "#f5c542";
+  let h = 0;
+  for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) % 360;
+  return `hsl(${h}, 55%, 52%)`;
+}
+
+function drawWarMap() {
+  const cv = document.getElementById("war-map");
+  const ctx = cv.getContext("2d");
+  const d = warMap.data;
+  if (!d) return;
+  const s = warMap.scale, ox = warMap.ox, oy = warMap.oy;
+  const Y = (y) => 1500 - y;
+  ctx.fillStyle = "#12151c";
+  ctx.fillRect(0, 0, cv.width, cv.height);
+  for (const t of d.tiles) {
+    ctx.fillStyle = unionColor(t.u, d.my_union);
+    ctx.globalAlpha = t.u === d.my_union ? 0.95 : 0.45;
+    const sz = Math.max(3.5, s);
+    ctx.fillRect(ox + t.x * s - (sz - s) / 2, oy + Y(t.y) * s - (sz - s) / 2, sz, sz);
+  }
+  ctx.globalAlpha = 1;
+  for (const c of d.cities) {
+    const x = ox + c.x * s, y = oy + Y(c.y) * s;
+    ctx.strokeStyle = c.u ? unionColor(c.u, d.my_union) : "#cfd6e4";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(x - 4, y - 4, 8, 8);
+    if (s > 1.1) {
+      ctx.fillStyle = "#e8ecf4";
+      ctx.font = "11px sans-serif";
+      ctx.fillText(c.n, x + 7, y + 4);
+    }
+  }
+  for (const t of d.troops) {
+    const x = ox + t.x * s, y = oy + Y(t.y) * s;
+    ctx.fillStyle = "#e5484d";
+    ctx.beginPath();
+    ctx.arc(x, y, 3.5, 0, Math.PI * 2);
+    ctx.fill();
+    if (s > 1.1) {
+      ctx.fillStyle = "#ffb3b5";
+      ctx.font = "10px sans-serif";
+      ctx.fillText(t.n, x + 6, y + 3);
+    }
+  }
+}
+
+async function loadWarMap() {
+  warMap.data = await api("/api/v1/map");
+  const d = warMap.data;
+  const count = {};
+  for (const t of d.tiles) if (t.u) count[t.u] = (count[t.u] || 0) + 1;
+  const top = Object.entries(count).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  document.getElementById("map-legend").innerHTML =
+    `<span class="lg"><i style="background:#f5c542"></i>${esc(d.my_union) || "我盟"}</span>` +
+    top.filter(([n]) => n !== d.my_union).map(([n, v]) =>
+      `<span class="lg"><i style="background:${unionColor(n, d.my_union)}"></i>${esc(n)} ${v}</span>`).join("") +
+    `<span class="lg"><i style="background:#cfd6e4"></i>城池 □</span>
+     <span class="lg"><i style="background:#e5484d;border-radius:50%"></i>部队 ●</span>`;
+  drawWarMap();
+
+  const cv = document.getElementById("war-map");
+  cv.onwheel = (e) => {
+    e.preventDefault();
+    const rect = cv.getBoundingClientRect();
+    const mx = (e.clientX - rect.left) * (cv.width / rect.width);
+    const my = (e.clientY - rect.top) * (cv.height / rect.height);
+    const k = e.deltaY < 0 ? 1.2 : 1 / 1.2;
+    const ns = Math.min(8, Math.max(0.15, warMap.scale * k));
+    warMap.ox = mx - (mx - warMap.ox) * (ns / warMap.scale);
+    warMap.oy = my - (my - warMap.oy) * (ns / warMap.scale);
+    warMap.scale = ns;
+    drawWarMap();
+  };
+  let drag = null;
+  cv.onmousedown = (e) => {
+    drag = { x: e.clientX, y: e.clientY, ox: warMap.ox, oy: warMap.oy };
+  };
+  window.addEventListener("mousemove", (e) => {
+    if (drag) {
+      const rect = cv.getBoundingClientRect();
+      const k = cv.width / rect.width;
+      warMap.ox = drag.ox + (e.clientX - drag.x) * k;
+      warMap.oy = drag.oy + (e.clientY - drag.y) * k;
+      drawWarMap();
+    }
+  });
+  window.addEventListener("mouseup", () => (drag = null));
+  cv.onmousemove = (e) => {
+    if (drag) return;
+    const rect = cv.getBoundingClientRect();
+    const mx = (e.clientX - rect.left) * (cv.width / rect.width);
+    const my = (e.clientY - rect.top) * (cv.height / rect.height);
+    const wx = Math.round((mx - warMap.ox) / warMap.scale);
+    const wy = Math.round(1500 - (my - warMap.oy) / warMap.scale);
+    const info = document.getElementById("map-info");
+    let hit = null;
+    for (const c of d.cities) {
+      if (Math.abs(c.x - wx) <= 4 && Math.abs(c.y - wy) <= 4) {
+        hit = `□ 城池 ${c.n} (${c.x},${c.y})${c.u ? " · " + c.u : " · 无主"}${c.r ? " · " + c.r : ""}`;
+        break;
+      }
+    }
+    if (!hit) for (const t of d.troops) {
+      if (Math.abs(t.x - wx) <= 4 && Math.abs(t.y - wy) <= 4) {
+        hit = `● 部队 ${t.n} @(${t.x},${t.y}) 兵力 ${t.hp}/${t.mhp}`;
+        break;
+      }
+    }
+    if (!hit) {
+      const tile = d.tiles.find((t) => t.x === wx && t.y === wy);
+      if (tile) hit = `地块 (${wx},${wy}) → ${tile.u || "无主"}`;
+    }
+    info.textContent = hit || `坐标 (${wx},${wy})`;
+  };
+}
+
 /* ---------------- 战场情报 ---------------- */
 async function loadEnemyIntel() {
   const q = document.getElementById("enemy-q").value.trim();
@@ -541,6 +663,7 @@ async function loadRecon() {
 loadRecon().catch(console.error);
 loadEnemyIntel().catch(console.error);
 loadAnalytics().catch(console.error);
+loadWarMap().catch(console.error);
 
 loadOverview().catch(console.error);
 loadBoard().catch(console.error);
